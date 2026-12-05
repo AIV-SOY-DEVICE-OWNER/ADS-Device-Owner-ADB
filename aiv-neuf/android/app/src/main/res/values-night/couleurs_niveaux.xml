@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="aiv_niveau_a1">#34D399</color>
+    <color name="aiv_niveau_a2">#FACC15</color>
+    <color name="aiv_niveau_a3">#FB923C</color>
+    <color name="aiv_niveau_a4">#F87171</color>
+    <color name="aiv_niveau_a5">#A78BFA</color>
+    <color name="aiv_niveau_aucun">#94A3B8</color>
+</resources>

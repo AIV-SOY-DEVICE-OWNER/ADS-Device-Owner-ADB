@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Un des 24 mots (numéro + mot). Non sélectionnable, pas d'appui long : rien ne va au presse-papiers. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/jv_texte_carte"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/jv_espace_3"
+    android:longClickable="false"
+    android:textIsSelectable="false" />

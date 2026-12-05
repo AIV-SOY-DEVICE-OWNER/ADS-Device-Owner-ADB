@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Icône adaptative d'AIV (design 6) : fond fixe, anneau orange, deux arcs ouverts, point cyan.
+  Ni œil ni caméra : AIV collecte des événements, pas du contenu.
+  Couches générées dans le module jaivu-design (jv_lanceur_aiv_*).
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/jv_icone_fond" />
+    <foreground android:drawable="@drawable/jv_lanceur_aiv_avant" />
+    <monochrome android:drawable="@drawable/jv_lanceur_aiv_mono" />
+</adaptive-icon>

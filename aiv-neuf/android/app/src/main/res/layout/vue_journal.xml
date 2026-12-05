@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Journal d'AIV (maquettes Journal-AIV) : pages de 100, jamais tout chargé. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/jv_fond"
+    android:orientation="vertical">
+
+    <TextView android:id="@+id/journal_aide" style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/jv_espace_5" android:paddingTop="@dimen/jv_espace_3" android:paddingEnd="@dimen/jv_espace_5" />
+    <!-- 3 déc. : le menu des sources (AIV et les familles d'ADS) : ce qu'on veut voir, ce qu'on ne veut pas voir. -->
+    <HorizontalScrollView android:id="@+id/journal_sources" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/jv_espace_5" android:paddingTop="@dimen/jv_espace_2" android:paddingEnd="@dimen/jv_espace_5" android:scrollbars="none">
+        <LinearLayout android:id="@+id/journal_sources_liste" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" />
+    </HorizontalScrollView>
+    <TextView android:id="@+id/journal_ads_etat" style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/jv_espace_5" android:paddingTop="@dimen/jv_espace_2" android:paddingEnd="@dimen/jv_espace_5" />
+    <!-- Tableau à colonnes (comme le journal de la 2.3.16) : défilement horizontal pour les colonnes,
+         vertical pour les lignes. Les colonnes sont construites dans EcranPrincipal (une seule liste). -->
+    <HorizontalScrollView android:id="@+id/journal_tableau" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="@dimen/jv_espace_3" android:fillViewport="true">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:orientation="vertical">
+            <LinearLayout android:id="@+id/journal_entete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@color/jv_fond_profond" android:orientation="horizontal" android:paddingTop="@dimen/jv_espace_2" android:paddingBottom="@dimen/jv_espace_2" />
+            <ScrollView android:id="@+id/journal_defil" android:layout_width="wrap_content" android:layout_height="match_parent">
+                <LinearLayout android:id="@+id/journal_liste" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" />
+            </ScrollView>
+        </LinearLayout>
+    </HorizontalScrollView>
+    <TextView android:id="@+id/journal_vide" style="@style/jv_etat" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:padding="@dimen/jv_espace_5" android:text="@string/aiv_journal_vide" android:visibility="gone" />
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/jv_bordure" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="@dimen/jv_espace_5" android:paddingTop="@dimen/jv_espace_2" android:paddingEnd="@dimen/jv_espace_5" android:paddingBottom="@dimen/jv_espace_2">
+        <TextView android:id="@+id/journal_page" style="@style/jv_libelle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+        <Button android:id="@+id/journal_precedent" style="@style/jv_BoutonSecondaire" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/aiv_precedent" />
+        <Button android:id="@+id/journal_suivant" style="@style/jv_BoutonSecondaire" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/jv_espace_3" android:text="@string/aiv_suivant" />
+    </LinearLayout>
+</LinearLayout>

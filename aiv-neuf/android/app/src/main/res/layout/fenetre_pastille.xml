@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fenêtre de la pastille AIV : état en mots simples, anomalie expliquée, remise à zéro,
+     test de l'encadrement. Même design que les écrans d'AIV. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/fenetre_fond"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="@dimen/jv_espace_5">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center">
+
+        <LinearLayout
+            android:id="@+id/fenetre_carte"
+            style="@style/jv_Carte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:orientation="vertical">
+
+            <TextView style="@style/jv_titre_ecran" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/fen_titre" />
+            <TextView android:id="@+id/fen_resume" style="@style/jv_etat" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:drawablePadding="@dimen/jv_espace_3" />
+
+            <LinearLayout android:id="@+id/fen_bloc_anomalie" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:orientation="vertical" android:visibility="gone">
+                <TextView android:id="@+id/fen_anomalie_titre" style="@style/jv_titre_section" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <TextView android:id="@+id/fen_anomalie_texte" style="@style/jv_texte_carte" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" />
+            </LinearLayout>
+
+            <Button android:id="@+id/fen_details_bouton" style="@style/jv_BoutonSecondaire" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:text="@string/fen_details" />
+            <LinearLayout android:id="@+id/fen_details" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone" />
+
+            <Button android:id="@+id/fen_zero" style="@style/jv_BoutonSecondaire" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/fen_zero" />
+            <Button android:id="@+id/fen_test" style="@style/jv_BoutonSecondaire" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/fen_test" />
+            <TextView android:id="@+id/fen_message" style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:visibility="gone" />
+            <Button android:id="@+id/fen_ouvrir" style="@style/jv_BoutonPrincipal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:text="@string/fen_ouvrir" />
+            <Button android:id="@+id/fen_fermer" style="@style/jv_BoutonSecondaire" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/fen_fermer" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

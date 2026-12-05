@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Couleurs des niveaux A1–A5 (spec niveaux §5, décision E4 : A5 violet). Hors du code. -->
+<resources>
+    <color name="aiv_niveau_a1">#04724F</color>
+    <color name="aiv_niveau_a2">#8A6D00</color>
+    <color name="aiv_niveau_a3">#B8440B</color>
+    <color name="aiv_niveau_a4">#B4232C</color>
+    <color name="aiv_niveau_a5">#6D28D9</color>
+    <color name="aiv_niveau_aucun">#4D5D75</color>
+</resources>

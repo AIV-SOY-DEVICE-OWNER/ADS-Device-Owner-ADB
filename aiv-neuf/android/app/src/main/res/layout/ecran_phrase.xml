@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Écran des 24 mots (ui/EcranPhrase.kt, lot 3 du moteur). Même design que les écrans d'AIV.
+     Aucun champ de saisie, aucun texte sélectionnable. FLAG_SECURE est posé dans le code. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/phrase_racine"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:importantForAutofill="noExcludeDescendants"
+    android:padding="@dimen/jv_espace_5">
+
+    <LinearLayout
+        style="@style/jv_Carte"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView style="@style/jv_titre_ecran" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/phrase_titre" />
+        <TextView android:id="@+id/phrase_texte" style="@style/jv_texte_carte" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:textIsSelectable="false" />
+        <TextView android:id="@+id/phrase_message" style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:visibility="gone" />
+        <LinearLayout android:id="@+id/phrase_zone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:orientation="vertical" />
+        <Button android:id="@+id/phrase_bouton" style="@style/jv_BoutonPrincipal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:filterTouchesWhenObscured="true" />
+        <Button android:id="@+id/phrase_fermer" style="@style/jv_BoutonSecondaire" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/phrase_bouton_fermer" />
+    </LinearLayout>
+</ScrollView>

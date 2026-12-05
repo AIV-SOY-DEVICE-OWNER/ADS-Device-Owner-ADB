@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Une ligne libellé / valeur de la fenêtre de la pastille. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/jv_espace_3"
+    android:orientation="horizontal">
+    <TextView android:id="@+id/ligne_libelle" style="@style/jv_libelle" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/ligne_valeur" style="@style/jv_valeur" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="@dimen/jv_espace_4" android:layout_weight="1" android:gravity="end" />
+</LinearLayout>

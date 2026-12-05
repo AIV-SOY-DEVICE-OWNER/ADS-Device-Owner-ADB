@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Un choix de mot à la vérification. Refuse l'appui si une autre fenêtre le recouvre. -->
+<Button xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/jv_BoutonSecondaire"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/jv_espace_3"
+    android:filterTouchesWhenObscured="true"
+    android:textAllCaps="false" />

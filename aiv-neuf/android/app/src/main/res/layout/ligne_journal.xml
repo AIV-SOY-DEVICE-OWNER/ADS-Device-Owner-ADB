@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Une ligne du journal : heure, application, action. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="44dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/jv_espace_5"
+    android:paddingTop="@dimen/jv_espace_2"
+    android:paddingEnd="@dimen/jv_espace_5"
+    android:paddingBottom="@dimen/jv_espace_2">
+    <TextView android:id="@+id/ligne_heure" style="@style/jv_valeur" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3" android:fontFamily="monospace" android:textSize="12sp" />
+    <TextView android:id="@+id/ligne_app" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3" android:ellipsize="end" android:maxLines="2" android:textColor="@color/jv_texte" android:textSize="13sp" />
+    <TextView android:id="@+id/ligne_action" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="4" android:ellipsize="end" android:maxLines="2" android:textColor="@color/jv_texte_secondaire" android:textSize="13sp" />
+</LinearLayout>
