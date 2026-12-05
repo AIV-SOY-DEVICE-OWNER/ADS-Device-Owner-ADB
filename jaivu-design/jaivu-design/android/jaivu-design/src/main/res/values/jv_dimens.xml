@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- GÉNÉRÉ depuis tokens.json : ne pas éditer. -->
+<resources>
+    <dimen name="jv_espace_1">4dp</dimen>
+    <dimen name="jv_espace_2">8dp</dimen>
+    <dimen name="jv_espace_3">12dp</dimen>
+    <dimen name="jv_espace_4">16dp</dimen>
+    <dimen name="jv_espace_5">20dp</dimen>
+    <dimen name="jv_espace_6">24dp</dimen>
+    <dimen name="jv_espace_8">32dp</dimen>
+    <dimen name="jv_hauteur_controle">48dp</dimen>
+    <dimen name="jv_hauteur_barre">56dp</dimen>
+    <dimen name="jv_rayon_carte">12dp</dimen>
+    <dimen name="jv_rayon_controle">12dp</dimen>
+    <dimen name="jv_rayon_bulle">14dp</dimen>
+    <dimen name="jv_rayon_pastille">999dp</dimen>
+    <dimen name="jv_titres_affichage_taille">28sp</dimen>
+    <integer name="jv_titres_affichage_graisse">700</integer>
+    <dimen name="jv_titres_titre_ecran_taille">22sp</dimen>
+    <integer name="jv_titres_titre_ecran_graisse">700</integer>
+    <dimen name="jv_titres_etat_taille">17sp</dimen>
+    <integer name="jv_titres_etat_graisse">700</integer>
+    <dimen name="jv_titres_titre_section_taille">13sp</dimen>
+    <integer name="jv_titres_titre_section_graisse">700</integer>
+    <dimen name="jv_texte_corps_taille">16sp</dimen>
+    <integer name="jv_texte_corps_graisse">400</integer>
+    <dimen name="jv_texte_libelle_taille">13sp</dimen>
+    <integer name="jv_texte_libelle_graisse">400</integer>
+    <dimen name="jv_texte_bouton_taille">15sp</dimen>
+    <integer name="jv_texte_bouton_graisse">600</integer>
+    <dimen name="jv_technique_valeur_taille">14sp</dimen>
+    <integer name="jv_technique_valeur_graisse">400</integer>
+    <dimen name="jv_technique_journal_taille">12sp</dimen>
+    <integer name="jv_technique_journal_graisse">400</integer>
+</resources>

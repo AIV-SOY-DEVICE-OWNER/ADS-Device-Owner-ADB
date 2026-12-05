@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- GÉNÉRÉ depuis complements-android.json (pas encore jetons officiels) : ne pas éditer. -->
+<resources>
+    <dimen name="jv_col_evenement">264dp</dimen>
+    <dimen name="jv_col_heure">132dp</dimen>
+    <dimen name="jv_col_min">56dp</dimen>
+    <dimen name="jv_col_valeur">240dp</dimen>
+    <dimen name="jv_filet">1dp</dimen>
+    <dimen name="jv_forme">20dp</dimen>
+    <dimen name="jv_forme_grande">40dp</dimen>
+    <dimen name="jv_hauteur_entete">44dp</dimen>
+    <dimen name="jv_largeur_panneau">320dp</dimen>
+    <dimen name="jv_poignee_col_h">20dp</dimen>
+    <dimen name="jv_poignee_col_l">3dp</dimen>
+    <dimen name="jv_poignee_col_marge">4dp</dimen>
+    <dimen name="jv_poignee_col_zone">12dp</dimen>
+    <dimen name="jv_poignee_hauteur">4dp</dimen>
+    <dimen name="jv_poignee_largeur">40dp</dimen>
+    <dimen name="jv_trait_col">2dp</dimen>
+    <color name="jv_action_lavande">#A78BFA</color>
+</resources>

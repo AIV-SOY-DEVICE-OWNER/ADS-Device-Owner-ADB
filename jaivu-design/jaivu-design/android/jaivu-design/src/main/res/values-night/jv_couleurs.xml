@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- GÉNÉRÉ depuis tokens.json : ne pas éditer. -->
+<resources>
+    <color name="jv_fond">#0B1220</color>
+    <color name="jv_fond_profond">#070C16</color>
+    <color name="jv_surface">#131C2E</color>
+    <color name="jv_bordure">#22304A</color>
+    <color name="jv_bordure_controle">#5F7397</color>
+    <color name="jv_texte">#E7EDF7</color>
+    <color name="jv_texte_secondaire">#9AA9C2</color>
+    <color name="jv_action">#FB923C</color>
+    <color name="jv_sur_action">#0B1220</color>
+    <color name="jv_action_texte">#FB923C</color>
+    <color name="jv_info">#22D3EE</color>
+    <color name="jv_focus">#22D3EE</color>
+    <color name="jv_ok">#34D399</color>
+    <color name="jv_ok_fond">#0E2A25</color>
+    <color name="jv_attention">#FBBF24</color>
+    <color name="jv_attention_fond">#2B240F</color>
+    <color name="jv_grave">#F87171</color>
+    <color name="jv_grave_fond">#32181D</color>
+    <color name="jv_hostile">#B91C1C</color>
+    <color name="jv_sur_hostile">#FFFFFF</color>
+    <color name="jv_bulle_utilisateur">#1C2C47</color>
+    <color name="jv_selection">#335487</color>
+    <color name="jv_voile">#99070C16</color>
+    <color name="jv_icone_fond">#0B1220</color>
+    <color name="jv_icone_anneau">#FB923C</color>
+    <color name="jv_icone_glyphe">#E7EDF7</color>
+    <color name="jv_icone_accent">#22D3EE</color>
+</resources>

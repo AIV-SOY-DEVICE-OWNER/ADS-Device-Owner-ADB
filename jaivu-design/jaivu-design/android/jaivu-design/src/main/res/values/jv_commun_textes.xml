@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Textes communs aux apps (anglais = langue par défaut ; français dans values-fr). -->
+<resources>
+    <string name="jv_commun_apparence">Appearance</string>
+    <string name="jv_commun_sombre">Dark</string>
+    <string name="jv_commun_clair">Light</string>
+    <string name="jv_commun_telephone">Phone</string>
+    <string name="jv_commun_partout">Apply everywhere</string>
+    <string name="jv_commun_partout_aide">Checked: this mode applies to all the brand\'s apps signed with the same key. Unchecked: each app keeps its own mode. “Phone” follows Android\'s dark mode.</string>
+    <!-- Fenêtre volontairement bilingue : Android ne parle ni français ni anglais. -->
+    <string name="jv_langue_titre_bilingue" translatable="false">Langue · Language</string>
+    <string name="jv_langue_texte_bilingue" translatable="false">Android n’utilise ni le français ni l’anglais. Choisissez la langue de l’app.\n\nAndroid uses neither French nor English. Choose the app’s language.</string>
+</resources>

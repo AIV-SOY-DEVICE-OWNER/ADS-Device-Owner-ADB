@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jv_commun_apparence">Apparence</string>
+    <string name="jv_commun_sombre">Sombre</string>
+    <string name="jv_commun_clair">Clair</string>
+    <string name="jv_commun_telephone">Téléphone</string>
+    <string name="jv_commun_partout">Appliquer partout</string>
+    <string name="jv_commun_partout_aide">Cochée : ce mode s’applique à toutes les apps de la marque signées avec la même clé. Décochée : chaque app garde son propre mode. « Téléphone » suit le mode sombre d’Android.</string>
+</resources>

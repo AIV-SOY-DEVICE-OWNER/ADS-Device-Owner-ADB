@@ -1,0 +1,47 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>JAIVU</title>
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--fond); color:var(--texte); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; height:288px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:288px; }
+  .anneau { fill:var(--action); }
+  .cyan { fill:var(--info); }
+  .encre { fill:var(--texte); }
+  .blk { rx:var(--rayon-carte); }
+  .arc { fill:none; stroke:var(--fond); stroke-width:var(--espace-2); stroke-linecap:round; }
+  .words { position:absolute; left:var(--espace-8); right:var(--espace-8); bottom:var(--espace-6); max-width:440px; }
+  .name { margin:0; font-size:112px; line-height:.9; font-weight:700; letter-spacing:-.02em; color:var(--texte); }
+  .tag { margin:var(--espace-3) 0 0 4px; font-size:14px; line-height:20px; color:var(--texte-secondaire); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocs        action 304×264 débordant en haut et à droite (l'orange de l'anneau, la couleur qu'on retient) · info 144×144 · texte 144×64 — environ 40 % de 960×288
+  arrangement  une grande dalle orange et deux satellites à sa gauche, bas alignés à espace-6 du bord, gouttières espace-4
+  motif        arcs ouverts, parce que chaque icône est un anneau et qu'AIV se dessine en « deux arcs ouverts, ni œil ni caméra » : trois arcs découpés dans la dalle, couleur fond
+  échelles     côtés en multiples d'espace-4 ; gouttières espace-4 ; pas des arcs espace-8 ; trait espace-2 ; coins rayon-carte
+-->
+<rect class="encre blk" x="16" y="40" width="144" height="64" rx="12"/>
+<rect class="cyan blk" x="16" y="120" width="144" height="144" rx="12"/>
+<rect class="anneau blk" x="176" y="-16" width="320" height="280" rx="12"/>
+<circle class="arc" cx="328" cy="124" r="40" stroke-dasharray="188 63.3" transform="rotate(150 328 124)"/>
+<circle class="arc" cx="328" cy="124" r="72" stroke-dasharray="352 100.4" transform="rotate(-30 328 124)"/>
+<circle class="arc" cx="328" cy="124" r="104" stroke-dasharray="530 123.5" transform="rotate(95 328 124)"/>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">JAIVU</h1>
+<p class="tag">Tout voir, sans rien exposer.</p>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="jv_cadre_surveille" type="id" />
+    <item name="jv_cadre_texte" type="id" />
+    <item name="jv_cadre_taille" type="id" />
+</resources>

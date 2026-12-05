@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Thème de base JAIVU, commun aux apps (copié du thème d'ADS, la référence).
+     Parent DayNight : values/ = clair, values-night/ = sombre. Sombre par défaut : fixé dans le code de l'app.
+     Chaque app déclare son thème avec parent="Theme.Jaivu". -->
+<resources>
+    <style name="Theme.Jaivu" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="jvAction">@color/jv_action</item>
+        <item name="jvSurAction">@color/jv_sur_action</item>
+        <item name="android:colorBackground">@color/jv_fond</item>
+        <item name="android:windowBackground">@color/jv_fond</item>
+        <item name="android:statusBarColor">@color/jv_fond_profond</item>
+        <item name="android:navigationBarColor">@color/jv_fond_profond</item>
+        <item name="android:textColorPrimary">@color/jv_texte</item>
+        <item name="android:textColorSecondary">@color/jv_texte_secondaire</item>
+        <item name="colorAccent">@color/jv_info</item>
+        <!-- Clair : icônes de barre sombres. values-night les remet claires. -->
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
