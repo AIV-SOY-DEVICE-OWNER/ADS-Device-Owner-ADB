@@ -1,0 +1,63 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-15T16:11:24Z"
+ },
+ "title": "JAIVU",
+ "namespace": "JAIVU",
+ "libraries": [],
+ "sections": {},
+ "groups": [
+  "Logos"
+ ],
+ "assetGroups": {
+  "Logos": {
+   "name": "Logos",
+   "tile": "l",
+   "order": [
+    "aiv.svg",
+    "jaivu.svg",
+    "ads.svg",
+    "navigateur.svg"
+   ],
+   "files": {
+    "aiv.svg": {
+     "name": "aiv.svg",
+     "blob": "6e8609bba2d5ff7d049474ed10d1cf00",
+     "size": 743,
+     "type": "image/svg+xml"
+    },
+    "jaivu.svg": {
+     "name": "jaivu.svg",
+     "blob": "e031021b6ce92bf1275029736df1896b",
+     "size": 594,
+     "type": "image/svg+xml"
+    },
+    "ads.svg": {
+     "name": "ads.svg",
+     "blob": "e6961d09b477e2dfb2a1db74cf2e47e4",
+     "size": 598,
+     "type": "image/svg+xml"
+    },
+    "navigateur.svg": {
+     "name": "navigateur.svg",
+     "blob": "1a7a5161369d95d44be7888c517aef6c",
+     "size": 708,
+     "type": "image/svg+xml"
+    }
+   }
+  }
+ },
+ "blobs": {},
+ "docs": {
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Erick",
+  "at": "2026-11-15T17:34:21Z",
+  "via": "Claude",
+  "note": "Règles pour les états, les fenêtres et feuilles, les notifications, les mises à jour et la première ouverture ; jeton voile."
+ }
+}

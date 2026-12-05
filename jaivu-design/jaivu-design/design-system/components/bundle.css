@@ -1,0 +1,83 @@
+/* JAIVU — styles des composants. Aucune couleur en dur : tout vient des jetons. */
+body { margin: 0; font-family: var(--font-sans); background: var(--fond); color: var(--texte); -webkit-font-smoothing: antialiased; }
+
+/* Mise en page des aperçus */
+.jv-rangee { display: flex; flex-wrap: wrap; gap: var(--espace-3); align-items: center; padding: var(--espace-4); }
+.jv-pile { display: grid; gap: var(--espace-3); padding: var(--espace-4); max-width: 420px; }
+
+/* Bouton */
+.jv-bouton { font-family: inherit; min-height: var(--hauteur-controle); padding: 0 var(--espace-5); border-radius: var(--rayon-controle); border: 1px solid transparent; background: var(--action); color: var(--sur-action); display: inline-flex; align-items: center; justify-content: center; gap: var(--espace-2); cursor: pointer; }
+.jv-bouton-secondaire { background: transparent; border-color: var(--bordure-controle); color: var(--info); }
+.jv-bouton-grave { background: transparent; border-color: var(--grave); color: var(--grave); }
+.jv-bouton:disabled { opacity: .45; cursor: default; }
+.jv-bouton:focus-visible, .jv-champ-saisie:focus-visible, .jv-selecteur button:focus-visible, .jv-barre-menu:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* Sélecteur à deux choix */
+.jv-selecteur { display: inline-grid; grid-auto-flow: column; grid-auto-columns: 1fr; padding: var(--espace-1); gap: var(--espace-1); background: var(--fond-profond); border: 1px solid var(--bordure-controle); border-radius: var(--rayon-controle); }
+.jv-selecteur button { font-family: inherit; min-height: 40px; padding: 0 var(--espace-4); border: 0; border-radius: var(--espace-2); background: transparent; color: var(--texte-secondaire); cursor: pointer; }
+.jv-selecteur button[aria-pressed="true"] { background: var(--texte); color: var(--fond); }
+
+/* Champ */
+.jv-champ { display: grid; gap: var(--espace-2); }
+.jv-champ-libelle { color: var(--texte-secondaire); }
+.jv-champ-saisie { font-family: inherit; font-size: 16px; line-height: 24px; box-sizing: border-box; width: 100%; min-height: var(--hauteur-controle); padding: 0 var(--espace-4); border-radius: var(--rayon-controle); border: 1px solid var(--bordure-controle); background: var(--surface); color: var(--texte); }
+.jv-champ-saisie::placeholder { color: var(--texte-secondaire); opacity: 1; }
+.jv-champ-mono { font-family: var(--font-mono); font-size: 14px; }
+.jv-champ-aide { color: var(--texte-secondaire); }
+.jv-champ-erreur .jv-champ-saisie { border-color: var(--grave); }
+.jv-champ-erreur .jv-champ-aide { color: var(--grave); }
+
+/* Carte, titre de section, ligne libellé / valeur */
+.jv-carte { background: var(--surface); border: 1px solid var(--bordure); border-radius: var(--rayon-carte); padding: var(--espace-4); display: grid; gap: var(--espace-3); }
+.jv-titre-section { margin: 0; text-transform: uppercase; color: var(--info); }
+.jv-ligne { display: flex; justify-content: space-between; align-items: baseline; gap: var(--espace-4); }
+.jv-libelle { color: var(--texte-secondaire); }
+.jv-valeur { color: var(--texte); text-align: right; overflow-wrap: anywhere; }
+.jv-etat { margin: 0; color: var(--texte); }
+
+/* Barre du haut */
+.jv-barre { display: flex; align-items: center; gap: var(--espace-3); min-height: var(--hauteur-barre); padding: 0 var(--espace-4); background: var(--fond-profond); border-bottom: 1px solid var(--bordure); }
+.jv-barre-menu { width: var(--hauteur-controle); height: var(--hauteur-controle); margin-left: calc(-1 * var(--espace-3)); display: grid; place-items: center; border: 0; border-radius: var(--rayon-controle); background: transparent; color: var(--texte); cursor: pointer; }
+.jv-barre-titre { margin: 0; flex: 1; color: var(--texte); }
+
+/* Verdict : toujours une forme + un mot, jamais la couleur seule */
+.jv-verdict { display: flex; align-items: center; gap: var(--espace-3); min-height: var(--hauteur-controle); box-sizing: border-box; padding: var(--espace-2) var(--espace-4); border-radius: var(--rayon-carte); border: 1px solid var(--bordure); background: var(--fond-profond); color: var(--texte-secondaire); }
+.jv-verdict svg { flex: none; }
+.jv-verdict-texte { flex: 1; }
+.jv-verdict-details { font-family: inherit; min-height: 32px; padding: 0 var(--espace-2); border: 0; background: transparent; color: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.jv-verdict-ok { background: var(--ok-fond); color: var(--ok); border-color: var(--ok); }
+.jv-verdict-attention { background: var(--attention-fond); color: var(--attention); border-color: var(--attention); }
+.jv-verdict-grave { background: var(--grave-fond); color: var(--grave); border-color: var(--grave); }
+.jv-verdict-hostile { background: var(--hostile); color: var(--sur-hostile); border-color: var(--hostile); }
+
+/* Pastille d'état */
+.jv-pastille { display: inline-flex; align-items: center; gap: var(--espace-2); min-height: 28px; box-sizing: border-box; padding: 0 var(--espace-3); border-radius: var(--rayon-pastille); border: 1px solid var(--bordure); background: var(--surface); color: var(--texte); white-space: nowrap; }
+.jv-pastille svg { flex: none; color: var(--texte-secondaire); }
+.jv-pastille-ok svg { color: var(--ok); }
+.jv-pastille-attention svg { color: var(--attention); }
+.jv-pastille-grave svg { color: var(--grave); }
+.jv-pastille-info svg { color: var(--info); }
+
+/* Conversation */
+.jv-fil { display: grid; gap: var(--espace-3); padding: var(--espace-4); max-width: 420px; }
+.jv-bulle { max-width: 82%; padding: var(--espace-3) var(--espace-4); border-radius: var(--rayon-bulle); background: var(--surface); border: 1px solid var(--bordure); color: var(--texte); justify-self: start; margin: 0; }
+.jv-bulle-utilisateur { background: var(--bulle-utilisateur); border-color: transparent; justify-self: end; }
+.jv-fil-etat { color: var(--texte-secondaire); margin: 0; }
+
+/* Onglets : quatre au plus, de même largeur */
+.jv-onglets { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: var(--espace-1); padding: var(--espace-1) var(--espace-2); background: var(--fond-profond); border-bottom: 1px solid var(--bordure); }
+.jv-onglets button { font-family: inherit; min-height: 44px; padding: 0 var(--espace-1); border: 0; border-radius: var(--espace-2); background: transparent; color: var(--texte-secondaire); white-space: nowrap; cursor: pointer; }
+.jv-onglets button[aria-selected="true"] { background: var(--selection); color: var(--texte); font-weight: 600; }
+.jv-onglets button:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* Tableau : colonnes à largeur réglable, texte coupé net au bord de la colonne */
+.jv-tableau-cadre { overflow-x: auto; background: var(--surface); border-top: 1px solid var(--bordure); }
+.jv-tableau { border-collapse: collapse; table-layout: fixed; }
+.jv-tableau th, .jv-tableau td { box-sizing: border-box; padding: var(--espace-3) var(--espace-2) var(--espace-3) var(--espace-3); text-align: left; white-space: nowrap; overflow: hidden; text-overflow: clip; border-bottom: 1px solid var(--bordure); border-right: 1px solid var(--bordure); }
+.jv-tableau th { position: relative; height: 44px; background: var(--fond-profond); color: var(--texte-secondaire); font-weight: 600; }
+.jv-tableau td { color: var(--texte); }
+.jv-tableau tr[aria-selected="true"] td { background: var(--selection); }
+.jv-poignee { position: absolute; top: 0; right: 0; bottom: 0; width: 12px; display: grid; place-items: center; cursor: col-resize; }
+.jv-poignee::after { content: ""; width: 3px; height: 20px; border-radius: 2px; background: var(--bordure-controle); }
+.jv-tableau [data-glisse="true"] { border-right: 2px solid var(--info); }
+.jv-tableau th[data-glisse="true"] .jv-poignee::after { background: var(--info); }
