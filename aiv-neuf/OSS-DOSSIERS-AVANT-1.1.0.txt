@@ -1,0 +1,10 @@
+Dossiers dans oss://aiv-logs-us-east-1-20261011-d7e92b/aiv/ AVANT l'AIV 1.1.0 (relevé complet 2026-11-21, lecture seule).
+Règle d'Erick : device.json de la nouvelle AIV seulement dans un dossier ABSENT de cette liste,
+et dont l'install_id correspond à celui affiché par le téléphone (Réglages → TI → Installation).
+aiv/00000000-0000-0000-0000-000000000000/
+aiv/58a08467-901b-4388-8d47-4dfaecc16d8c/
+aiv/8333a079-64dd-40d0-826a-8bc9fbbc06f9/
+aiv/a866f51a-9b8d-4aca-a389-8fbc0c1c241f/
+aiv/c450dd1f-0b01-4767-9d3f-5914be613ea8/
+aiv/c6be244d-07ba-49d2-9a37-dea746527f12/
+aiv/system-health/

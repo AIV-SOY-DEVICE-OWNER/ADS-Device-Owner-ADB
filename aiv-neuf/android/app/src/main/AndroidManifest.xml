@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Manifeste d'AIV (com.jaivu.aiv) — la collecte continue et discrète du téléphone.
+
+  CE QU'IL DÉCLARE, ET POURQUOI CHAQUE LIGNE EXISTE
+  ============================================================
+  Permissions (aucune n'est « dangereuse », aucune ne donne accès à une donnée
+  personnelle) :
+    INTERNET                        envoyer les événements vers la porte
+    ACCESS_NETWORK_STATE            savoir si le réseau est là (ne pas essayer pour rien)
+    FOREGROUND_SERVICE              service de collecte permanent
+    FOREGROUND_SERVICE_DATA_SYNC    type du service (envoi vers le cloud)
+    FOREGROUND_SERVICE_SYSTEM_EXEMPTED  type du service (VPN enregistré)
+    POST_NOTIFICATIONS              la notification permanente du service
+    RECEIVE_BOOT_COMPLETED          reprendre après un redémarrage
+    QUERY_ALL_PACKAGES              voir les installations/désinstallations des autres
+                                    applications (sans elle, Android 11+ masque tout)
+
+  Aucune de ces permissions ne permet de lire un contact, un SMS, un journal d'appels,
+  un contenu d'écran, une position, le presse-papier ou un fichier. C'est le point le
+  plus important de ce fichier : AIV « voit tout » au sens des ÉVÉNEMENTS SYSTÈME, et
+  rien au sens du CONTENU.
+
+  CE QU'IL NE DÉCLARE PAS, VOLONTAIREMENT
+  ============================================================
+    READ_LOGS       permission `signature|privileged` : impossible à obtenir sans être
+                    le système. AIV ne lit pas logcat (c'est ADS qui l'accumule).
+    READ_CONTACTS, READ_SMS, READ_CALL_LOG, ACCESS_FINE_LOCATION, RECORD_AUDIO,
+    CAMERA, READ_EXTERNAL_STORAGE, READ_CLIPBOARD
+                    aucun de ces accès n'est nécessaire à ce que le produit promet.
+    BIND_DEVICE_ADMIN  AIV n'est PAS Device Owner : c'est ADS. AIV n'administre rien.
+    android:debuggable / android:allowBackup="true"
+                    rien ne doit sortir du téléphone, et un APK débuggable est un APK
+                    lisible.
+
+  COHÉRENCE VÉRIFIÉE (un composant déclaré = une classe qui existe) :
+    .AivApplication                 → AivApplication.kt
+    .ui.EcranPrincipal              → ui/EcranPrincipal.kt
+    .service.ServiceCollecte        → service/ServiceCollecte.kt
+    .service.RecepteurDemarrage     → service/RecepteurDemarrage.kt
+    .service.RecepteurRedemarrage   → service/RecepteurDemarrage.kt
+    .service.RecepteurEcran         → service/RecepteurDemarrage.kt
+    .service.RecepteurPaquets       → service/RecepteurDemarrage.kt
+    .trio.RecepteurTrio             → trio/RecepteurTrio.kt
+    .vpn.ServiceVpn                 → vpn/ServiceVpn.kt
+
+  Sources :
+    https://developer.android.com/guide/topics/manifest/manifest-intro
+    https://developer.android.com/reference/android/net/VpnService (permission et filtre)
+    https://developer.android.com/developer-android/connectivity/vpn#always-on (métadonnée)
+    https://developer.android.com/guide/topics/manifest/queries-element
+    https://developer.android.com/develop/background-work/services/fgs/service-types
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Réseau : uniquement vers l'hôte de la porte (liste blanche dans le code). -->
+    <!-- Canal de la famille JAIVU (ADS → AIV) : seules les apps signées par la même clé. -->
+    <permission
+        android:name="${permissionFamille}"
+        android:protectionLevel="signature" />
+    <uses-permission android:name="${permissionFamille}" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- 26 nov. (lot 4) : génération du réseau cellulaire (2G à 5G) dans etat_reseau. Permission
+         NORMALE (aucune demande à l'écran), Android 13+. Ne donne ni numéro, ni IMEI, ni position. -->
+    <uses-permission android:name="android.permission.READ_BASIC_PHONE_STATE" />
+
+    <!-- Service de collecte permanent. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Reprise après redémarrage. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!-- Voir les installations/désinstallations : sans elle, Android 11+ masque tout. -->
+    <uses-permission
+        android:name="android.permission.QUERY_ALL_PACKAGES"
+        tools:ignore="QueryAllPackagesPermission" />
+
+    <!--
+      Visibilité ciblée sur les trois membres du trio et les outils du propriétaire.
+      Elle ne remplace pas QUERY_ALL_PACKAGES (qu'on garde pour voir les installations),
+      mais elle documente l'intention et permet à l'écran d'afficher l'état du trio même
+      si QUERY_ALL_PACKAGES était retirée un jour.
+    -->
+    <queries>
+        <!-- Lot 25 nov. : le vrai paquet d'ADS (com.jaivu.ads était périmé). -->
+        <package android:name="${PAQUET_ADS}" />
+        <package android:name="${PAQUET_JARVIS}" />
+        <package android:name="com.termux" />
+        <package android:name="moe.shizuku.privileged.api" />
+        <package android:name="in.sunilpaulmathew.ashell" />
+        <package android:name="in.ac.tanish2k09.ashell" />
+    </queries>
+
+    <application
+        android:name=".AivApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/regles_extraction"
+        android:fullBackupContent="@xml/regles_sauvegarde"
+        android:icon="@mipmap/ic_launcher"
+
+        android:label="@string/nom_application"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Aiv"
+        android:usesCleartextTraffic="false"
+        tools:targetApi="35">
+
+        <!--
+          `usesCleartextTraffic="false"` : deux destinations seulement, toutes deux en HTTPS : la porte, et
+          (BF19, décision d'Erick du 29 nov. 2026) la passerelle de la chaîne, qui ne reçoit que des blocs chiffrés.
+          Aucune exception. Ce n'est pas un réglage : c'est la règle de transport du
+          produit, et elle est dans le manifeste, donc vérifiable sur l'APK.
+        -->
+
+        <!-- Écran unique : état, diagnostic, et les deux actions du propriétaire. -->
+        <activity
+            android:name=".ui.EcranPrincipal"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--
+          Service de collecte : type `dataSync` (envoi) et `systemExempted` (VPN
+          enregistré). Voir `ServiceCollecte.kt` pour le repli explicite si le type
+          combiné est refusé.
+        -->
+        <service
+            android:name=".service.ServiceCollecte"
+            android:exported="false"
+            android:foregroundServiceType="dataSync|systemExempted" />
+
+        <!--
+          Service VPN. La permission BIND_VPN_SERVICE garantit que seul le système
+          démarre ce service, et le filtre doit être exactement `android.net.VpnService`.
+          La métadonnée SUPPORTS_ALWAYS_ON vaut true : c'est ce qui permet à ADS (Device
+          Owner) d'inscrire AIV comme VPN toujours actif — le maintien après redémarrage
+          en dépend.
+        -->
+        <service
+            android:name=".vpn.ServiceVpn"
+            android:exported="true"
+            android:foregroundServiceType="systemExempted|dataSync"
+            android:permission="android.permission.BIND_VPN_SERVICE">
+            <intent-filter>
+                <action android:name="android.net.VpnService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.net.VpnService.SUPPORTS_ALWAYS_ON"
+                android:value="true" />
+        </service>
+
+        <!--
+          Récepteur du trio : AIV répond présent quand ADS le réveille.
+
+          `exported="true"` est OBLIGATOIRE : ADS est un autre paquet. Le code vérifie
+          l'émetteur (`intent.`package``) contre le trio et les outils du propriétaire, et
+          l'accusé ne contient qu'un digest de démarrage et un entier. La limite est
+          assumée et écrite dans `RecepteurTrio.kt`.
+        -->
+        <!-- Lot 25 nov. 2026 : permission FAMILLE + expéditeur réel (= ADS) vérifié dans
+             RecepteurTrio.kt (getSentFromPackage) ; avant : intent.package, donc tout le monde. -->
+        <receiver
+            android:name=".trio.RecepteurTrio"
+            android:exported="true"
+            android:permission="${permissionFamille}">
+            <intent-filter>
+                <action android:name="com.jaivu.ads.action.WAKE" />
+            </intent-filter>
+        </receiver>
+
+        <!--
+          ADS → AIV : UIDs vus dans le journal système, liste des apps protégées et relevé
+          AppOps (1.7.0, contrat : coeur/ContratAppOps.kt).
+          Deux verrous : permission de signature (ci-dessous) ET expéditeur réel vérifié
+          dans RecepteurFamille (getSentFromPackage). Contrat : coeur/FamilleContrat.kt.
+        -->
+        <receiver
+            android:name=".trio.RecepteurFamille"
+            android:exported="true"
+            android:permission="${permissionFamille}">
+            <intent-filter>
+                <action android:name="com.jaivu.ads.action.JOURNAL_UIDS" />
+                <action android:name="com.jaivu.ads.action.APPS_PROTEGEES" />
+                <action android:name="com.jaivu.ads.action.APPOPS" />
+                <!-- Lot 1 (AV1) : état de chaque app pour la pastille (coeur/ContratEtatsFamille.kt). -->
+                <action android:name="com.jaivu.ads.action.ETATS_FAMILLE" />
+                <action android:name="com.jaivu.ads.action.FAITS_JOURNAL" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Reprise après redémarrage et après mise à jour. -->
+        <receiver
+            android:name=".service.RecepteurDemarrage"
+            android:exported="true"
+            android:permission="android.permission.RECEIVE_BOOT_COMPLETED">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Redémarrage volontaire depuis l'écran (donc non exporté). -->
+        <receiver
+            android:name=".service.RecepteurRedemarrage"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="${applicationId}.action.REDEMARRER" />
+            </intent-filter>
+        </receiver>
+
+        <!--
+          Écran et verrouillage : broadcasts système, aucune permission, aucune donnée.
+          Un récepteur enregistré au manifeste est nécessaire : l'écran peut s'allumer
+          alors qu'AIV n'a pas de processus vivant.
+        -->
+        <receiver
+            android:name=".service.RecepteurEcran"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.SCREEN_ON" />
+                <action android:name="android.intent.action.SCREEN_OFF" />
+                <action android:name="android.intent.action.USER_PRESENT" />
+            </intent-filter>
+        </receiver>
+
+        <!--
+          Installations et désinstallations. Le schéma `package` est INDISPENSABLE :
+          sans lui, Android envoie le broadcast avec un `Uri` nul, et l'événement serait
+          vide. Le code vérifie ensuite que le nom est un nom de paquet technique.
+        -->
+        <receiver
+            android:name=".service.RecepteurPaquets"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.PACKAGE_ADDED" />
+                <action android:name="android.intent.action.PACKAGE_REMOVED" />
+                <action android:name="android.intent.action.PACKAGE_REPLACED" />
+                <data android:scheme="package" />
+            </intent-filter>
+        </receiver>
+        <!-- Pastille d'AIV (pastille/ServicePastille.kt) : déplaçable par appui long de 2 s.
+             Seul le système peut s'y lier (BIND_ACCESSIBILITY_SERVICE). -->
+        <service
+            android:name=".pastille.ServicePastille"
+            android:exported="false"
+            android:label="@string/nom_application"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/aiv_pastille" />
+        </service>
+        <!-- Fenêtre de la pastille (état, anomalie expliquée, remise à zéro, test). Non exportée. -->
+        <activity
+            android:name=".pastille.FenetrePastille"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:taskAffinity="com.jaivu.aiv.fenetre"
+            android:launchMode="singleTask"
+            android:theme="@style/Theme.Aiv.Fenetre" />
+        <!--
+          Écran des 24 mots (lot 3 du moteur, 26 nov.) : ui/EcranPhrase.kt. Non exporté, absent des
+          apps récentes, portrait fixe et aucun changement de configuration qui recréerait l'écran
+          (la phrase n'est jamais sauvegardée : la recréer la changerait). FLAG_SECURE est posé dans
+          le code. Personne ne l'ouvre encore : le branchement reste à décider.
+        -->
+        <activity
+            android:name=".ui.EcranPhrase"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|locale|layoutDirection|fontScale|density" />
+        <!-- AV10 : la sauvegarde sur Google One et la phrase de secours pour la récupérer (ui/EcranSauvegarde.kt).
+             Mêmes règles que l'écran des 24 mots : non exporté, absent des récentes, FLAG_SECURE dans le code. -->
+        <activity
+            android:name=".ui.EcranSauvegarde"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|locale|layoutDirection|fontScale|density" />
+        <!-- JV13 : lecture seule pour le connecteur du client (Jaivu). Famille seulement (signature). -->
+        <provider
+            android:name=".client.LectureClient"
+            android:authorities="${applicationId}.lecture_client"
+            android:exported="true"
+            android:permission="${permissionFamille}" />
+    </application>
+</manifest>

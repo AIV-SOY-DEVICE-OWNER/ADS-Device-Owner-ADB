@@ -1,0 +1,1683 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<issues format="6" by="lint 8.7.3" type="baseline" client="gradle" dependencies="true" name="AGP (8.7.3)" variant="all" version="8.7.3">
+
+    <issue
+        id="MissingPermission"
+        message="Missing permissions required by Build.getSerial: android.permission.READ_PRIVILEGED_PHONE_STATE"
+        errorLine1="                Build.getSerial()"
+        errorLine2="                ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/crypto/Identites.kt"
+            line="71"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="ApplySharedPref"
+        message="Consider using `apply()` instead; `commit` writes its data to persistent storage immediately, whereas `apply` will handle it in the background"
+        errorLine1="                edition.commit()"
+        errorLine2="                        ~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/AivApplication.kt"
+            line="534"
+            column="25"/>
+    </issue>
+
+    <issue
+        id="ApplySharedPref"
+        message="Consider using `apply()` instead; `commit` writes its data to persistent storage immediately, whereas `apply` will handle it in the background"
+        errorLine1="            p.edit().putBoolean(CLE_TROU_TUNNEL_ACTIF, true).remove(CLE_TROU_DEBUT).commit()"
+        errorLine2="                                                                                    ~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/AivApplication.kt"
+            line="538"
+            column="85"/>
+    </issue>
+
+    <issue
+        id="ApplySharedPref"
+        message="Consider using `apply()` instead; `commit` writes its data to persistent storage immediately, whereas `apply` will handle it in the background"
+        errorLine1="        p(c).edit().putString(&quot;taille_local&quot;, t).commit();"
+        errorLine2="                                                 ~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/design/commun/Apparence.java"
+            line="78"
+            column="50"/>
+    </issue>
+
+    <issue
+        id="ApplySharedPref"
+        message="Consider using `apply()` instead; `commit` writes its data to persistent storage immediately, whereas `apply` will handle it in the background"
+        errorLine1="        e.putBoolean(&quot;partout&quot;, partout).putString(&quot;commun&quot;, mode).putString(&quot;taille_commun&quot;, taille).putLong(&quot;seq&quot;, seq).putString(&quot;auteur&quot;, auteur).commit();"
+        errorLine2="                                                                                                                                                      ~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/design/commun/Apparence.java"
+            line="179"
+            column="151"/>
+    </issue>
+
+    <issue
+        id="ApplySharedPref"
+        message="Consider using `apply()` instead; `commit` writes its data to persistent storage immediately, whereas `apply` will handle it in the background"
+        errorLine1="            .putLong(com.jaivu.aiv.pastille.ServicePastille.CLE_ALERTE_ZERO, plusRecente).commit()"
+        errorLine2="                                                                                          ~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/ui/EcranAnomalies.kt"
+            line="429"
+            column="91"/>
+    </issue>
+
+    <issue
+        id="ApplySharedPref"
+        message="Consider using `apply()` instead; `commit` writes its data to persistent storage immediately, whereas `apply` will handle it in the background"
+        errorLine1="            .edit().putBoolean(CLE_VPN_TOUT, tout).commit()"
+        errorLine2="                                                   ~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/ui/EtatPublie.kt"
+            line="96"
+            column="52"/>
+    </issue>
+
+    <issue
+        id="ApplySharedPref"
+        message="Consider using `apply()` instead; `commit` writes its data to persistent storage immediately, whereas `apply` will handle it in the background"
+        errorLine1="                .putLong(ServicePastille.CLE_ALERTE_ZERO, plusRecente).commit()"
+        errorLine2="                                                                       ~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/pastille/FenetrePastille.kt"
+            line="236"
+            column="72"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 28 (current min is 26): `android.content.pm.PackageManager#FEATURE_STRONGBOX_KEYSTORE`"
+        errorLine1="            android.content.pm.PackageManager.FEATURE_STRONGBOX_KEYSTORE"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/crypto/CoffreKeystore.kt"
+            line="449"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 28 (current min is 26): `android.content.pm.PackageManager#GET_SIGNING_CERTIFICATES`"
+        errorLine1="        val drapeaux = PackageManager.GET_PERMISSIONS or PackageManager.GET_SIGNING_CERTIFICATES or"
+        errorLine2="                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="165"
+            column="58"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 34 (current min is 26): `android.content.pm.ServiceInfo#FOREGROUND_SERVICE_TYPE_SYSTEM_EXEMPTED`"
+        errorLine1="            noterType(android.content.pm.ServiceInfo.FOREGROUND_SERVICE_TYPE_SYSTEM_EXEMPTED)"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/service/ServiceCollecte.kt"
+            line="811"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 34 (current min is 26): `android.content.pm.ServiceInfo#FOREGROUND_SERVICE_TYPE_SYSTEM_EXEMPTED`"
+        errorLine1="                typePremierPlan = android.content.pm.ServiceInfo.FOREGROUND_SERVICE_TYPE_SYSTEM_EXEMPTED"
+        errorLine2="                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/vpn/ServiceVpn.kt"
+            line="260"
+            column="35"/>
+    </issue>
+
+    <issue
+        id="InternalInsetResource"
+        message="Using internal inset dimension resource `status_bar_height` is not supported"
+        errorLine1="            val id = resources.getIdentifier(&quot;status_bar_height&quot;, &quot;dimen&quot;, &quot;android&quot;)"
+        errorLine2="                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/pastille/ServicePastille.kt"
+            line="276"
+            column="22"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Exception requires API level 28 (current min is 26): `android.security.keystore.StrongBoxUnavailableException`"
+        errorLine1="    } catch (_: StrongBoxUnavailableException) {"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/crypto/CoffreKeystore.kt"
+            line="372"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 30 (current min is 29): `android.net.NetworkCapabilities#getOwnerUid`"
+        errorLine1="                (android.os.Build.VERSION.SDK_INT &lt; android.os.Build.VERSION_CODES.Q || c.ownerUid == android.os.Process.myUid())"
+        errorLine2="                                                                                          ~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/ui/EtatPublie.kt"
+            line="79"
+            column="91"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 31 (current min is 26): `android.security.keystore.KeyInfo#getSecurityLevel`"
+        errorLine1="                niveau = libelleNiveau(i.securityLevel); parAlgo = algo; break"
+        errorLine2="                                         ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/chaine/FermeurBlocs.kt"
+            line="204"
+            column="42"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 31 (current min is 26): `android.security.keystore.KeyInfo#getSecurityLevel`"
+        errorLine1="        libelleNiveau(i.securityLevel)"
+        errorLine2="                        ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/chaine/FermeurBlocs.kt"
+            line="326"
+            column="25"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 31 (current min is 26): `android.security.keystore.KeyInfo#getSecurityLevel`"
+        errorLine1="        libelleNiveau(i.securityLevel)"
+        errorLine2="                        ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/chaine/FermeurBlocs.kt"
+            line="331"
+            column="25"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 28 (current min is 26): `android.content.pm.PermissionInfo#getProtection`"
+        errorLine1="        val base = pi.protection"
+        errorLine2="                      ~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="82"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 28 (current min is 26): `android.content.pm.PermissionInfo#getProtectionFlags`"
+        errorLine1="        val drapeaux = pi.protectionFlags"
+        errorLine2="                          ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="83"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 30 (current min is 26): `android.content.pm.PackageManager#getInstallSourceInfo`"
+        errorLine1="        val s = contexte.packageManager.getInstallSourceInfo(paquet)"
+        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="141"
+            column="41"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 30 (current min is 26): `android.content.pm.InstallSourceInfo#getInstallingPackageName`"
+        errorLine1="            s.installingPackageName?.let { put(&quot;installateur&quot;, it) }"
+        errorLine2="              ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="143"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 30 (current min is 26): `android.content.pm.InstallSourceInfo#getInitiatingPackageName`"
+        errorLine1="            s.initiatingPackageName?.let { put(&quot;initiateur&quot;, it) }"
+        errorLine2="              ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="144"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 30 (current min is 26): `android.content.pm.InstallSourceInfo#getOriginatingPackageName`"
+        errorLine1="            s.originatingPackageName?.let { put(&quot;origine&quot;, it) }"
+        errorLine2="              ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="145"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 28 (current min is 26): `android.content.pm.PackageInfo#signingInfo`"
+        errorLine1="        val si = p.signingInfo ?: return emptyList&lt;String>() to emptyList()"
+        errorLine2="                 ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="151"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 28 (current min is 26): `android.content.pm.SigningInfo#getApkContentsSigners`"
+        errorLine1="        val actuels = (if (si.hasMultipleSigners()) si.apkContentsSigners else si.signingCertificateHistory?.takeLast(1)?.toTypedArray())"
+        errorLine2="                                                       ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="152"
+            column="56"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 28 (current min is 26): `android.content.pm.SigningInfo#getSigningCertificateHistory`"
+        errorLine1="        val actuels = (if (si.hasMultipleSigners()) si.apkContentsSigners else si.signingCertificateHistory?.takeLast(1)?.toTypedArray())"
+        errorLine2="                                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="152"
+            column="83"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 28 (current min is 26): `android.content.pm.SigningInfo#hasMultipleSigners`"
+        errorLine1="        val actuels = (if (si.hasMultipleSigners()) si.apkContentsSigners else si.signingCertificateHistory?.takeLast(1)?.toTypedArray())"
+        errorLine2="                              ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="152"
+            column="31"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 28 (current min is 26): `android.content.pm.SigningInfo#getSigningCertificateHistory`"
+        errorLine1="        val histo = if (si.hasMultipleSigners()) emptyList() else si.signingCertificateHistory?.map { sha256(it.toByteArray()) } ?: emptyList()"
+        errorLine2="                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="154"
+            column="70"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 28 (current min is 26): `android.content.pm.SigningInfo#hasMultipleSigners`"
+        errorLine1="        val histo = if (si.hasMultipleSigners()) emptyList() else si.signingCertificateHistory?.map { sha256(it.toByteArray()) } ?: emptyList()"
+        errorLine2="                           ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="154"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 33 (current min is 26): `android.content.pm.PackageManager#getInstalledPackages`"
+        errorLine1="            pm.getInstalledPackages(PackageManager.PackageInfoFlags.of(drapeaux.toLong()))"
+        errorLine2="               ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="169"
+            column="16"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 33 (current min is 26): `android.content.pm.PackageManager.PackageInfoFlags#of`"
+        errorLine1="            pm.getInstalledPackages(PackageManager.PackageInfoFlags.of(drapeaux.toLong()))"
+        errorLine2="                                                                    ~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="169"
+            column="69"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 33 (current min is 26): `android.content.pm.PackageManager#getPackageInfo`"
+        errorLine1="                try { pm.getPackageInfo(q.packageName, PackageManager.PackageInfoFlags.of(drapeaux.toLong())) } catch (x: Exception) { null }"
+        errorLine2="                         ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="173"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 33 (current min is 26): `android.content.pm.PackageManager.PackageInfoFlags#of`"
+        errorLine1="                try { pm.getPackageInfo(q.packageName, PackageManager.PackageInfoFlags.of(drapeaux.toLong())) } catch (x: Exception) { null }"
+        errorLine2="                                                                                       ~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="173"
+            column="88"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 28 (current min is 26): `android.content.pm.PackageInfo#getLongVersionCode`"
+        errorLine1="            val fiche = FicheEmpreinte(p.packageName, p.longVersionCode, ai.uid, ai.enabled, sig, histo,"
+        errorLine2="                                                        ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="192"
+            column="57"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 28 (current min is 26): `android.content.pm.PackageInfo#getLongVersionCode`"
+        errorLine1="            val niveau = regles?.let { NiveauxApps.niveauApp(perms, p.longVersionCode, it, null) }"
+        errorLine2="                                                                      ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="194"
+            column="71"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 28 (current min is 26): `android.content.pm.PackageInfo#getLongVersionCode`"
+        errorLine1="        o.put(&quot;version&quot;, JSONObject().put(&quot;version_name&quot;, p.versionName ?: JSONObject.NULL).put(&quot;version_code&quot;, p.longVersionCode)"
+        errorLine2="                                                                                                                  ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="283"
+            column="115"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 29 (current min is 26): `android.app.Service#startForeground`"
+        errorLine1="            service.startForeground(id, notification, type)"
+        errorLine2="                    ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/service/PremierPlan.kt"
+            line="74"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="`android:lineHeight` requires API level 28 (current min is 26)"
+        errorLine1="        &lt;item name=&quot;android:lineHeight&quot;>34sp&lt;/item>"
+        errorLine2="              ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/jv_styles.xml"
+            line="11"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="`android:lineHeight` requires API level 28 (current min is 26)"
+        errorLine1="        &lt;item name=&quot;android:lineHeight&quot;>28sp&lt;/item>"
+        errorLine2="              ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/jv_styles.xml"
+            line="18"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="`android:lineHeight` requires API level 28 (current min is 26)"
+        errorLine1="        &lt;item name=&quot;android:lineHeight&quot;>24sp&lt;/item>"
+        errorLine2="              ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/jv_styles.xml"
+            line="25"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="`android:lineHeight` requires API level 28 (current min is 26)"
+        errorLine1="        &lt;item name=&quot;android:lineHeight&quot;>18sp&lt;/item>"
+        errorLine2="              ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/jv_styles.xml"
+            line="32"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="`android:lineHeight` requires API level 28 (current min is 26)"
+        errorLine1="        &lt;item name=&quot;android:lineHeight&quot;>24sp&lt;/item>"
+        errorLine2="              ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/jv_styles.xml"
+            line="41"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="`android:lineHeight` requires API level 28 (current min is 26)"
+        errorLine1="        &lt;item name=&quot;android:lineHeight&quot;>18sp&lt;/item>"
+        errorLine2="              ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/jv_styles.xml"
+            line="47"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="`android:lineHeight` requires API level 28 (current min is 26)"
+        errorLine1="        &lt;item name=&quot;android:lineHeight&quot;>20sp&lt;/item>"
+        errorLine2="              ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/jv_styles.xml"
+            line="53"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="`android:lineHeight` requires API level 28 (current min is 26)"
+        errorLine1="        &lt;item name=&quot;android:lineHeight&quot;>20sp&lt;/item>"
+        errorLine2="              ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/jv_styles.xml"
+            line="60"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="`android:lineHeight` requires API level 28 (current min is 26)"
+        errorLine1="        &lt;item name=&quot;android:lineHeight&quot;>18sp&lt;/item>"
+        errorLine2="              ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/jv_styles.xml"
+            line="67"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="`android:lineHeight` requires API level 28 (current min is 26)"
+        errorLine1="        &lt;item name=&quot;android:lineHeight&quot;>20sp&lt;/item>"
+        errorLine2="              ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/jv_styles.xml"
+            line="73"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="`android:lineHeight` requires API level 28 (current min is 26)"
+        errorLine1="        &lt;item name=&quot;android:lineHeight&quot;>20sp&lt;/item>"
+        errorLine2="              ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/jv_styles.xml"
+            line="79"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="OldTargetApi"
+        message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details."
+        errorLine1="        targetSdk = 35"
+        errorLine2="        ~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="113"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `canTakeScreenshot` is only used in API level 30 and higher (current min is 26)"
+        errorLine1="    android:canTakeScreenshot=&quot;true&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/aiv_pastille.xml"
+            line="9"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="AppBundleLocaleChanges"
+        message="Found dynamic locale changes, but did not find corresponding Play Core library calls for downloading languages and splitting by language is not disabled in the `bundle` configuration"
+        errorLine1="                val cfg = Configuration(contexte.resources.configuration).apply { setLocale(Locale.ENGLISH) }"
+        errorLine2="                                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt"
+            line="103"
+            column="83"/>
+    </issue>
+
+    <issue
+        id="ForegroundServicePermission"
+        message="foregroundServiceType:systemExempted requires permission:[android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED] AND any permission in list:[android.permission.SCHEDULE_EXACT_ALARM, android.permission.USE_EXACT_ALARM]"
+        errorLine1="        &lt;service"
+        errorLine2="        ^">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="137"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="ForegroundServicePermission"
+        message="foregroundServiceType:systemExempted requires permission:[android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED] AND any permission in list:[android.permission.SCHEDULE_EXACT_ALARM, android.permission.USE_EXACT_ALARM]"
+        errorLine1="        &lt;service"
+        errorLine2="        ^">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="149"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="InflateParams"
+        message="Avoid passing `null` as the view root (needed to resolve layout parameters on the inflated layout&apos;s root element)"
+        errorLine1="        val l = layoutInflater.inflate(R.layout.fenetre_ligne, null, false)"
+        errorLine2="                                                               ~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/pastille/FenetrePastille.kt"
+            line="224"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.appcompat:appcompat than 1.7.1 is available: 1.8.0"
+        errorLine1="dependencies { implementation(&quot;androidx.appcompat:appcompat:1.7.1&quot;) }"
+        errorLine2="                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="5"
+            column="31"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of org.jetbrains.kotlin:kotlin-stdlib than 2.0.21 is available: 2.2.20"
+        errorLine1="    implementation(&quot;org.jetbrains.kotlin:kotlin-stdlib:2.0.21&quot;) // Apache-2.0"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="204"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.appcompat:appcompat than 1.7.1 is available: 1.8.0"
+        errorLine1="    implementation(&quot;androidx.appcompat:appcompat:1.7.1&quot;) // Apache-2.0 (styles du design JAIVU)"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="205"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of org.bouncycastle:bcprov-jdk18on than 1.78.1 is available: 1.79"
+        errorLine1="    implementation(&quot;org.bouncycastle:bcprov-jdk18on:1.78.1&quot;)"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="208"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of com.google.android.gms:play-services-auth than 21.2.0 is available: 22.0.0"
+        errorLine1="    implementation(&quot;com.google.android.gms:play-services-auth:21.2.0&quot;)"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="210"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="LockedOrientationActivity"
+        message="Expecting `android:screenOrientation=&quot;unspecified&quot;` or `&quot;fullSensor&quot;` for this activity so the user can use the application in any orientation and provide a great experience on Chrome OS devices"
+        errorLine1="            android:screenOrientation=&quot;portrait&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="283"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="LockedOrientationActivity"
+        message="Expecting `android:screenOrientation=&quot;unspecified&quot;` or `&quot;fullSensor&quot;` for this activity so the user can use the application in any orientation and provide a great experience on Chrome OS devices"
+        errorLine1="            android:screenOrientation=&quot;portrait&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="291"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="SwitchIntDef"
+        message="Don&apos;t use a constant here; expected one of: `TelephonyManager.NETWORK_TYPE_1xRTT`, `TelephonyManager.NETWORK_TYPE_CDMA`, `TelephonyManager.NETWORK_TYPE_EDGE`, `TelephonyManager.NETWORK_TYPE_EHRPD`, `TelephonyManager.NETWORK_TYPE_EVDO_0`, `TelephonyManager.NETWORK_TYPE_EVDO_A`, `TelephonyManager.NETWORK_TYPE_EVDO_B`, `TelephonyManager.NETWORK_TYPE_GPRS`, `TelephonyManager.NETWORK_TYPE_GSM`, `TelephonyManager.NETWORK_TYPE_HSDPA`, `TelephonyManager.NETWORK_TYPE_HSPA`, `TelephonyManager.NETWORK_TYPE_HSPAP`, `TelephonyManager.NETWORK_TYPE_HSUPA`, `TelephonyManager.NETWORK_TYPE_IDEN`, `TelephonyManager.NETWORK_TYPE_IWLAN`, `TelephonyManager.NETWORK_TYPE_LTE`, `TelephonyManager.NETWORK_TYPE_NR`, `TelephonyManager.NETWORK_TYPE_TD_SCDMA`, `TelephonyManager.NETWORK_TYPE_UMTS`, `TelephonyManager.NETWORK_TYPE_UNKNOWN`"
+        errorLine1="            null -> null"
+        errorLine2="            ~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/service/CollecteSysteme.kt"
+            line="125"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Should not restrict activity to fixed orientation. This may not be suitable for different form factors, causing the app to be letterboxed."
+        errorLine1="            android:screenOrientation=&quot;portrait&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="283"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Should not restrict activity to fixed orientation. This may not be suitable for different form factors, causing the app to be letterboxed."
+        errorLine1="            android:screenOrientation=&quot;portrait&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="291"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="        val id = c.resources.getIdentifier(&quot;aiv_journal_code_&quot; + k.lowercase().replace(Regex(&quot;[^a-z0-9_]&quot;), &quot;_&quot;), &quot;string&quot;, c.packageName)"
+        errorLine2="                             ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/ui/PhrasesAnomalie.kt"
+            line="103"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="        val id = c.resources.getIdentifier(&quot;aiv_journal_sorte_$s&quot;, &quot;string&quot;, c.packageName)"
+        errorLine2="                             ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/ui/PhrasesAnomalie.kt"
+            line="109"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="            val id = resources.getIdentifier(&quot;status_bar_height&quot;, &quot;dimen&quot;, &quot;android&quot;)"
+        errorLine2="                               ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/pastille/ServicePastille.kt"
+            line="276"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="            &lt;ImageButton android:id=&quot;@+id/bouton_menu&quot; android:layout_width=&quot;48dp&quot; android:layout_height=&quot;48dp&quot; android:background=&quot;@drawable/jv_bouton_barre&quot; android:contentDescription=&quot;@string/aiv_menu_ouvrir&quot; android:src=&quot;@drawable/jv_ic_menu&quot; android:tint=&quot;@color/jv_texte&quot; />"
+        errorLine2="                                                                                                                                                                                                                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/ecran_principal.xml"
+            line="12"
+            column="248"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableApis"
+        message="Use `TextViewCompat.setCompoundDrawableTintList()`"
+        errorLine1="            t.compoundDrawableTintList = null"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/ui/EcranPrincipal.kt"
+            line="197"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`"
+        errorLine1="                &lt;TextView android:id=&quot;@+id/menu_accueil&quot; style=&quot;@style/jv_LigneMenu&quot; android:drawableStart=&quot;@drawable/jv_ic_accueil&quot; android:text=&quot;@string/aiv_menu_accueil&quot; />"
+        errorLine2="                                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/ecran_principal.xml"
+            line="37"
+            column="86"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`"
+        errorLine1="                &lt;TextView android:id=&quot;@+id/menu_journal&quot; style=&quot;@style/jv_LigneMenu&quot; android:drawableStart=&quot;@drawable/jv_ic_document&quot; android:text=&quot;@string/aiv_menu_journal&quot; />"
+        errorLine2="                                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/ecran_principal.xml"
+            line="38"
+            column="86"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`"
+        errorLine1="                &lt;TextView android:id=&quot;@+id/menu_flux&quot; style=&quot;@style/jv_LigneMenu&quot; android:drawableStart=&quot;@drawable/jv_ic_parc&quot; android:text=&quot;@string/aiv_menu_flux&quot; />"
+        errorLine2="                                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/ecran_principal.xml"
+            line="39"
+            column="83"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`"
+        errorLine1="                &lt;TextView android:id=&quot;@+id/menu_anomalies&quot; style=&quot;@style/jv_LigneMenu&quot; android:drawableStart=&quot;@drawable/jv_ic_anomalie&quot; android:text=&quot;@string/aiv_menu_anomalies&quot; />"
+        errorLine2="                                                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/ecran_principal.xml"
+            line="40"
+            column="88"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`"
+        errorLine1="                &lt;TextView android:id=&quot;@+id/menu_applications&quot; style=&quot;@style/jv_LigneMenu&quot; android:drawableStart=&quot;@drawable/jv_ic_fichiers&quot; android:text=&quot;@string/aiv_menu_applications&quot; />"
+        errorLine2="                                                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/ecran_principal.xml"
+            line="41"
+            column="91"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`"
+        errorLine1="                &lt;TextView android:id=&quot;@+id/menu_observe&quot; style=&quot;@style/jv_LigneMenu&quot; android:drawableStart=&quot;@drawable/jv_ic_codes&quot; android:text=&quot;@string/aiv_menu_observe&quot; />"
+        errorLine2="                                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/ecran_principal.xml"
+            line="42"
+            column="86"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`"
+        errorLine1="                &lt;TextView android:id=&quot;@+id/menu_ads&quot; style=&quot;@style/jv_LigneMenu&quot; android:drawableStart=&quot;@drawable/jv_icone_ads&quot; android:text=&quot;@string/aiv_app_ads&quot; />"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/ecran_principal.xml"
+            line="45"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`"
+        errorLine1="                &lt;TextView android:id=&quot;@+id/menu_jaivu&quot; style=&quot;@style/jv_LigneMenu&quot; android:drawableStart=&quot;@drawable/jv_icone_jaivu&quot; android:text=&quot;@string/aiv_app_jaivu&quot; />"
+        errorLine2="                                                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/ecran_principal.xml"
+            line="46"
+            column="84"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`"
+        errorLine1="                &lt;TextView android:id=&quot;@+id/menu_navigateur&quot; style=&quot;@style/jv_LigneMenu&quot; android:drawableStart=&quot;@drawable/jv_icone_navigateur&quot; android:text=&quot;@string/aiv_app_navigateur&quot; />"
+        errorLine2="                                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/ecran_principal.xml"
+            line="47"
+            column="89"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`"
+        errorLine1="                &lt;TextView android:id=&quot;@+id/menu_reglages&quot; style=&quot;@style/jv_LigneMenu&quot; android:drawableStart=&quot;@drawable/jv_ic_reglages&quot; android:text=&quot;@string/aiv_menu_reglages&quot; />"
+        errorLine2="                                                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/ecran_principal.xml"
+            line="52"
+            column="87"/>
+    </issue>
+
+    <issue
+        id="MissingQuantity"
+        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
+        errorLine1="    &lt;plurals name=&quot;aiv_sites_app_resume&quot;>"
+        errorLine2="    ^">
+        <location
+            file="src/main/res/values-fr/strings.xml"
+            line="567"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="MissingQuantity"
+        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
+        errorLine1="    &lt;plurals name=&quot;aiv_sites_site_resume&quot;>"
+        errorLine2="    ^">
+        <location
+            file="src/main/res/values-fr/strings.xml"
+            line="571"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;event&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;config_ok&quot;>schema %1$s · fingerprint %2$s · %3$d event(s) per pass · queue capped at %4$d&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="29"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;queued&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;file_etat&quot;>%1$d queued · %2$d B · %3$d segment(s) · %4$d B on disk · %5$d refused · %6$d dropped&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="34"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;waiting&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_val_en_attente&quot;>%1$d waiting&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="90"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;correlated&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_val_correlation&quot;>%1$d correlated · %2$d alerts&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="91"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;events&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;fen_raison_seuil&quot;>Alert from an older version: AIV had noted %2$d events about %1$s (network and AppOps excluded). It was a plain count, removed in 1.7.1. Nothing was blocked.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="201"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;line&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_journal_erreurs&quot;>%1$d line(s) could not be displayed.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="243"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;apps&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_apps_entete&quot;>%1$d apps in the latest inventory. Each package is counted once.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="252"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;apps&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_apps_bloc_titre&quot;>%1$s · %2$d apps&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="254"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;declared&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_apps_uid_permissions&quot;>UID %1$d · %2$d declared permissions&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="262"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;dex&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_val_webview_absent&quot;>absent (measured: %1$d dex; %2$d utility reference tolerated)&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="281"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;more&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;fen_anomalie_autres_liste&quot;>And %1$d more: the full list is in AIV → Anomalies.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="295"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;periods&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_appops_periode&quot;>One reading every %1$d s; called inactive after %2$d periods without a reading.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="307"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;new&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_appops_releve&quot;>%1$d new accesses or rejections, %2$d packages, %3$d failed commands&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="314"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;during&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_appops_acces&quot;>%1$d during this start (%2$d readings received); %3$d since installation&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="316"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;rejected&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_appops_refus&quot;>%1$d rejected (last reason: %2$s); %3$d duplicate readings ignored; %4$d non-increasing numbers; %5$d accesses lost for lack of room&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="318"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;group&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_groupes_resume&quot;>%1$d group(s). Tap a row to see the details.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="324"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;occurrence&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_det_resume&quot;>Severity %1$s · %2$d occurrence(s) · level %3$s · %4$s&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="354"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;events&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_pourquoi_seuil&quot;>Alert from an older version: AIV had noted %2$d events about %1$s (network and AppOps excluded) since it was installed. It was a plain count, with no time window: it said nothing about the app\&apos;s behaviour. This rule no longer rings since 1.7.1. Nothing was blocked.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="358"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;network&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_flux_sans_identifiant&quot;>%1$d network events, but none carries a flow identifier: grouping impossible.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="390"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;flows&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_flux_resume&quot;>%1$d flows, %2$d groups. Without owner: %3$d (%4$d %%). Read from %5$d network events.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="391"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;network&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_flux_sans_id_part&quot;>%1$d network events without a flow identifier are not counted.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="393"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;flows&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_flux_det_compte&quot;>%1$d flows · %2$d with measured bytes · %3$d still open&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="409"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;event&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_flux_det_ligne&quot;>Flow %1$s · %2$s · UID %3$s · ↑ %4$s · ↓ %5$s · %6$s · %7$d event(s)&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="411"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;more&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_flux_det_autres&quot;>And %1$d more flow(s), counted but not shown.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="412"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;failures&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_val_seuils&quot;>%1$d MiB / %2$d s · %3$d failures&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="415"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;connections&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_pourquoi_echecs&quot;>%1$s had at least %2$d connections closed with an error or unreachable to this address within %3$d s, with no successful exchange with the same address during that time. Nothing was blocked.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="420"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;failed&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;fen_raison_echecs&quot;>%1$s had at least %2$d failed connections to the same address within %3$d s, with no successful exchange with it. Nothing was blocked.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="428"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;events&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_espace_texte&quot;>%1$d MiB free. %2$d events waiting in SQLite, none lost. Free some space.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="433"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;time&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_faits_fois_une&quot;>Seen %1$d time.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="470"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;times&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_faits_fois&quot;>Seen %1$d times, from %2$s to %3$s.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="471"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;other&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;fen_resume_famille_autres&quot;>And %1$d other app(s): see details.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="507"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;still&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_sites_ouverts&quot;> · %1$d still open&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="542"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;more&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_sites_autres&quot;>And %1$d more site(s), counted but not shown.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="543"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;files&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_sauv_trouves&quot;>%1$d files found (%2$d KB).&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="607"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;lines&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_ads_etat&quot;>ADS: %1$d lines received · %2$s · %3$d engine findings&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="613"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;times&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_ads_trafic_hors_aiv&quot;>%1$s: traffic seen by ADS but not by AIV · %2$d times · last %3$s&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="622"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;times&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;aiv_ads_arret_app&quot;>%1$s: crash or freeze while using the network · %2$d times · last %3$s&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="623"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="GetInstance"
+        message="ECB encryption mode should not be used (was &quot;AES/ECB/NoPadding&quot;)"
+        errorLine1="        Cipher.getInstance(&quot;AES/ECB/NoPadding&quot;).run { init(Cipher.ENCRYPT_MODE, SecretKeySpec(cle, &quot;AES&quot;)); doFinal(bloc) }"
+        errorLine2="                           ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/coeur/LecteurQuic.kt"
+            line="190"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="HardwareIds"
+        message="Using `getString` to get device identifiers is not recommended"
+        errorLine1="            Settings.Secure.getString("
+        errorLine2="            ^">
+        <location
+            file="src/main/java/com/jaivu/aiv/crypto/Identites.kt"
+            line="62"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="CustomX509TrustManager"
+        message="Implementing a custom `X509TrustManager` is error-prone and likely to be insecure. It is likely to disable certificate validation altogether, and is non-trivial to implement correctly without calling Android&apos;s default implementation."
+        errorLine1="        val gardien = object : X509TrustManager {"
+        errorLine2="                      ~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/reseau/EpingleTls.kt"
+            line="21"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; SDK_INT is always >= 26"
+        errorLine1="            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) startForegroundService(intention) else startService(intention)"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/ui/EcranPrincipal.kt"
+            line="460"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; SDK_INT is always >= 26"
+        errorLine1="                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) startForegroundService(intention) else startService(intention)"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/ui/EcranPrincipal.kt"
+            line="476"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; SDK_INT is always >= 26"
+        errorLine1="        val serie = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {"
+        errorLine2="                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/crypto/Identites.kt"
+            line="69"
+            column="25"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; SDK_INT is always >= 26"
+        errorLine1="            if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O) {"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/service/RecepteurDemarrage.kt"
+            line="67"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; SDK_INT is always >= 26"
+        errorLine1="                if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O) startForegroundService(intention) else startService(intention)"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/service/ServiceCollecte.kt"
+            line="389"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; SDK_INT is never &lt; 26"
+        errorLine1="        if (Build.VERSION.SDK_INT &lt; Build.VERSION_CODES.O) return"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/service/ServiceCollecte.kt"
+            line="650"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; SDK_INT is always >= 26"
+        errorLine1="        val constructeur = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {"
+        errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/service/ServiceCollecte.kt"
+            line="846"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; SDK_INT is never &lt; 26"
+        errorLine1="        if (Build.VERSION.SDK_INT &lt; Build.VERSION_CODES.O) return"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/service/ServiceCollecte.kt"
+            line="870"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; SDK_INT is always >= 26"
+        errorLine1="                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/service/ServiceCollecte.kt"
+            line="915"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; SDK_INT is always >= 26"
+        errorLine1="            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP_MR1) {"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/vpn/ServiceVpn.kt"
+            line="227"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; SDK_INT is always >= 26"
+        errorLine1="        val constructeur = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {"
+        errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/vpn/ServiceVpn.kt"
+            line="522"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; SDK_INT is never &lt; 26"
+        errorLine1="        if (Build.VERSION.SDK_INT &lt; Build.VERSION_CODES.O) return"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/vpn/ServiceVpn.kt"
+            line="546"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="This folder configuration (`v26`) is unnecessary; `minSdkVersion` is 26. Merge all the resources in this folder into `mipmap-anydpi`.">
+        <location
+            file="src/main/res/mipmap-anydpi-v26"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@color/jv_fond_profond` with a theme that also paints a background (inferred theme is `@style/Theme.Aiv`)"
+        errorLine1="    android:background=&quot;@color/jv_fond_profond&quot;>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/ecran_principal.xml"
+            line="8"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@color/jv_fond` with a theme that also paints a background (inferred theme is `@style/Theme.Aiv`)"
+        errorLine1="    android:background=&quot;@color/jv_fond&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/vue_a_venir.xml"
+            line="6"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@color/jv_fond` with a theme that also paints a background (inferred theme is `@style/Theme.Aiv`)"
+        errorLine1="    android:background=&quot;@color/jv_fond&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/vue_accueil.xml"
+            line="6"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@color/jv_fond` with a theme that also paints a background (inferred theme is `@style/Theme.Aiv`)"
+        errorLine1="    android:background=&quot;@color/jv_fond&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/vue_anomalies.xml"
+            line="6"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@color/jv_fond` with a theme that also paints a background (inferred theme is `@style/Theme.Aiv`)"
+        errorLine1="    android:background=&quot;@color/jv_fond&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/vue_journal.xml"
+            line="6"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@color/jv_fond` with a theme that also paints a background (inferred theme is `@style/Theme.Aiv`)"
+        errorLine1="    android:background=&quot;@color/jv_fond&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/vue_observe.xml"
+            line="6"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@color/jv_fond` with a theme that also paints a background (inferred theme is `@style/Theme.Aiv`)"
+        errorLine1="    android:background=&quot;@color/jv_fond&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/vue_reglages.xml"
+            line="6"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UselessParent"
+        message="This `ScrollView` layout or its `FrameLayout` parent is unnecessary"
+        errorLine1="    &lt;ScrollView"
+        errorLine2="     ~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fenetre_pastille.xml"
+            line="10"
+            column="6"/>
+    </issue>
+
+    <issue
+        id="TypographyDashes"
+        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
+        errorLine1="    &lt;string name=&quot;aiv_reg_avis_zdtun&quot;>The tunnel packet relay uses the zdtun library, Copyright (C) 2018-2021 Emanuele Faranda, under the GNU LGPL version 3. It is shipped unmodified, in a separate file (libzdtun.so) that can be replaced. Source code: github.com/emanuele-f/zdtun (commit 4a53fbbb). It includes uthash, Copyright (c) 2003-2020 Troy D. Hanson, BSD license. The full license texts are inside the application: assets/licences.&lt;/string>"
+        errorLine2="                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="187"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="TypographyDashes"
+        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
+        errorLine1="    &lt;string name=&quot;aiv_reg_avis_zdtun&quot;>Le relais des paquets du tunnel utilise la bibliothèque zdtun, Copyright (C) 2018-2021 Emanuele Faranda, sous licence GNU LGPL version 3. Elle est livrée non modifiée, dans un fichier séparé (libzdtun.so) que l\&apos;on peut remplacer. Son code source : github.com/emanuele-f/zdtun (commit 4a53fbbb). Elle contient uthash, Copyright (c) 2003-2020 Troy D. Hanson, licence BSD. Les textes complets des licences sont dans l\&apos;application : assets/licences.&lt;/string>"
+        errorLine2="                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-fr/strings.xml"
+            line="205"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="TypographyOther"
+        message="Replace (c) with copyright symbol © (&amp;#169;) ?"
+        errorLine1="    &lt;string name=&quot;aiv_reg_avis_zdtun&quot;>The tunnel packet relay uses the zdtun library, Copyright (C) 2018-2021 Emanuele Faranda, under the GNU LGPL version 3. It is shipped unmodified, in a separate file (libzdtun.so) that can be replaced. Source code: github.com/emanuele-f/zdtun (commit 4a53fbbb). It includes uthash, Copyright (c) 2003-2020 Troy D. Hanson, BSD license. The full license texts are inside the application: assets/licences.&lt;/string>"
+        errorLine2="                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="187"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="TypographyOther"
+        message="Replace (c) with copyright symbol © (&amp;#169;) ?"
+        errorLine1="    &lt;string name=&quot;aiv_reg_avis_zdtun&quot;>Le relais des paquets du tunnel utilise la bibliothèque zdtun, Copyright (C) 2018-2021 Emanuele Faranda, sous licence GNU LGPL version 3. Elle est livrée non modifiée, dans un fichier séparé (libzdtun.so) que l\&apos;on peut remplacer. Son code source : github.com/emanuele-f/zdtun (commit 4a53fbbb). Elle contient uthash, Copyright (c) 2003-2020 Troy D. Hanson, licence BSD. Les textes complets des licences sont dans l\&apos;application : assets/licences.&lt;/string>"
+        errorLine2="                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-fr/strings.xml"
+            line="205"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="                text = (if (oui) &quot;✓ &quot; else &quot;&quot;) + libelleSource(src) + (nb[src]?.let { &quot; · $it&quot; } ?: &quot;&quot;)"
+        errorLine2="                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/ui/EcranPrincipal.kt"
+            line="611"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="                text = (if (oui) &quot;✓ &quot; else &quot;&quot;) + libelleSource(src) + (nb[src]?.let { &quot; · $it&quot; } ?: &quot;&quot;)"
+        errorLine2="                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/ui/EcranPrincipal.kt"
+            line="611"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="            text = json + &quot;\n\n&quot; + getString(if (envoye) R.string.aiv_journal_envoye else R.string.aiv_journal_attente)"
+        errorLine2="                   ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/ui/EcranPrincipal.kt"
+            line="797"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="            text = json + &quot;\n\n&quot; + getString(if (envoye) R.string.aiv_journal_envoye else R.string.aiv_journal_attente)"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/ui/EcranPrincipal.kt"
+            line="797"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="            text = json + &quot;\n\n&quot; + getString(if (envoye) R.string.aiv_journal_envoye else R.string.aiv_journal_attente)"
+        errorLine2="                          ~~~~~~">
+        <location
+            file="src/main/java/com/jaivu/aiv/ui/EcranPrincipal.kt"
+            line="797"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="RtlSymmetry"
+        message="When you define `paddingStart` you should probably also define `paddingEnd` for right-to-left symmetry"
+        errorLine1="                &lt;TextView style=&quot;@style/jv_titre_section&quot; android:layout_width=&quot;match_parent&quot; android:layout_height=&quot;wrap_content&quot; android:layout_marginTop=&quot;@dimen/jv_espace_4&quot; android:layout_marginBottom=&quot;@dimen/jv_espace_1&quot; android:paddingStart=&quot;@dimen/jv_espace_3&quot; android:text=&quot;@string/aiv_groupe_apps&quot; />"
+        errorLine2="                                                                                                                                                                                                                                  ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/ecran_principal.xml"
+            line="44"
+            column="227"/>
+    </issue>
+
+</issues>
