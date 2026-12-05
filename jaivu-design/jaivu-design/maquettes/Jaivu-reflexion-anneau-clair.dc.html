@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Jaivu — l'anneau de réflexion, mode clair</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#0B6E87}a:hover{color:#0F1B2D}
+input::placeholder{color:#4D5D75;opacity:1}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; display: flex; flex-direction: column; overflow: hidden; background: #F2F6FB; color: #0F1B2D; font-family: system-ui, Roboto, sans-serif">
+<header style="display: flex; align-items: center; gap: 12px; min-height: 57px; box-sizing: border-box; padding: 0 16px 0 4px; background: #E6EDF6; border-bottom: 1px solid #CFD9E6; flex: none; padding-left: 20px">
+<div style="display: flex; flex-direction: column; flex-grow: 1; min-width: 0"><span style="font-size: 17px; line-height: 24px; font-weight: 700; color: #0F1B2D">L'anneau de réflexion</span><span style="font-size: 13px; line-height: 18px; color: #4D5D75">Animation, image par image</span></div>
+</header>
+<main style="flex-grow: 1; min-height: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; padding: 16px 20px 24px">
+<div style="display: flex; justify-content: space-between; gap: 4px; padding: 8px 0"><div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><svg width="56" height="56" viewBox="0 0 512 512" aria-hidden="true" style="flex: none"><path d="M304 166V290a50 50 0 0 1-100 0" fill="none" stroke="#0F1B2D" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="212" cy="182" r="26" fill="#0B6E87"></circle><ellipse cx="256" cy="256" rx="200" ry="200.0" fill="none" stroke="#FB923C" stroke-width="34" transform="rotate(0 256 256)"></ellipse></svg><span style="font-size: 13px; line-height: 18px; color: #4D5D75">0 s</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><svg width="56" height="56" viewBox="0 0 512 512" aria-hidden="true" style="flex: none"><path d="M304 166V290a50 50 0 0 1-100 0" fill="none" stroke="#0F1B2D" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="212" cy="182" r="26" fill="#0B6E87"></circle><ellipse cx="256" cy="256" rx="200" ry="153.2" fill="none" stroke="#FB923C" stroke-width="34" transform="rotate(-30 256 256)"></ellipse></svg><span style="font-size: 13px; line-height: 18px; color: #4D5D75">0,25 s</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><svg width="56" height="56" viewBox="0 0 512 512" aria-hidden="true" style="flex: none"><path d="M304 166V290a50 50 0 0 1-100 0" fill="none" stroke="#0F1B2D" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="212" cy="182" r="26" fill="#0B6E87"></circle><ellipse cx="256" cy="256" rx="200" ry="68.4" fill="none" stroke="#FB923C" stroke-width="34" transform="rotate(20 256 256)"></ellipse></svg><span style="font-size: 13px; line-height: 18px; color: #4D5D75">0,5 s</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><svg width="56" height="56" viewBox="0 0 512 512" aria-hidden="true" style="flex: none"><path d="M304 166V290a50 50 0 0 1-100 0" fill="none" stroke="#0F1B2D" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="212" cy="182" r="26" fill="#0B6E87"></circle><ellipse cx="256" cy="256" rx="200" ry="153.2" fill="none" stroke="#FB923C" stroke-width="34" transform="rotate(60 256 256)"></ellipse></svg><span style="font-size: 13px; line-height: 18px; color: #4D5D75">0,75 s</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><svg width="56" height="56" viewBox="0 0 512 512" aria-hidden="true" style="flex: none"><path d="M304 166V290a50 50 0 0 1-100 0" fill="none" stroke="#0F1B2D" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="212" cy="182" r="26" fill="#0B6E87"></circle><ellipse cx="256" cy="256" rx="200" ry="200.0" fill="none" stroke="#FB923C" stroke-width="34" transform="rotate(0 256 256)"></ellipse></svg><span style="font-size: 13px; line-height: 18px; color: #4D5D75">1 s</span></div></div>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: #0F1B2D">Tant que Jaivu réfléchit, l'anneau orange tourne et bascule autour du J, en boucle d'environ une seconde.</p>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: #0F1B2D">Quand la réponse est finie, il s'arrête à plat : c'est le logo.</p>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: #0F1B2D">La ligne d'étape change à chaque étape, et une lueur glisse sur le texte de gauche à droite.</p>
+<p style="margin: 0; font-size: 13px; line-height: 18px; color: #4D5D75">Si « Supprimer les animations » est activé dans Android, l'anneau reste immobile et seul le texte de l'étape change.</p>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

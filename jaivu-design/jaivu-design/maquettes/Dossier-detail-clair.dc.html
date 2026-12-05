@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>AIV — détail d'une permission, mode clair</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#0B6E87}a:hover{color:#0F1B2D}
+input::placeholder{color:#4D5D75;opacity:1}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; box-sizing: border-box; display: flex; flex-direction: column; overflow: hidden; background: #F2F6FB; color: #0F1B2D; font-family: system-ui, Roboto, sans-serif">
+<div aria-hidden="true" style="position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: rgba(7, 12, 22, 0.6)"></div>
+<div role="dialog" aria-label="Détail de la permission" style="position: relative; margin-top: auto; display: flex; flex-direction: column; gap: 16px; padding: 12px 20px 24px; background: #FFFFFF; border-top: 1px solid #CFD9E6; border-radius: 12px 12px 0 0">
+<span aria-hidden="true" style="align-self: center; width: 40px; height: 4px; border-radius: 999px; background: #6F8098"></span>
+<h1 style="margin: 0; font-size: 17px; line-height: 24px; font-weight: 700; color: #0F1B2D">Détail de la permission</h1>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 2px; padding-bottom: 12px; border-bottom: 1px solid #CFD9E6"><span style="font-size: 13px; line-height: 18px; color: #4D5D75">Nom</span><span style="font-family: ui-monospace, 'Roboto Mono', monospace; font-size: 14px; line-height: 20px; color: #0F1B2D; overflow-wrap: anywhere">com.sec.android.provider.badge.permission.WRITE</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding-bottom: 12px; border-bottom: 1px solid #CFD9E6"><span style="font-size: 13px; line-height: 18px; color: #4D5D75">Libellé</span><span style="margin: 0; font-size: 14px; line-height: 20px; color: #0F1B2D">Écriture notif. de badge</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding-bottom: 12px; border-bottom: 1px solid #CFD9E6"><span style="font-size: 13px; line-height: 18px; color: #4D5D75">Description</span><span style="margin: 0; font-size: 14px; line-height: 20px; color: #0F1B2D">Cette application permet de lire le nombre de notifications de badge qui sont reçues sur l'appareil.</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding-bottom: 12px; border-bottom: 1px solid #CFD9E6"><span style="font-size: 13px; line-height: 18px; color: #4D5D75">Protection</span><span style="font-family: ui-monospace, 'Roboto Mono', monospace; font-size: 14px; line-height: 20px; color: #0F1B2D; overflow-wrap: anywhere">Signature (niveau 18)</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding-bottom: 12px; border-bottom: 1px solid #CFD9E6"><span style="font-size: 13px; line-height: 18px; color: #4D5D75">État</span><span style="font-family: ui-monospace, 'Roboto Mono', monospace; font-size: 14px; line-height: 20px; color: #0F1B2D; overflow-wrap: anywhere">Accordée</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding-bottom: 12px; border-bottom: 1px solid #CFD9E6"><span style="font-size: 13px; line-height: 18px; color: #4D5D75">Retrait</span><span style="margin: 0; font-size: 14px; line-height: 20px; color: #0F1B2D">Non applicable : permission d'installation, de signature ou interne</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding-bottom: 12px; border-bottom: 1px solid #CFD9E6"><span style="font-size: 13px; line-height: 18px; color: #4D5D75">Examen</span><span style="margin: 0; font-size: 14px; line-height: 20px; color: #0F1B2D">Autre droit, examen individuel</span></div>
+</div>
+<div style="display: flex; gap: 12px">
+<button type="button" style="min-height: 48px; box-sizing: border-box; padding: 0 20px; border-radius: 12px; font-family: inherit; font-size: 15px; line-height: 20px; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid #6F8098; background: transparent; color: #0B6E87; flex-grow: 1">Réglages Android</button>
+<a href="Dossier-tableau-clair.dc.html" style="min-height: 48px; box-sizing: border-box; padding: 0 20px; border-radius: 12px; font-family: inherit; font-size: 15px; line-height: 20px; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid #6F8098; background: transparent; color: #0B6E87; flex-grow: 1; text-decoration: none">Fermer</a>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

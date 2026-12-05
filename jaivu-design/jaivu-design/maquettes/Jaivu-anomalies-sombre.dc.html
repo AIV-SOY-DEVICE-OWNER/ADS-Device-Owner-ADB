@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Jaivu — anomalies, mode sombre</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#22D3EE}a:hover{color:#E7EDF7}
+input::placeholder{color:#9AA9C2;opacity:1}
+</style>
+</helmet>
+<div style="width: 390px; height: 960px; box-sizing: border-box; display: flex; flex-direction: column; overflow: hidden; background: #0B1220; color: #E7EDF7; font-family: system-ui, Roboto, sans-serif">
+<header style="display: flex; align-items: center; gap: 12px; min-height: 57px; box-sizing: border-box; padding: 0 16px 0 4px; background: #070C16; border-bottom: 1px solid #22304A; flex: none">
+<button type="button" aria-label="Ouvrir le menu" style="width: 48px; height: 48px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 12px; background: transparent; color: #E7EDF7; flex: none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+<img src="/_blob/88ad0090be2d329784c170f2ec923b10" alt="" style="width: 32px; height: 32px; flex: none">
+<div style="display: flex; flex-direction: column; flex-grow: 1; min-width: 0"><span style="font-size: 17px; line-height: 24px; font-weight: 700; color: #E7EDF7">Anomalies</span><span style="font-size: 13px; line-height: 18px; color: #9AA9C2">Jaivu</span></div>
+<span style="display: inline-flex; align-items: center; gap: 8px; min-height: 28px; box-sizing: border-box; padding: 0 12px; border-radius: 999px; border: 1px solid #22304A; background: #131C2E; color: #E7EDF7; font-size: 13px; line-height: 18px; white-space: nowrap; flex: none"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true" style="flex: none"><circle cx="5" cy="5" r="5" fill="#34D399"></circle></svg>Connecté</span>
+</header>
+<main style="flex-grow: 1; min-height: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; padding: 16px 20px 24px">
+<p style="margin: 0; font-size: 13px; line-height: 18px; color: #9AA9C2">Jaivu ouvre une conversation seulement pour une anomalie grave. Les autres ont un rapport.</p>
+<div role="group" aria-label="Afficher" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; padding: 4px; background: #070C16; border: 1px solid #5F7397; border-radius: 12px">
+<button type="button" aria-pressed="true" style="min-height: 44px; padding: 0 8px; border: 0; border-radius: 8px; background: #E7EDF7; color: #0B1220; font-family: inherit; font-size: 15px; line-height: 20px; font-weight: 600">Avec conversation</button>
+<button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 8px; border: 0; border-radius: 8px; background: transparent; color: #9AA9C2; font-family: inherit; font-size: 15px; line-height: 20px; font-weight: 600">Toutes</button>
+</div>
+<h2 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #22D3EE">Aujourd'hui</h2>
+<a href="Jaivu-anomalie-conversation-sombre.dc.html" style="display: flex; flex-direction: column; gap: 8px; padding: 16px; background: #131C2E; border: 1px solid #22304A; border-left: 4px solid #FB923C; border-radius: 12px; color: #E7EDF7; text-decoration: none">
+<span style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px"><span style="font-family: ui-monospace, 'Roboto Mono', monospace; font-size: 13px; line-height: 18px; color: #9AA9C2">N° 0412</span><span style="font-size: 13px; line-height: 18px; color: #9AA9C2">14:02</span></span>
+<span style="margin: 0; font-size: 16px; line-height: 22px; font-weight: 600; color: #E7EDF7">ADS a suspendu Lampe de poche</span>
+<span style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap"><span style="display: inline-flex; align-items: center; gap: 6px; min-height: 24px; box-sizing: border-box; padding: 0 10px; border-radius: 999px; border: 1px solid #FB923C; background: #2A1C12; color: #FB923C; font-size: 12px; line-height: 16px; font-weight: 600; white-space: nowrap"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 18l-2 3V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H8z"></path></svg>Ouverte par Jaivu</span><span style="display: inline-flex; align-items: center; gap: 6px; color: #FB923C; font-size: 13px; line-height: 18px; font-weight: 600"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>En cours</span></span>
+</a>
+<h2 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #22D3EE">Cette semaine</h2>
+<a href="Jaivu-anomalie-conversation-sombre.dc.html" style="display: flex; flex-direction: column; gap: 8px; padding: 16px; background: #131C2E; border: 1px solid #22304A; border-left: 4px solid #FB923C; border-radius: 12px; color: #E7EDF7; text-decoration: none">
+<span style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px"><span style="font-family: ui-monospace, 'Roboto Mono', monospace; font-size: 13px; line-height: 18px; color: #9AA9C2">N° 0398</span><span style="font-size: 13px; line-height: 18px; color: #9AA9C2">lun. 09:41</span></span>
+<span style="margin: 0; font-size: 16px; line-height: 22px; font-weight: 600; color: #E7EDF7">Une app a tenté de s'installer seule</span>
+<span style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap"><span style="display: inline-flex; align-items: center; gap: 6px; min-height: 24px; box-sizing: border-box; padding: 0 10px; border-radius: 999px; border: 1px solid #FB923C; background: #2A1C12; color: #FB923C; font-size: 12px; line-height: 16px; font-weight: 600; white-space: nowrap"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 18l-2 3V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H8z"></path></svg>Ouverte par Jaivu</span><span style="display: inline-flex; align-items: center; gap: 6px; color: #34D399; font-size: 13px; line-height: 18px; font-weight: 600"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="9"></circle><path d="M8 12.3l2.6 2.6L16 9.4"></path></svg>Réglée</span></span>
+</a>
+<a href="Jaivu-anomalie-conversation-sombre.dc.html" style="display: flex; flex-direction: column; gap: 8px; padding: 16px; background: #131C2E; border: 1px solid #22304A; border-left: 4px solid #FB923C; border-radius: 12px; color: #E7EDF7; text-decoration: none">
+<span style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px"><span style="font-family: ui-monospace, 'Roboto Mono', monospace; font-size: 13px; line-height: 18px; color: #9AA9C2">N° 0387</span><span style="font-size: 13px; line-height: 18px; color: #9AA9C2">sam. 22:15</span></span>
+<span style="margin: 0; font-size: 16px; line-height: 22px; font-weight: 600; color: #E7EDF7">ADS a coupé une page hostile dans le Navigateur</span>
+<span style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap"><span style="display: inline-flex; align-items: center; gap: 6px; min-height: 24px; box-sizing: border-box; padding: 0 10px; border-radius: 999px; border: 1px solid #FB923C; background: #2A1C12; color: #FB923C; font-size: 12px; line-height: 16px; font-weight: 600; white-space: nowrap"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 18l-2 3V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H8z"></path></svg>Ouverte par Jaivu</span><span style="display: inline-flex; align-items: center; gap: 6px; color: #34D399; font-size: 13px; line-height: 18px; font-weight: 600"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="9"></circle><path d="M8 12.3l2.6 2.6L16 9.4"></path></svg>Réglée</span></span>
+</a>
+<a href="Jaivu-forfait-sombre.dc.html" style="display: flex; flex-direction: column; gap: 12px; padding: 16px; background: #131C2E; border: 1px solid #22304A; border-radius: 12px; flex-direction: row; align-items: center; text-decoration: none; color: #E7EDF7">
+<span style="display: flex; flex-direction: column; flex-grow: 1; min-width: 0"><span style="margin: 0; font-size: 16px; line-height: 22px; font-weight: 600; color: #E7EDF7">Forfait d'IA</span><span style="font-size: 13px; line-height: 18px; color: #9AA9C2">Il te reste 22,5 % de ta journée</span></span>
+<span aria-hidden="true" style="display: flex; color: #9AA9C2"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M9 5l7 7-7 7"></path></svg></span>
+</a>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":960}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
