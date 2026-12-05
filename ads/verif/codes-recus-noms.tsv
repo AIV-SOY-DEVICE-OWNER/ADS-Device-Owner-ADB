@@ -1,0 +1,138 @@
+aiv.tunnel_absent	Tunnel absent	Tunnel missing
+aiv.tunnel_tombe	Tunnel perdu	Tunnel lost
+aiv.tunnel_revoque	Tunnel pris par un autre VPN	Tunnel taken by another VPN
+aiv.tunnel_refuse	Tunnel refusé au démarrage	Tunnel refused at start
+aiv.socket_non_protege	Envoi hors de la protection du tunnel	Sending outside tunnel protection
+aiv.flux_pertes	Flux réseau perdus	Network flows lost
+aiv.portee_test	Capture limitée au test	Capture limited to test
+aiv.muette	Collecte arrêtée	Collection stopped
+aiv.premier_plan_refuse	Service refusé au premier plan	Foreground service refused
+aiv.premier_plan_expire	Service coupé après 6 h	Service cut after 6 h
+aiv.collecte_retardee	Collecte en retard	Collection delayed
+aiv.anomalie_tour	Erreur dans un tour	Error in a round
+aiv.envoi_bloque	Envoi bloqué	Sending blocked
+aiv.envoi_refuse	Relais qui refuse le téléphone	Relay refuses the phone
+aiv.identite_absente	Identité pour le relais absente	Relay identity missing
+aiv.envoi_coupe	Envoi coupé par la personne	Sending turned off by the person
+aiv.accuse_different	Reçu qui ne correspond pas	Receipt does not match
+aiv.envoi_echec	Envois en échec	Sending failures
+aiv.envoi_jamais	Rien encore envoyé	Nothing sent yet
+aiv.file_debordement	File d'envoi qui déborde	Sending queue overflowing
+aiv.file_saturee	File d'envoi saturée	Sending queue full
+aiv.file_jetes	Événements sortis de la file	Events taken out of the queue
+aiv.chargement	File en chargement	Queue loading
+aiv.chargement_erreur	File non rechargée	Queue not reloaded
+aiv.garde_echec	Réserve en échec	Reserve failing
+aiv.quarantaine	Lignes du journal abîmées	Damaged log lines
+aiv.ecriture_refusee	Écritures refusées	Writes refused
+aiv.sceau_absent	Journal non scellé	Log not sealed
+aiv.cle_logicielle	Clé hors de la puce	Key outside the chip
+aiv.cles_non_posees	Clés d'identité non posées	Identity keys not set
+aiv.espace_faible	Place qui baisse	Space getting low
+aiv.espace_critique	Place critique	Critical space
+aiv.ads_pas_vu	ADS pas encore vu	ADS not seen yet
+aiv.ads_absent	ADS absent	ADS missing
+aiv.accuse_non_emis	Accusé de vie non envoyé	Alive signal not sent
+aiv.refus	Messages d'ADS refusés	ADS messages refused
+aiv.appops	Relevé AppOps arrêté	AppOps reading stopped
+aiv.appops_pertes	Relevés AppOps perdus	AppOps readings lost
+aiv.alerte_non_vue	Alerte non vue	Unseen alert
+aiv.moteur_arrete	Corrélation arrêtée	Correlation stopped
+aiv.regle_inconnue	Règle inconnue	Unknown rule
+aiv.regles_invalides	Règles des niveaux invalides	Invalid level rules
+aiv.inventaire_ancien	Inventaire ancien	Old inventory
+aiv.webview	WebView non vérifiée	WebView not checked
+aiv.accessibilite_coupee	Pastille d'accessibilité coupée	Accessibility badge off
+aiv.texte_pastille	Texte de la pastille faux	Badge text wrong
+aiv.horloge_derive	Heure murale qui dérive	Wall time drifting
+aiv.horloge_absente	Horloge indisponible	Clock unavailable
+aiv.pas_repartie	AIV pas repartie après redémarrage	AIV not back after reboot
+aiv.config_refusee	Configuration refusée	Configuration refused
+aiv.logcat_chez_ads	Journaux tenus par ADS	Logs held by ADS
+aiv.journal_affichage	Lignes du journal non affichables	Log lines not displayable
+aiv.flux_ecran	Écran des flux incomplet	Flow screen incomplete
+aiv.famille_absente	App de la famille absente	Family app missing
+aiv.alerte_incomplete	Alerte moins précise	Less precise alert
+aiv.compteurs	Compteurs à balayer	Counters to review
+aiv.alertes_bornees	Alertes anciennes oubliées	Old alerts forgotten
+aiv.boot_id_different	Démarrage différent d'ADS	Boot differs from ADS
+jarvis.lien_non_mesure	Lien non mesuré	Link not measured
+jarvis.hors_ligne	Plus d'ordres ni de réponses	No more orders or answers
+jarvis.porte_fermee	Porte fermée	Gate closed
+jarvis.porte_erreur	Porte en erreur	Gate error
+jarvis.journal_altere	Journal de la porte abîmé	Gate log damaged
+jarvis.ecriture_impossible	Écriture impossible	Writing impossible
+jarvis.lecture_trop_grande	Réponse trop grande	Answer too large
+jarvis.signature_trop_longue	Message trop long pour la signature	Message too long to sign
+jarvis.heure	Heure hors fenêtre	Time out of window
+jarvis.entree_ecoute	Port 47321 déjà pris	Port 47321 already taken
+jarvis.entree_reprise	Entrée locale refusée par Android	Local entry refused by Android
+jarvis.entree_refus	Requête refusée par l'entrée	Request refused by the entry
+jarvis.reponse_evincee	Réponse gardée perdue	Kept answer lost
+jarvis.sans_source	Conversation sans source	Conversation without source
+jarvis.source_muette	Source externe muette	External source silent
+jarvis.modele_refus	Le modèle ne répond plus	The model no longer answers
+jarvis.cle_modele	Clé du modèle absente	Model key missing
+jarvis.signature_fausse	Message non signé écarté	Unsigned message dropped
+jarvis.session	Session absente ou refusée	Session missing or refused
+jarvis.message_non_garde	Long message non gardé	Long message not kept
+jarvis.depot_illisible	Dépôt illisible	Store unreadable
+jarvis.veille_arretee	Veille des projets arrêtée	Project watch stopped
+jarvis.veille_tache	Veille arrêtée app fermée	Watch stopped when app closed
+jarvis.projet_non_signe	Message de projet non signé	Unsigned project message
+jarvis.projet_refus	Écriture de projet refusée	Project write refused
+jarvis.suivi	claude-termux pas prévenu	claude-termux not told
+jarvis.notif_refusee	Notifications refusées	Notifications refused
+jarvis.canal_coupe	Canal de notification coupé	Notification channel off
+jarvis.micro_retire	Micro retiré	Microphone removed
+jarvis.micro_service	Micro retiré au service vocal	Microphone removed from voice service
+jarvis.dictee	Dictée indisponible	Dictation unavailable
+jarvis.connecteur_non_prouve	Connecteur non prouvé	Connector not proven
+jarvis.revocation_echouee	Révocation non déposée	Revocation not filed
+jarvis.connecteur_injoignable	Connecteur injoignable	Connector unreachable
+jarvis.mcp_sans_adresse	Serveurs MCP sans adresse	MCP servers without address
+jarvis.terminal_coupe	Terminal coupé	Terminal cut
+jarvis.journal_taille	Journal sans borne	Unbounded log
+jarvis.langue_test	Test de langue refusé	Language test refused
+nav.adresse_illisible	Adresse illisible	Unreadable address
+nav.page_injoignable	Page injoignable	Page unreachable
+nav.page_trop_grosse	Page trop grosse	Page too large
+nav.redirection_refusee	Redirections refusées	Redirects refused
+nav.http_erreur	Erreur du site	Site error
+nav.pas_html	Pas une page web	Not a web page
+nav.design_borne	Design en partie copié	Design partly copied
+nav.catalogue_vide	Catalogue des traqueurs illisible	Tracker catalog unreadable
+nav.page_douteuse	Page douteuse	Suspicious page
+nav.page_coupee	Page hostile coupée	Hostile page cut
+nav.sans_coupure	Coupure impossible hors Lecture	Cut impossible outside Reading
+nav.formulaire	Formulaire bloqué	Form blocked
+nav.laisse_absente	Laisse absente	Leash missing
+nav.laisse_sourde	Laisse sourde	Leash deaf
+nav.vus_plein	Requêtes non comptées	Requests not counted
+nav.moteur_tombe	Moteur tombé	Engine crashed
+nav.moteur_absent	Moteur absent	Engine missing
+nav.purge_echec	Purge en échec	Purge failed
+nav.coffre_illisible	Coffre illisible	Vault unreadable
+nav.coffre_ecriture	Écriture du coffre impossible	Vault write impossible
+nav.historique_efface	Historique effacé	History erased
+nav.empreinte_echec	Empreinte en échec	Fingerprint failed
+nav.coffre_sdk	Android trop ancien pour le coffre	Android too old for the vault
+nav.table_sites	Table des sites illisible	Site table unreadable
+nav.cle_site	Clé des sites absente	Site key missing
+nav.journal_coupe	Journal coupé	Log cut
+nav.journal_ecriture	Écriture du journal impossible	Log write impossible
+nav.boot_id	Démarrage illisible	Boot unreadable
+nav.texte_cloud	Texte « cloud » faux	Wrong "cloud" text
+nav.ads_non_prouve	Protection d'ADS non prouvée	ADS protection not proven
+nav.ads_absent	ADS n'est plus propriétaire	ADS no longer owner
+nav.ferme	Navigateur fermé vu tombé	Closed browser seen as down
+nav.paquet_faux	Mauvais paquet	Wrong package
+nav.icone	Icône présente	Icon present
+nav.hors_tunnel	Trafic hors du tunnel d'AIV	Traffic outside the AIV tunnel
+nav.notif_sans_usage	Notifications sans usage	Notifications without use
+nav.source_coupee	Source brute coupée	Raw source cut
+nav.login_refuse	Connexion refusée	Login refused
+nav.mdp_aucun	Aucun mot de passe	No password
+nav.mdp_invalide	Mot de passe refusé	Password refused
+nav.connexion_lecture	Page de connexion en Lecture	Login page in Reading
+nav.famille_absente	App de la famille absente	Family app missing
