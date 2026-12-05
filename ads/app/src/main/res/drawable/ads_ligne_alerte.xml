@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.7.0 : ligne d'état en défaut, fond teinté (la couleur exacte est posée par le code). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/jv_attention_fond" />
+    <corners android:radius="@dimen/jv_rayon_controle" />
+</shape>
