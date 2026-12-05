@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- JaiView, version du 27 nov. 2026 : UNE seule barre (en haut ou en bas, au choix) avec cadenas, adresse,
+     partager et la roue dentée + sa pastille d'état. Plus de panneau latéral, plus de rangée de boutons en bas :
+     tout passe dans la fenêtre qui monte du bas quand on touche la roue (deux hauteurs : courte, puis
+     « Afficher plus »). Tailles fixes en dp, textes en sp (cadre design). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cadre" android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout android:id="@+id/racine" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="@color/jv_fond" android:orientation="vertical">
+
+        <!-- La barre (déplacée en bas par le code si le réglage le demande) -->
+        <LinearLayout android:id="@+id/barre_bloc" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <View android:id="@+id/trait_haut" android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/jv_bordure" android:visibility="gone" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp"
+                android:background="@color/jv_fond_profond" android:gravity="center_vertical" android:orientation="horizontal"
+                android:paddingStart="@dimen/jv_espace_1" android:paddingEnd="@dimen/jv_espace_1">
+                <ImageButton android:id="@+id/cadenas" android:layout_width="44dp" android:layout_height="44dp"
+                    android:background="@drawable/jv_bouton_barre" android:contentDescription="@string/jv_cadenas_titre"
+                    android:src="@drawable/jv_nav_ic_cadenas" />
+                <EditText android:id="@+id/adresse" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1"
+                    android:background="@drawable/jv_champ" android:gravity="center"
+                    android:hint="@string/jv_nav_adresse_aide" android:imeOptions="actionGo" android:importantForAutofill="no"
+                    android:inputType="textUri" android:maxLines="1" android:paddingStart="@dimen/jv_espace_3" android:paddingEnd="@dimen/jv_espace_3"
+                    android:selectAllOnFocus="true" android:singleLine="true" android:textColor="@color/jv_texte"
+                    android:textColorHint="@color/jv_texte_secondaire" android:textSize="17sp" />
+                <ImageButton android:id="@+id/partager" android:layout_width="44dp" android:layout_height="44dp"
+                    android:background="@drawable/jv_bouton_barre" android:contentDescription="@string/jv_partager"
+                    android:src="@drawable/jv_ic_partager" />
+                <FrameLayout android:layout_width="48dp" android:layout_height="44dp">
+                    <ImageButton android:id="@+id/roue" android:layout_width="44dp" android:layout_height="44dp"
+                        android:background="@drawable/jv_bouton_barre" android:contentDescription="@string/jv_roue"
+                        android:src="@drawable/jv_ic_reglages" />
+                    <View android:id="@+id/roue_pastille" android:layout_width="12dp" android:layout_height="12dp"
+                        android:layout_gravity="top|end" android:layout_marginTop="6dp" android:layout_marginEnd="2dp"
+                        android:background="@drawable/jv_nav_pastille_point" android:importantForAccessibility="no" />
+                </FrameLayout>
+            </LinearLayout>
+            <View android:id="@+id/trait_bas" android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/jv_bordure" />
+        </LinearLayout>
+
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+            <org.mozilla.geckoview.GeckoView android:id="@+id/page" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <ScrollView android:id="@+id/source_defile" android:layout_width="match_parent" android:layout_height="match_parent"
+                android:background="@color/jv_fond" android:visibility="gone">
+                <TextView android:id="@+id/source" style="@style/jv_journal" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:padding="@dimen/jv_espace_3" android:textIsSelectable="true" />
+            </ScrollView>
+            <!-- Page hostile : coupée (maquette Alerte-Navigateur) -->
+            <LinearLayout android:id="@+id/coupee" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/jv_fond"
+                android:gravity="center" android:orientation="vertical" android:padding="@dimen/jv_espace_6" android:visibility="gone">
+                <TextView style="@style/jv_titre_section" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/jv_coupee_titre" />
+                <TextView android:tag="jv_securite" style="@style/jv_corps" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/jv_espace_2" android:gravity="center" android:text="@string/jv_coupee_texte" />
+                <Button android:id="@+id/coupee_retour" style="@style/jv_BoutonSecondaire" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/jv_espace_4" android:text="@string/jv_coupee_retour" />
+                <Button android:id="@+id/coupee_voir" style="@style/jv_BoutonSecondaire" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/jv_espace_2" android:text="@string/jv_coupee_voir" />
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- Voile derrière la fenêtre -->
+    <View android:id="@+id/voile" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="#99000000" android:clickable="true" android:focusable="false" android:visibility="gone" />
+
+    <!-- La fenêtre qui monte du bas : état, gestes courants, puis les menus déroulants -->
+    <LinearLayout android:id="@+id/fenetre" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="bottom" android:background="@drawable/jv_panneau" android:orientation="vertical" android:visibility="gone">
+        <View android:id="@+id/poignee" android:layout_width="40dp" android:layout_height="4dp" android:layout_gravity="center_horizontal"
+            android:layout_marginTop="8dp" android:layout_marginBottom="4dp" android:background="@color/jv_bordure" />
+        <ScrollView android:id="@+id/fenetre_defile" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:id="@+id/fenetre_contenu" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="@dimen/jv_espace_4">
+
+                <!-- La boîte d'état : le verdict de la page -->
+                <LinearLayout android:id="@+id/verdict" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:background="@drawable/jv_verdict_neutre" android:gravity="center_vertical" android:minHeight="44dp" android:orientation="horizontal"
+                    android:paddingStart="@dimen/jv_espace_4" android:paddingEnd="@dimen/jv_espace_1">
+                    <ImageView android:id="@+id/verdict_signe" android:layout_width="20dp" android:layout_height="20dp" android:importantForAccessibility="no"
+                        android:src="@drawable/jv_signe_neutre" />
+                    <TextView android:id="@+id/niveau" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:layout_marginStart="@dimen/jv_espace_3" android:ellipsize="end" android:maxLines="1" android:textSize="15sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/details" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="44dp" android:gravity="center"
+                        android:paddingStart="@dimen/jv_espace_2" android:paddingEnd="@dimen/jv_espace_2" android:text="@string/jv_nav_details" android:textSize="13sp" />
+                </LinearLayout>
+
+                <TextView android:id="@+id/bandeau" style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:paddingTop="@dimen/jv_espace_1" android:textSize="13sp" android:visibility="gone" />
+
+                <!-- Pastilles : mode, ADS, login -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical"
+                    android:orientation="horizontal" android:paddingTop="@dimen/jv_espace_2">
+                    <TextView android:id="@+id/mode" style="@style/jv_Pastille" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:maxLines="1" android:ellipsize="end" android:textSize="13sp" />
+                    <TextView android:id="@+id/ads" style="@style/jv_Pastille" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/jv_espace_2" android:drawableStart="@drawable/jv_nav_ic_bouclier" android:drawablePadding="@dimen/jv_espace_1"
+                        android:maxLines="1" android:ellipsize="end" android:textSize="13sp" android:visibility="gone" />
+                    <TextView android:id="@+id/login" style="@style/jv_Pastille" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/jv_espace_2" android:maxLines="1" android:ellipsize="end" android:text="@string/jv_login_jaiview"
+                        android:textSize="13sp" android:visibility="gone" />
+                </LinearLayout>
+
+                <!-- Les gestes les plus courants -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"
+                    android:paddingTop="@dimen/jv_espace_2">
+                    <TextView android:id="@+id/action_mode" style="@style/jvNavAction" android:drawableTop="@drawable/jv_nav_ic_cadenas" android:text="@string/jv_action_mode" />
+                    <TextView android:id="@+id/action_tuer" style="@style/jvNavAction" android:drawableTop="@drawable/jv_nav_ic_tuer" android:text="@string/jv_action_tuer" />
+                    <TextView android:id="@+id/action_purger" style="@style/jvNavAction" android:drawableTop="@drawable/jv_nav_ic_purger" android:text="@string/jv_action_purger" />
+                </LinearLayout>
+
+                <!-- Rempli par le code : favoris, historique, puis (Afficher plus) les menus déroulants -->
+                <LinearLayout android:id="@+id/panneau_liste" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nombre d'onglets ouverts au plus (réglage, pas dans le code). -->
+    <integer name="jv_onglets_max">8</integer>
+</resources>

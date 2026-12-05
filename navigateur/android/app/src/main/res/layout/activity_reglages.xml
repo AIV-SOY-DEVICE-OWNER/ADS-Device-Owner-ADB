@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Réglages de JaiView (maquette Reglages-Navigateur) : Apparence commune, JaiView (états MESURÉS), À propos. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/racine"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/jv_fond">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+        android:padding="@dimen/jv_espace_4">
+        <TextView style="@style/jv_titre_ecran" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_pan_reglages" />
+
+        <LinearLayout style="@style/jv_Carte" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/jv_espace_4" android:orientation="vertical">
+            <TextView style="@style/jv_titre_section" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_commun_apparence" />
+            <include layout="@layout/jv_apparence" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/jv_Carte" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/jv_espace_4" android:orientation="vertical">
+            <TextView style="@style/jv_titre_section" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/app_nom" />
+            <TextView android:id="@+id/reg_defaut" style="@style/jv_corps" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:gravity="center_vertical" />
+            <TextView android:id="@+id/reg_cle" style="@style/jv_corps" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:gravity="center_vertical" />
+            <TextView android:id="@+id/reg_ads" style="@style/jv_corps" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:gravity="center_vertical" />
+            <TextView android:id="@+id/reg_journal" style="@style/jv_corps" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:gravity="center_vertical" />
+        </LinearLayout>
+
+        <!-- NV2 : la page d'accueil (aiv.soy par défaut), que l'utilisateur change ou enlève. -->
+        <LinearLayout style="@style/jv_Carte" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/jv_espace_4" android:orientation="vertical">
+            <TextView style="@style/jv_titre_section" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_reg_accueil_titre" />
+            <TextView style="@style/jv_corps" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_reg_accueil_aide" />
+            <EditText android:id="@+id/reg_accueil" android:layout_width="match_parent" android:layout_height="48dp"
+                android:layout_marginTop="@dimen/jv_espace_3" android:background="@drawable/jv_champ"
+                android:hint="@string/jv_reg_accueil_vide" android:imeOptions="actionDone" android:importantForAutofill="no"
+                android:inputType="textUri" android:maxLines="1" android:paddingStart="@dimen/jv_espace_3" android:paddingEnd="@dimen/jv_espace_3"
+                android:singleLine="true" android:textColor="@color/jv_texte" android:textColorHint="@color/jv_texte_secondaire" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3"
+                android:orientation="horizontal">
+                <Button android:id="@+id/reg_accueil_garder" style="@style/jv_BoutonPrincipal" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="@string/jv_reg_accueil_garder" />
+                <Button android:id="@+id/reg_accueil_defaut" style="@style/jv_BoutonSecondaire" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/jv_espace_3" android:layout_weight="1" android:text="@string/jv_reg_accueil_defaut" />
+            </LinearLayout>
+            <TextView android:id="@+id/reg_accueil_etat" style="@style/jv_corps" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/jv_Carte" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/jv_espace_4" android:orientation="vertical">
+            <TextView style="@style/jv_titre_section" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_reg_a_propos" />
+            <TextView android:id="@+id/reg_version" style="@style/jv_corps" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:gravity="center_vertical" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

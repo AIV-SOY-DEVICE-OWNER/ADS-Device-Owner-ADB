@@ -1,0 +1,36 @@
+{
+  "manifest_version": 2,
+  "name": "JaiView laisse",
+  "version": "1.0",
+  "description": "Mode Interactif : garde les scripts du domaine du site, retire les tiers. Compte tout pour l'analyse (dans le téléphone).",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "laisse@jaiview.jaivu"
+    }
+  },
+  "background": {
+    "scripts": [
+      "fond.js"
+    ]
+  },
+  "permissions": [
+    "webRequest",
+    "webRequestBlocking",
+    "<all_urls>",
+    "nativeMessaging",
+    "nativeMessagingFromContent",
+    "geckoViewAddons"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*/*"
+      ],
+      "js": [
+        "contenu.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}

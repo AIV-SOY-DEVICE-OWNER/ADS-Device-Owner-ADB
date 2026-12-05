@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icône adaptative JaiView (design 6) : couches du module jaivu-design. -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/jv_icone_fond" />
+    <foreground android:drawable="@drawable/jv_lanceur_navigateur_avant" />
+    <monochrome android:drawable="@drawable/jv_lanceur_navigateur_mono" />
+</adaptive-icon>

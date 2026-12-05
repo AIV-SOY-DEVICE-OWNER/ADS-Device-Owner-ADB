@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Pour aller chercher la page à nettoyer. GeckoView, lui, ne charge rien de l'extérieur. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Famille (même signature) : apparence commune. Déclarée aussi par AIV, ADS, JARVIS. -->
+    <permission android:name="${permissionFamille}" android:protectionLevel="signature" />
+    <uses-permission android:name="${permissionFamille}" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Pour lister les navigateurs installés dans le menu « Ouvrir… » (Android 11+). -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <category android:name="android.intent.category.BROWSABLE" />
+            <data android:scheme="https" />
+        </intent>
+        <!-- Les apps de la famille (panneau « Les apps JAIVU », état d'ADS). -->
+        <package android:name="com.jarvis.ads" /><package android:name="com.jarvis.aiv" /><package android:name="com.jarvis.jaiview" />
+        <package android:name="com.jaivu.ads" /><package android:name="com.jaivu.aiv" /><package android:name="com.jaivu.jaiview" />
+    </queries>
+    <application android:label="@string/app_nom" android:theme="@style/Theme.Jaivu" android:name=".JaiViewApp" android:allowBackup="false" android:icon="@mipmap/ic_launcher"
+        android:supportsRtl="true">
+        <!-- 4e app, avec son icône (décision d'Erick, 23 nov.). Ouvrable aussi par JARVIS, ADS, AIV, et
+             choisissable pour ouvrir un lien depuis n'importe quelle app (sans devenir navigateur par défaut d'office). -->
+        <activity android:name=".ReglagesActivity" android:exported="false" />
+        <activity android:name=".NavigateurActivity" android:exported="true" android:launchMode="singleTask" android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" />
+                <data android:scheme="http" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.jaivu.nav.OUVRIR" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <!-- NV1 : accusé d'ADS (seq 0 = ADS a redémarré : l'état du Navigateur lui est renvoyé). -->
+        <receiver android:name=".RecepteurAccuseNav" android:exported="true" android:permission="${permissionFamille}">
+            <intent-filter>
+                <action android:name="com.jaivu.ads.action.ACCUSE" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>
