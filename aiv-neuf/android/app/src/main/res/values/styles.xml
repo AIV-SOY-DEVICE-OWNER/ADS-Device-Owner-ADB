@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Thème d'AIV : celui du module jaivu-design (gabarit ADS). Rien n'est redéfini ici. -->
+<resources>
+    <style name="Theme.Aiv" parent="Theme.Jaivu" />
+    <!-- Fenêtre de la pastille : par-dessus l'app en cours, fond assombri. -->
+    <style name="Theme.Aiv.Fenetre" parent="Theme.Aiv">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.55</item>
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+    </style>
+</resources>

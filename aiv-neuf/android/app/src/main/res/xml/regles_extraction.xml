@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Règles d'extraction (Android 12+). AIV refuse TOUTE sauvegarde : le journal contient le
+  portrait des habitudes d'Erick, et les identifiants du téléphone ne doivent pas pouvoir
+  être restaurés sur un autre appareil (le digest deviendrait trompeur).
+
+  `android:allowBackup="false"` au manifeste est la vraie protection ; ce fichier rend
+  l'intention explicite et vérifiable.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" />
+        <exclude domain="file" />
+        <exclude domain="database" />
+        <exclude domain="sharedpref" />
+        <exclude domain="external" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="root" />
+        <exclude domain="file" />
+        <exclude domain="database" />
+        <exclude domain="sharedpref" />
+        <exclude domain="external" />
+    </device-transfer>
+</data-extraction-rules>
