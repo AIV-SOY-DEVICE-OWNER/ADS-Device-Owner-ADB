@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Textes JAIVU (vue Utilisateur) ajoutés pour les écrans du design. Français simple.
+     Les termes techniques (vue TI) restent dans strings.xml ; la bascule des deux vues
+     viendra avec l'écran Réglages. Aucune donnée personnelle ici. -->
+<resources>
+    <!-- Verdict et état -->
+    <string name="jv_verdict_ok">Rien à signaler</string>
+    <string name="jv_verdict_attention">À surveiller</string>
+    <string name="jv_details">Détails</string>
+    <string name="jv_etat_actif">Gardien actif.</string>
+
+    <!-- Barre du haut -->
+    <string name="jv_pastille_connecte">Connecté</string>
+    <string name="jv_pastille_hors_ligne">Inactif</string>
+
+    <!-- Cartes et libellés, vue Utilisateur -->
+    <string name="jv_section_etat">État du gardien</string>
+    <string name="jv_lbl_gardien">Téléphone géré par ADS</string>
+    <string name="jv_lbl_configuration">Configuration</string>
+    <string name="jv_lbl_num_demarrage">Numéro de démarrage</string>
+    <string name="jv_lbl_depuis_demarrage">Depuis le démarrage</string>
+    <string name="jv_lbl_exemption">Exemption de batterie</string>
+
+    <string name="jv_section_rapports">Envoi des événements</string>
+    <string name="jv_lbl_en_attente">Événements en attente</string>
+    <string name="jv_lbl_dernier_accuse">Dernier reçu vérifié</string>
+    <string name="jv_lbl_reseau">Réseau</string>
+    <string name="jv_lbl_badge">Badge du téléphone</string>
+
+    <string name="jv_section_apps">Les apps protégées</string>
+    <string name="jv_action_verifier_apps">Vérifier les apps</string>
+
+    <string name="jv_section_journal">Derniers codes ADS</string>
+
+    <!-- Texte de vie privée, version courte du design (7.1 point 8) -->
+    <string name="jv_pied">ADS n\'affiche aucune donnée personnelle : ni numéro, ni nom, ni courriel. Rien ne part du téléphone tant qu\'aucune destination d\'envoi n\'est choisie.</string>
+    <!-- États (design 7.2 et section 9, choix de départ) -->
+    <string name="jv_etat_arrete">Gardien arrêté. Ce téléphone n\'est plus surveillé.</string>
+    <string name="jv_etat_non_gere">Ce téléphone n\'est pas encore géré par ADS. Rien n\'est surveillé.</string>
+    <string name="jv_etat_config_refusee">Gardien actif. La configuration est refusée : le gardien ne peut pas tout faire.</string>
+    <string name="jv_etat_app_muette">Gardien actif. %1$s ne répond plus.</string>
+    <string name="jv_pastille_gardien_actif">Gardien actif</string>
+    <string name="jv_pastille_gardien_arrete">Gardien arrêté</string>
+
+    <!-- Valeurs, vue Utilisateur -->
+    <string name="jv_val_actif">oui</string>
+    <string name="jv_val_inactif">non</string>
+    <string name="jv_val_acceptee">acceptée</string>
+    <string name="jv_val_refusee">refusée</string>
+    <string name="jv_val_pas_lue">pas encore lue</string>
+    <string name="jv_val_accordee">accordée</string>
+    <string name="jv_val_non_accordee">non accordée</string>
+    <string name="jv_val_badge_valide">valide</string>
+    <string name="jv_val_badge_jours">valide, %1$d jours</string>
+    <string name="jv_val_badge_absent">absent</string>
+    <string name="jv_duree_jours">%1$d j %2$02d h %3$02d min</string>
+    <string name="jv_duree_heures">%1$d h %2$02d min</string>
+    <string name="jv_duree_minutes">%1$d min</string>
+
+    <!-- Apps protégées -->
+    <string name="jv_app_active">Active</string>
+    <string name="jv_app_muette">Muette</string>
+    <string name="jv_app_desactivee">Désactivée</string>
+    <string name="jv_apps_aucune">Aucune app protégée n\'est installée sur ce téléphone.</string>
+    <string name="jv_action_relancer">Relancer %1$s</string>
+
+    <!-- Panneau -->
+    <string name="jv_menu_ouvrir">Ouvrir le menu</string>
+    <string name="jv_retour">Retour</string>
+    <string name="jv_menu_accueil">Accueil</string>
+    <string name="jv_menu_codes">Activité d\'ADS</string>
+    <string name="jv_menu_mise_en_service">Mise en service</string>
+    <string name="jv_menu_batterie">Exemption de batterie</string>
+    <string name="jv_menu_outils">Outils de test</string>
+    <string name="jv_groupe_apps">Les apps JAIVU</string>
+    <string name="jv_app_aiv">AIV</string>
+    <string name="jv_app_jaivu">Jaivu</string>
+    <string name="jv_app_navigateur">Navigateur</string>
+    <string name="jv_menu_reglages">Réglages</string>
+    <string name="jv_menu_arreter">Arrêter le gardien</string>
+
+    <!-- Confirmation (7.5) -->
+    <string name="jv_confirmer_arret_titre">Arrêter le gardien ?</string>
+    <string name="jv_confirmer_arret_texte">ADS ne surveillera plus ce téléphone et ne protégera plus AIV, Jaivu ni le Navigateur.</string>
+    <string name="jv_annuler">Annuler</string>
+
+    <!-- Réglages (7.4) -->
+    <string name="jv_reglages_apparence">Apparence</string>
+    <string name="jv_sombre">Sombre</string>
+    <string name="jv_clair">Clair</string>
+    <string name="jv_aide_apparence">L\'icône garde ses couleurs dans les deux modes.</string>
+    <string name="jv_reglages_detail">Niveau de détail</string>
+    <string name="jv_utilisateur">Utilisateur</string>
+    <string name="jv_ti">TI</string>
+    <string name="jv_aide_detail">La vue TI montre les termes techniques.</string>
+    <string name="jv_reglages_a_propos">À propos</string>
+    <string name="jv_lbl_app">App</string>
+    <string name="jv_lbl_version">Version</string>
+
+    <!-- Page « Derniers codes ADS » -->
+    <string name="jv_codes_vide_titre">Aucun événement pour l\'instant</string>
+    <string name="jv_codes_vide_phrase">Les codes apparaîtront ici dès que le gardien aura quelque chose à noter.</string>
+    <!-- Phrase d'état quand le Verdict dit « À surveiller » (règle 5.2) : ce qui manque, et sa conséquence -->
+    <string name="jv_etat_aucune_app">Gardien actif. Aucune app à protéger n\'est installée.</string>
+    <string name="jv_etat_badge_absent">Gardien actif. Pas de badge : il ne sert que si une destination d\'envoi est choisie.</string>
+    <string name="jv_etat_sans_liaison">Gardien actif. Pas de destination d\'envoi : les événements restent sur ce téléphone, rien n\'est perdu.</string>
+    <string name="jv_etat_sans_reseau">Gardien actif. Aucun réseau : les événements attendent sur ce téléphone.</string>
+    <plurals name="jv_etat_autres_points">
+        <item quantity="one">%1$d autre point à voir plus bas.</item>
+        <item quantity="other">%1$d autres points à voir plus bas.</item>
+    </plurals>
+
+    <!-- Réseau (7.1) : le type de réseau, pas « en ligne » -->
+    <string name="jv_reseau_wifi">Wi-Fi</string>
+    <string name="jv_reseau_cellulaire">Cellulaire</string>
+    <string name="jv_reseau_autre">Autre</string>
+    <string name="jv_reseau_aucun">Aucun</string>
+
+    <!-- Réglages : Personnaliser (7.4 point 3) -->
+    <string name="jv_reglages_personnaliser">Personnaliser</string>
+    <string name="jv_lbl_taille_texte">Taille du texte</string>
+    <string name="jv_petit">Petit</string>
+    <string name="jv_normal">Normal</string>
+    <string name="jv_grand">Grand</string>
+    <string name="jv_lbl_couleur_action">Couleur d\'action</string>
+    <string name="jv_couleur_orange">Orange</string>
+    <string name="jv_couleur_lavande">Lavande</string>
+    <string name="jv_couleur_neutre">Neutre</string>
+
+    <!-- Exemption de batterie (section 9 point 7) -->
+    <string name="jv_batterie_phrase_ok">L\'exemption est accordée. Android laisse le gardien tourner.</string>
+    <string name="jv_batterie_phrase_non">Sans exemption, Android peut endormir le gardien.</string>
+    <string name="jv_batterie_etat">État</string>
+    <string name="jv_batterie_demander">Demander l\'exemption</string>
+    <string name="jv_batterie_aide">Android ouvre une fenêtre. Réponds « Autoriser ». ADS ne force rien.</string>
+    <string name="jv_batterie_indisponible">Ce téléphone n\'offre pas cette fenêtre. Ouvre les réglages d\'Android, puis Batterie, puis Optimisation.</string>
+
+    <!-- Mise en service (7.6), vue Utilisateur -->
+    <string name="jv_mes_qr_phrase">Scanne ce code depuis l\'écran d\'accueil d\'un téléphone remis à zéro (6 touchers rapides).</string>
+    <string name="jv_mes_qr_description">Code QR de mise en service</string>
+    <string name="jv_mes_avant">Avant de scanner</string>
+    <string name="jv_mes_details">Détails techniques</string>
+    <string name="jv_mes_composant">Composant d\'administration</string>
+    <string name="jv_mes_empreinte">Empreinte de signature</string>
+    <string name="jv_mes_adresse_apk">Adresse de l\'APK</string>
+    <string name="jv_mes_adresse_apk_ti">URL de l\'APK</string>
+    <string name="jv_mes_contenu_qr">Contenu du QR</string>
+    <string name="jv_mes_copier">Copier le contenu du QR</string>
+    <string name="jv_mes_copie">Contenu du QR copié.</string>
+    <string name="jv_mes_jeton_titre">Entre ton jeton</string>
+    <string name="jv_mes_jeton_phrase">Il est affiché sur la page qui suit ton achat.</string>
+    <string name="jv_mes_jeton_libelle">Jeton fourni lors de l\'achat</string>
+    <string name="jv_mes_jeton_aide">Usage unique.</string>
+    <string name="jv_mes_jeton_refuse">Jeton refusé. Vérifie qu\'il n\'a pas déjà servi, puis entre-le de nouveau.</string>
+    <string name="jv_mes_enroler">Enrôler</string>
+    <string name="jv_mes_suite_titre">Ce qui va se passer</string>
+    <string name="jv_mes_suite_texte">Ce téléphone crée ses propres clés ; un badge ne sera demandé que si une destination d\'envoi est choisie.</string>
+    <string name="jv_mes_badge_absent">Ce téléphone n\'a pas encore de badge. L\'enrôlement demande un jeton à usage unique.</string>
+    <string name="jv_mes_badge_valide">Ce téléphone a son badge.</string>
+    <string name="jv_mes_badge_jours">Ce téléphone a son badge, valable encore %1$d jours.</string>
+    <string name="jv_mes_badge_cree">Badge créé. La clé privée n\'est jamais sortie de ce téléphone.</string>
+    <string name="jv_mes_non_gere">Ce téléphone n\'est pas encore géré par ADS : l\'enrôlement n\'est pas possible.</string>
+    <string-array name="jv_mes_prerequis">
+        <item>Le téléphone est remis à zéro : aucun compte Google, aucune restauration.</item>
+        <item>L\'APK est signé et hébergé à une adresse HTTPS stable.</item>
+        <item>L\'empreinte de signature est celle du certificat de l\'APK.</item>
+        <item>Le composant d\'administration est celui affiché plus bas.</item>
+        <item>Un réseau est disponible : le Wi-Fi inscrit dans le QR, ou les données mobiles.</item>
+        <item>Sur l\'écran d\'accueil du téléphone neuf : 6 touchers rapides, puis l\'assistant QR, puis le scan.</item>
+        <item>Le compte de la personne est créé après la mise en service ; ADS reste le gardien du téléphone.</item>
+    </string-array>
+
+    <!-- Derniers codes ADS : Tableau (5.13) -->
+    <string name="jv_col_heure">Heure ↓</string>
+    <string name="jv_col_evenement">Événement</string>
+    <string name="jv_col_valeur">Détail</string>
+    <string name="jv_codes_par_page">Page %1$d / %2$d · %3$d par page</string>
+    <string name="jv_precedent">Précédent</string>
+    <string name="jv_suivant">Suivant</string>
+    <string name="jv_detail_titre">Détail de la ligne</string>
+    <string name="jv_detail_heure">Heure (indicative)</string>
+    <string name="jv_detail_depuis">Depuis le démarrage</string>
+    <string name="jv_detail_evenement">Événement</string>
+    <string name="jv_detail_code">Code</string>
+    <string name="jv_detail_valeur">Nombre brut</string>
+    <string name="jv_detail_sens">Détail</string>
+    <string name="jv_duree_secondes">%1$d s</string>
+    <string name="jv_detail_erreur">Type d\'erreur</string>
+    <string name="jv_detail_ms">%1$d ms</string>
+    <string name="jv_fermer">Fermer</string>
+    <string name="jv_code_inconnu">Code sans mot clair</string>
+    <string name="jv_code_app_start">ADS démarre</string>
+    <string name="jv_code_service_start">Le gardien démarre</string>
+    <string name="jv_code_service_stop">Le gardien s\'arrête</string>
+    <string name="jv_code_service_bind">Démarrage du gardien demandé</string>
+    <string name="jv_code_boot_received">Le téléphone a démarré</string>
+    <string name="jv_code_package_replaced">ADS a été mis à jour</string>
+    <string name="jv_code_package_event">Une app a été ajoutée, changée ou retirée</string>
+    <string name="jv_code_user_unlocked">L\'écran a été déverrouillé</string>
+    <string name="jv_code_config_loaded">Configuration lue</string>
+    <string name="jv_code_config_invalid">Configuration refusée</string>
+    <string name="jv_code_config_missing">Configuration introuvable</string>
+    <string name="jv_code_owner_confirmed">ADS est bien le gardien du téléphone</string>
+    <string name="jv_code_owner_missing">ADS n\'est plus le gardien du téléphone</string>
+    <string name="jv_code_provisioning_mode_asked">Android demande le mode de mise en service</string>
+    <string name="jv_code_provisioning_compliance_shown">Écran de mise en service affiché</string>
+    <string name="jv_code_provisioning_complete">Mise en service terminée</string>
+    <string name="jv_code_security_logging_on">Journal de sécurité activé</string>
+    <string name="jv_code_security_logging_off">Journal de sécurité désactivé</string>
+    <string name="jv_code_security_batch_saved">Lot du journal de sécurité enregistré</string>
+    <string name="jv_code_security_retrieve_rate_limited">Journal de sécurité : Android demande d\'attendre</string>
+    <string name="jv_code_network_logging_on">Journal réseau activé</string>
+    <string name="jv_code_network_logging_off">Journal réseau désactivé</string>
+    <string name="jv_code_network_batch_saved">Lot du journal réseau enregistré</string>
+    <string name="jv_code_network_batch_invalid_token">Lot du journal réseau perdu</string>
+    <string name="jv_code_event_saved">Événement enregistré</string>
+    <string name="jv_code_event_deduped">Événement déjà connu, écarté sans perte</string>
+    <string name="jv_code_cap_enforced">Limite de stockage appliquée</string>
+    <string name="jv_code_store_limit_reached">Seuil d\'alerte du stockage atteint (rien d\'effacé)</string>
+    <string name="jv_code_store_opened">Journal local ouvert</string>
+    <string name="jv_code_store_error">Erreur du journal local</string>
+    <string name="jv_code_inventory_done">Inventaire des apps terminé</string>
+    <string name="jv_code_inventory_diff">Changement dans les apps installées</string>
+    <string name="jv_code_pedigree_uploaded">Historique d\'identité envoyé</string>
+    <string name="jv_code_pedigree_failed">Historique d\'identité non envoyé</string>
+    <string name="jv_code_trio_tick">Tour de garde des apps</string>
+    <string name="jv_code_trio_present">App protégée présente</string>
+    <string name="jv_code_trio_relaunch">App protégée relancée</string>
+    <string name="jv_code_trio_relaunch_failed">Relance d\'une app échouée</string>
+    <string name="jv_code_trio_heartbeat">Une app protégée a répondu</string>
+    <string name="jv_code_trio_signature_rejected">Signature d\'une app refusée</string>
+    <string name="jv_code_trio_protected">Surveillance remise en route</string>
+    <string name="jv_code_trio_owner_tool_seen">Outil du propriétaire vu</string>
+    <string name="jv_code_trio_wake_sent">Réveil envoyé à une app</string>
+    <string name="jv_code_trio_wake_timeout">Une app n\'a pas répondu au réveil</string>
+    <string name="jv_code_trio_not_installed">App protégée non installée</string>
+    <string name="jv_code_trio_alive_refused">Signal de vie refusé (expéditeur non vérifié)</string>
+    <string name="jv_code_famille_refus_recu">Une app de la famille a refusé un message d\'ADS</string>
+    <string name="jv_code_event_acked">La destination a renvoyé un reçu</string>
+    <string name="jv_code_event_ack_mismatch">Accusé du cloud inattendu</string>
+    <string name="jv_code_event_send_failed">Envoi au cloud échoué</string>
+    <string name="jv_code_drain_done">Envoi de la file terminé</string>
+    <string name="jv_code_cloud_offline">Liaison avec la destination perdue</string>
+    <string name="jv_code_cloud_online">Liaison avec la destination rétablie</string>
+    <string name="jv_code_badge_missing">Badge du téléphone absent</string>
+    <string name="jv_code_network_blocked">Adresse refusée par la liste permise</string>
+    <string name="jv_code_badge_created">Badge du téléphone créé</string>
+    <string name="jv_code_badge_create_failed">Création du badge échouée</string>
+    <string name="jv_code_enroll_ok">Enrôlement accepté</string>
+    <string name="jv_code_enroll_failed">Enrôlement échoué</string>
+    <string name="jv_code_token_rejected">Jeton refusé</string>
+    <string name="jv_code_clock_anchor">Repère d\'horloge posé</string>
+    <string name="jv_code_clock_jump">Saut d\'horloge détecté</string>
+    <string name="jv_code_vpn_always_on_ok">Tunnel permanent en place</string>
+    <string name="jv_code_vpn_always_on_failed">Tunnel permanent refusé</string>
+    <string name="jv_code_notification_blocked">Notifications bloquées</string>
+    <string name="jv_code_idcrypto_ready">Empreintes prêtes</string>
+    <string name="jv_code_idcrypto_degraded">Empreintes en mode réduit</string>
+    <string name="jv_code_work_run">Travail planifié lancé</string>
+    <string name="jv_code_work_skipped">Travail planifié sauté</string>
+    <string name="jv_code_internal_error">Erreur interne</string>
+
+    <!-- Outils de test (section 9 points 9 et 12), vue Utilisateur -->
+    <string name="jv_outils_lien">Lien de collecte</string>
+    <string name="jv_outils_etat">État du lien</string>
+    <string name="jv_outils_detail">Détail</string>
+    <string name="jv_outils_reglage">Droit de régler le débogage sans fil</string>
+    <string name="jv_outils_reglage_ti">Permission WRITE_SECURE_SETTINGS</string>
+    <string name="jv_outils_demarrer">Démarrer la collecte</string>
+    <string name="jv_outils_arreter">Arrêter la collecte</string>
+    <string name="jv_outils_appairage">Appairage</string>
+    <string name="jv_outils_code_libelle">Code à 6 chiffres</string>
+    <string name="jv_outils_journal">Chutes et relances</string>
+    <string name="jv_outils_journal_vide">Aucune chute ni relance notée.</string>
+    <string name="jv_outils_confirmer_titre">Arrêter la collecte ?</string>
+    <string name="jv_outils_confirmer_texte">ADS ne lira plus les journaux du téléphone tant que la collecte ne sera pas redémarrée.</string>
+
+    <!-- Mots clairs du journal du lien de collecte (section 9 points 8 et 9) -->
+    <string name="jv_kind_shell_service_started">La collecte démarre</string>
+    <string name="jv_kind_shell_service_stopped">La collecte s\'arrête</string>
+    <string name="jv_kind_shell_link_up">Lien de collecte établi</string>
+    <string name="jv_kind_shell_link_down">Lien de collecte coupé</string>
+    <string name="jv_kind_shell_link_attempt_failed">Tentative de lien échouée</string>
+    <string name="jv_kind_shell_pairing_required">Appairage à faire</string>
+    <string name="jv_kind_shell_pairing_ok">Appairage réussi</string>
+    <string name="jv_kind_shell_pairing_failed">Appairage refusé</string>
+    <string name="jv_kind_shell_wireless_debugging_enabled">Débogage sans fil réactivé</string>
+    <string name="jv_kind_shell_wireless_debugging_refused">Débogage sans fil : réactivation refusée</string>
+    <string name="jv_kind_shell_logcat_started">Lecture du journal du téléphone lancée</string>
+    <string name="jv_kind_shell_logcat_ended">Lecture du journal du téléphone terminée</string>
+    <string name="jv_kind_shell_dumpsys_done">Relevé d\'état du téléphone fait</string>
+    <string name="jv_kind_shell_dumpsys_failed">Relevé d\'état du téléphone échoué</string>
+    <string name="jv_kind_shell_storage_trimmed">Place des relevés (ancienne ligne : effacement, plus jamais fait)</string>
+    <string name="jv_kind_shell_companion_down">Un compagnon surveillé par le shell est arrêté</string>
+    <string name="jv_kind_shell_companion_start">Un compagnon surveillé par le shell est relancé</string>
+    <string name="jv_kind_shell_companion_up">Un compagnon surveillé par le shell tourne</string>
+    <string name="jv_kind_shell_start_refused">Android a refusé le démarrage de la collecte</string>
+    <string name="jv_kind_shell_self_watch_started">Surveillance d\'ADS par lui-même lancée</string>
+    <string name="jv_lien_stopped">arrêté</string>
+    <string name="jv_lien_config_invalid">configuration refusée</string>
+    <string name="jv_lien_key_error">erreur de clé</string>
+    <string name="jv_lien_connecting">connexion en cours</string>
+    <string name="jv_lien_pairing_required">appairage à faire</string>
+    <string name="jv_lien_down">coupé</string>
+    <string name="jv_lien_up">établi</string>
+
+    <!-- Assemblages : toujours une phrase à trous, jamais des morceaux collés -->
+    <string name="jv_puce">• %1$s</string>
+    <string name="jv_journal_ligne">%1$s — %2$s</string>
+    <string name="jv_journal_code">%1$d ms %2$s %3$s</string>
+    <string-array name="jv_mes_prerequis_ti">
+        <item>Téléphone remis à zéro (aucun compte Google, aucune restauration).</item>
+        <item>APK signé et hébergé sur une URL HTTPS stable.</item>
+        <item>Empreinte de signature = SHA-256 du certificat, base64 URL-safe sans padding.</item>
+        <item>Composant admin = com.jaivu.ads/com.jaivu.ads.guardian.AdsAdminReceiver.</item>
+        <item>Réseau disponible : Wi-Fi renseigné dans le QR, ou données mobiles (API 33+).</item>
+        <item>Écran d\'accueil du téléphone neuf : 6 tapes rapides, puis assistant QR, puis scan.</item>
+        <item>Le compte de l\'utilisateur est créé APRÈS le provisioning ; ADS reste Device Owner.</item>
+    </string-array>
+    <string name="jv_app_ne_s_ouvre_pas">Cette app ne s\'ouvre pas pour le moment.</string>
+    <string name="jv_mes_qr_indisponible">Le code de mise en service ne peut pas être affiché avec cette version d\'ADS. Un code faux ferait effacer le téléphone : ADS préfère ne rien montrer.</string>
+    <string name="jv_val_gere_test">test-only</string>
+    <string name="jv_val_do_ti">accordé</string>
+    <string name="jv_val_do_test_ti">accordé, test-only</string>
+    <string name="jv_val_do_non_ti">non accordé</string>
+    <!-- Tableau des codes : ce que veut dire le nombre porté par chaque code (colonne Détail). -->
+    <string name="jv_valeur_code_boot_received"></string>
+    <string name="jv_valeur_code_trio_protected">%1$s après le démarrage du téléphone</string>
+    <string name="jv_valeur_code_service_bind">cause n° %1$d</string>
+    <string name="jv_valeur_code_trio_tick">apps relancées : %1$d</string>
+    <string name="jv_valeur_code_config_invalid">repère %1$d</string>
+    <string name="jv_valeur_code_trio_relaunch">voie n° %1$d</string>
+    <string name="jv_valeur_code_trio_relaunch_failed">voie n° %1$d</string>
+    <string name="jv_valeur_code_trio_wake_sent">voie n° %1$d</string>
+    <string name="jv_valeur_code_event_deduped">refusés : %1$d</string>
+    <string name="jv_valeur_code_cap_enforced">effacés : %1$d</string>
+    <string name="jv_valeur_code_store_limit_reached">seuil : %1$d</string>
+    <string name="queue_value_seuil">%1$d (seuil d\'alerte %2$d atteint)</string>
+    <string name="queue_value_critique">%1$d — CRITIQUE : limite %2$d atteinte (%3$d fois), rien d\'effacé</string>
+    <string name="jv_valeur_code_clock_jump">écart de %1$s</string>
+    <string name="jv_valeur_code_drain_done">accusés reçus : %1$d</string>
+    <string name="jv_valeur_code_pedigree_uploaded">%1$s depuis le précédent</string>
+    <string name="jv_valeur_code_pedigree_failed">repère %1$d</string>
+    <string name="jv_valeur_code_work_run">toutes les %1$d min</string>
+    <string name="jv_valeur_code_security_batch_saved">enregistrés : %1$d</string>
+    <string name="jv_valeur_code_network_batch_saved">enregistrés : %1$d</string>
+    <string name="jv_valeur_code_enroll_ok">réponse HTTP %1$d</string>
+    <string name="jv_valeur_code_enroll_failed">réponse HTTP %1$d</string>
+    <string name="jv_valeur_code_badge_missing">réponse HTTP %1$d</string>
+    <!-- Terminal en lecture seule -->
+    <string name="jv_term_vide">Aucune commande lancée depuis le démarrage d\'ADS.</string>
+    <string name="jv_term_en_cours">en cours</string>
+    <string name="jv_term_reussie">réussie</string>
+    <string name="jv_term_echec">échec : %1$s</string>
+    <string name="jv_term_inconnue">Commande sans description</string>
+    <string name="jv_term_entete">ADS n\'exécute que les commandes écrites dans sa configuration. On ne peut rien taper ici. La sortie des commandes n\'est pas montrée.</string>
+    <string name="jv_onglet_commandes">Commandes</string>
+    <string name="jv_onglet_evenements">Événements</string>
+    <string name="jv_evenement_detail">%1$s · %2$s</string>
+    <string name="jv_menu_protegees">Apps protégées</string>
+    <string name="jv_protegees_explication">ADS n\'agit jamais sur ces apps. Les apps de la famille JAIVU ne se retirent pas.</string>
+    <string name="jv_protegees_ajouter">Ajouter une app</string>
+    <string name="jv_protegee_famille">famille, verrouillée</string>
+    <string name="jv_protegee_retirer">Retirer</string>
+    <string name="jv_protegee_retirer_titre">Retirer des apps protégées ?</string>
+    <string name="jv_protegee_retirer_texte">ADS pourra recommander des actions temporaires et annulables sur cette app.</string>
+    <string name="jv_protegee_non_installee">Non installée</string>
+    <string name="jv_protegees_erreur">Liste protégée illisible (%1$s) : rien n\'est affiché plutôt qu\'une liste inventée.</string>
+    <!-- a) du n° 8833 : nouvelle app suspendue jusqu'à l'empreinte (claude-termux) -->
+    <string name="jv_approbation_canal">Nouvelles apps à approuver</string>
+    <string name="jv_approbation_titre">Nouvelle app à approuver</string>
+    <string name="jv_approbation_texte">%1$s est installée mais en pause jusqu\'à ton accord.</string>
+</resources>

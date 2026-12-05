@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.7.0 (26 nov. 2026) : styles de la pastille d'état, propres à ADS (le module jaivu-design est
+     GÉNÉRÉ, on n'y écrit pas). Les autres apps reprendront ces deux styles tels quels ; à terme ils
+     iront dans composants/res de jaivu-design (source du générateur), puis generer.py. -->
+<resources>
+    <!-- Voyant : pilule 36 dp, point 12 dp, un mot 14 sp, marges 12, écart 8. Largeur fixée par Jv.voyant. -->
+    <style name="ads_Voyant">
+        <item name="android:background">@drawable/ads_voyant</item>
+        <item name="android:minHeight">28dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingRight">12dp</item>
+        <item name="android:drawablePadding">8dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/jv_texte</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <!-- Ligne du panneau avec voyant : 52 dp ; le texte prend la place à gauche, le voyant reste dans sa colonne. -->
+    <style name="ads_LigneVoyant">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+    </style>
+</resources>

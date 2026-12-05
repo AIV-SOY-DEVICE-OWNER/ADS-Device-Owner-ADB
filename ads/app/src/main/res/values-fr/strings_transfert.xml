@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ads_transfert_titre">Transfert vers la série d\'Erick</string>
+    <string name="ads_transfert_aide">Passe la propriété de l\'appareil à com.jarvis.ads sans réinitialiser. Android le fait d\'un bloc : réussi en entier ou pas du tout. Les données d\'ADS (journal, clés, identité) restent dans cette app.</string>
+    <string name="ads_transfert_bouton">Transférer la propriété</string>
+    <string name="ads_transfert_confirmer">ADS (com.jaivu.ads) ne sera plus propriétaire de l\'appareil. com.jarvis.ads le deviendra. Continuer ?</string>
+</resources>

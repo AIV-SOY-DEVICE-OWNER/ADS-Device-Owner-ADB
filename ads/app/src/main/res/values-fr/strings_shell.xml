@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shell_title">ADS — processus shell (test)</string>
+    <string name="shell_launcher">ADS shell (test)</string>
+    <string name="shell_channel">Processus shell</string>
+    <string name="shell_notification_title">ADS — processus shell</string>
+    <string name="shell_notification_text">Collecte logcat et dumpsys en cours.</string>
+    <string name="shell_start">Démarrer le processus shell</string>
+    <string name="shell_stop">Arrêter le processus shell</string>
+    <string name="shell_state_label">État du lien :</string>
+    <string name="shell_secure_label">Permission WRITE_SECURE_SETTINGS :</string>
+    <string name="shell_yes">accordée</string>
+    <string name="shell_no">absente</string>
+    <string name="shell_config_invalid">Configuration du shell refusée.</string>
+    <string name="shell_pairing_help">Appairage (une seule fois) : Options de développeur → Débogage sans fil → Associer l\'appareil avec un code. Garde cette fenêtre ouverte à côté d\'ADS (écran partagé), puis tape ici le code à 6 chiffres.</string>
+    <string name="shell_pairing_hint">Code à 6 chiffres</string>
+    <string name="shell_pair">Appairer</string>
+    <string name="shell_pair_bad_code">Le code doit avoir 6 chiffres.</string>
+    <string name="shell_pair_running">Appairage en cours…</string>
+    <string name="shell_pair_no_port">Fenêtre d\'appairage introuvable. Est-elle ouverte ?</string>
+    <string name="shell_pair_ok">Appairage réussi.</string>
+    <string name="shell_pair_failed">Appairage refusé. Vérifie le code.</string>
+    <string name="shell_journal_title">Chutes et relances</string>
+    <string name="shell_pair_config_refusee">Configuration du shell refusée (champ : %1$s). L\'appairage ne peut pas démarrer.</string>
+    <string name="shell_guide_bouton">Appairer (guidé)</string>
+    <string name="shell_guide_message">Les Options de développeur s\'ouvrent sur Débogage sans fil. Touche « Associer l\'appareil avec un code », puis descends le volet des notifications et tape le code dans la notification d\'ADS.</string>
+    <string name="shell_guide_notif_titre">Appairage ADS</string>
+    <string name="shell_guide_notif_texte">Touche « Associer l\'appareil avec un code » dans Débogage sans fil, puis tape ici le code à 6 chiffres.</string>
+    <string name="shell_guide_repondre">Entrer le code</string>
+    <string name="shell_guide_canal">Appairage du débogage sans fil</string>
+</resources>

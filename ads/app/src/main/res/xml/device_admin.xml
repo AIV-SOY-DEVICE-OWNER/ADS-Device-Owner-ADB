@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Politiques déclarées par AdsAdminReceiver.
+    Volontairement MINIMAL : chaque <uses-policies> demandée doit être justifiée.
+    Aucune n'est nécessaire pour les API Device Owner utilisées (security logs,
+    network logs, setGlobalSetting, etc.) : celles-ci exigent le statut Device
+    Owner, pas une uses-policy d'admin legacy. On ne déclare donc rien qui
+    évoque la surveillance de l'utilisateur, et surtout rien qui touche au débogage.
+-->
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <!-- Force-reset password : utilisée uniquement en cas de compromission avérée,
+             et jamais sans accord d'Erick. Déclarée car elle fait partie du socle DPC. -->
+        <force-lock />
+    </uses-policies>
+    <!-- Transfert de propriété (Device Owner) entre séries com.jaivu.ads <-> com.jarvis.ads,
+         décidé par Erick le 22 nov. 2026. Android exige cette balise chez l'admin qui reçoit. -->
+    <support-transfer-ownership />
+</device-admin>

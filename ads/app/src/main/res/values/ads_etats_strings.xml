@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.7.0 (26 nov. 2026) : textes de la pastille d'état. Les messages des états eux-mêmes sont dans assets/etats-ads.json (fr/en). -->
+<resources>
+    <string name="ads_voyant_inactif">Inactive</string>
+    <string name="ads_pastille_ok">Operational</string>
+    <string name="ads_pastille_attention">Attention</string>
+    <string name="ads_etats_section">States</string>
+    <string name="ads_etats_catalogue_absent">The list of states could not be read: ADS cannot say all is well.</string>
+    <string name="ads_fermer">Close</string>
+    <string name="ads_activation_titre">Activate ADS</string>
+    <string name="ads_activation_texte">ADS is not managing this phone yet. Setup makes ADS the phone owner; this page then disappears and ADS opens on its states.</string>
+    <string name="ads_pied">ADS shows no personal data: no number, no name, no email. Nothing leaves the phone as long as no sending destination is chosen.</string>
+    <string name="ads_reglages_gardien">Guardian</string>
+    <string name="ads_reparer_gardien">Start the guardian</string>
+    <string name="ads_reparer_aiv">Wake AIV</string>
+    <string name="ads_reparer_ouvrir_jarvis">Open Jarvis</string>
+    <string name="ads_reparer_ouvrir_nav">Open JaiView</string>
+    <string name="ads_reparer_maintien">Restart in Termux</string>
+    <string name="ads_reparation_partie">Request sent. The next check will say if it worked.</string>
+    <string name="ads_reparation_refusee">Android refused the request. Nothing was changed.</string>
+    <string name="ads_etat_canal">ADS states</string>
+    <string name="ads_etat_notif_urgent">ADS: something is stopped</string>
+    <string name="ads_etat_notif_revenu">ADS: back to normal</string>
+    <string name="ads_etat_notif_revenu_texte">No urgent state any more.</string>
+    <string name="jv_code_event_refused">Event refused by the log: it is lost</string>
+    <string name="jv_code_envoi_sans_adresse">No sending destination chosen: nothing is sent, nothing is lost</string>
+    <string name="jv_kind_shell_place">Snapshot space changed level (nothing erased)</string>
+    <string name="jv_kind_etat_change">A state of ADS changed</string>
+    <string name="jv_kind_etat_recu">A state of another app changed</string>
+    <string name="jv_kind_etat_refuse">A message from another app was refused</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PONT TEMPORAIRE (phase 2 du design JAIVU). Les anciens noms anglais sont conserves
+     comme ALIAS vers les jetons jv_* (sombre + clair), pour que les mises en page existantes
+     basculent sombre/clair sans etre reecrites. A RETIRER en phase 5, quand les mises en page
+     referenceront directement les jetons jv_* (le design exige « aucune ressource anglaise »). -->
+<resources>
+    <color name="night_blue">@color/jv_fond</color>
+    <color name="night_blue_deep">@color/jv_fond_profond</color>
+    <color name="surface_slate">@color/jv_surface</color>
+    <color name="stroke_slate">@color/jv_bordure</color>
+    <color name="accent_orange">@color/jv_action</color>
+    <color name="accent_cyan">@color/jv_info</color>
+    <color name="text_primary">@color/jv_texte</color>
+    <color name="text_muted">@color/jv_texte_secondaire</color>
+    <color name="state_ok">@color/jv_ok</color>
+    <color name="state_warn">@color/jv_attention</color>
+    <color name="state_bad">@color/jv_grave</color>
+</resources>

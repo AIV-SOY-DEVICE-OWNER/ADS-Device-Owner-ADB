@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ads_transfert_titre">Transfer to Erick\'s series</string>
+    <string name="ads_transfert_aide">Hands device ownership to com.jarvis.ads without a reset. Android does it in one block: all or nothing. ADS data (journal, keys, identity) stays in this app.</string>
+    <string name="ads_transfert_bouton">Transfer ownership</string>
+    <string name="ads_transfert_confirmer">ADS (com.jaivu.ads) will no longer own the device. com.jarvis.ads will. Continue?</string>
+</resources>
