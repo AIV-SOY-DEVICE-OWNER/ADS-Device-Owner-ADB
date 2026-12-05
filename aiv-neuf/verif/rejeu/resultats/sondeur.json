@@ -1,0 +1,10 @@
+{
+ "duree_s": 44.0,
+ "fautes": {},
+ "lignes": 174172,
+ "lignes_fautives": 0,
+ "memoire_pointe_kio": 9292,
+ "octets_sortie_total": 223269186,
+ "taille_mediane_max_octets": 1280,
+ "taille_p99_max_octets": 1536
+}

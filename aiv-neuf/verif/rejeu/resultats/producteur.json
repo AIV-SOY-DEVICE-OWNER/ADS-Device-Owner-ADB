@@ -1,0 +1,223 @@
+{
+ "champs_retires": {
+  "cross_analysis": 130614
+ },
+ "cle": "ESSAI aleatoire tiree a cette execution, jamais ecrite (pas une cle d Erick)",
+ "code_sortie": 0,
+ "conversion": {
+  "acteur_type": {
+   "aiv": 14078,
+   "app": 129565,
+   "inconnu": 21749,
+   "systeme": 8780
+  },
+  "flux": {
+   "flux_ouvert_repete": 6527,
+   "vus": 17028
+  },
+  "hors_forme": {
+   "classe_fenetre": 2,
+   "resultat:connexion en cours": 178
+  },
+  "liens": {
+   "acces_hors_demarrage": 327,
+   "acces_hors_demarrage_cause_non_etablie": 320,
+   "acces_hors_demarrage_epoque_demarrage_precedent": 7,
+   "dns_seq_pose": 45742,
+   "enrichit_seq_pose": 17029,
+   "geste_hors_demarrage": 303,
+   "geste_refuse_acces_hors_demarrage": 327,
+   "geste_seq_pose": 14696
+  },
+  "mesure": {
+   "attribue_plus_tard_autre": 163,
+   "attribue_plus_tard_strict": 14764,
+   "inconnu_a_l_ecriture": 21749,
+   "inconnu_rattrape": 14927,
+   "nature_aiv": 14078,
+   "nature_systeme": 6622,
+   "observe_app": 129565,
+   "observe_systeme": 2158
+  },
+  "types_neufs": {
+   "acces_appops": 10676,
+   "aiv_arrete": 11,
+   "aiv_demarre": 31,
+   "batterie": 2491,
+   "collecte_etat": 6163,
+   "compteurs_android": 4553,
+   "controle_permission": 22,
+   "dns_question": 8077,
+   "ecran": 43,
+   "etat_reseau": 4088,
+   "fenetre": 10502,
+   "flux_cumul": 52401,
+   "flux_ouvert": 23555,
+   "geste": 1680,
+   "identite_trouvee": 17029,
+   "maintien_permission": 3268,
+   "premier_paquet": 29552,
+   "trou": 30
+  }
+ },
+ "cpu_s": 39.0,
+ "demarrages_synthetiques": 6,
+ "duree_s": 43.9,
+ "entete": {
+  "application_version": "2.3.5-alibaba-oss",
+  "application_version_code": 239,
+  "expected_event_count": 174172,
+  "schema": "journal-cellulaire/2",
+  "snapshot_max_id": 174172
+ },
+ "epreuve1": {
+  "attendus": 174172,
+  "lus": 174172,
+  "sha256_ok": true
+ },
+ "epreuve2": {
+  "ecarts": {},
+  "genres_ecarts": {}
+ },
+ "flux_bilan": {
+  "avec_dns_seq": 6522,
+  "avec_reset_vpn_local": 2252,
+  "avec_sni": 6527,
+  "avec_sni_et_dns_seq": 6522,
+  "flux": 17028,
+  "proprietaire_par_identite_trouvee": 14764,
+  "sans_proprietaire": 2264,
+  "sans_proprietaire_reset_vpn_local": 2251
+ },
+ "frontend_genres": {
+  "CLICK": 850,
+  "CONTENT_CHANGE": 7508,
+  "FOCUS": 110,
+  "PACKAGE_CHANGE": 965,
+  "SCROLL": 51,
+  "SELECTION": 4,
+  "TEXT_CHANGE": 665,
+  "WINDOW_CHANGE": 2029
+ },
+ "ligne_max_octets_sortie": 1611,
+ "lus": 174172,
+ "memoire_pointe_kio": 23736,
+ "mesure_memoire": "resource.getrusage ru_maxrss (/usr/bin/time absent)",
+ "pied": {
+  "integrity": {
+   "complete": true,
+   "event_count": 174172,
+   "finished_utc": "2026-11-25T22:36:33.840760Z",
+   "last_id": 174172,
+   "sha256_events": "32868b91b7be2f60ca2508d45df9ededb53ccb19e7cf35de53f6be23b2e9febf"
+  },
+  "quality": {
+   "attributable_events": 113244,
+   "attributed_events": 93759,
+   "attribution_rate": 0.8279379039949136,
+   "connections_opened": 14776,
+   "dns_questions": 8077,
+   "events_with_valid_volume": 81953,
+   "first_event_ms": 1795267541740,
+   "identification_error_records": 0,
+   "identity_enrichment_records": 17029,
+   "last_event_ms": 1795646094215,
+   "network_observation_records": 113585,
+   "system_or_shared_uid_records": 341,
+   "unknown_events": 19485,
+   "unknown_rate": 0.17206209600508637,
+   "volume_coverage": 1,
+   "volume_events": 81953
+  }
+ },
+ "reponse_attendue": {
+  "attribution_status|COUNTER_SNAPSHOT|ATTRIBUTED_PACKAGE": 50008,
+  "attribution_status|COUNTER_SNAPSHOT|RESERVED_UID": 16,
+  "attribution_status|COUNTER_SNAPSHOT|SHARED_UID": 110,
+  "attribution_status|COUNTER_SNAPSHOT|UNKNOWN": 2267,
+  "attribution_status|DNS_QUESTION|ATTRIBUTED_PACKAGE": 8046,
+  "attribution_status|DNS_QUESTION|RESERVED_UID": 4,
+  "attribution_status|DNS_QUESTION|SHARED_UID": 26,
+  "attribution_status|DNS_QUESTION|UNKNOWN": 1,
+  "attribution_status|FIRST_PACKET|ATTRIBUTED_PACKAGE": 29217,
+  "attribution_status|FIRST_PACKET|RESERVED_UID": 18,
+  "attribution_status|FIRST_PACKET|SHARED_UID": 128,
+  "attribution_status|FIRST_PACKET|UNKNOWN": 189,
+  "attribution_status|FLOW_METADATA|ATTRIBUTED_PACKAGE": 6488,
+  "attribution_status|FLOW_METADATA|RESERVED_UID": 5,
+  "attribution_status|FLOW_METADATA|SHARED_UID": 34,
+  "attribution_status|FLOW_METADATA|UNKNOWN": 17028,
+  "attribution_status|IDENTITY_ENRICHMENT|ATTRIBUTED_PACKAGE": 14689,
+  "attribution_status|IDENTITY_ENRICHMENT|RESERVED_UID": 11,
+  "attribution_status|IDENTITY_ENRICHMENT|SHARED_UID": 65,
+  "attribution_status|IDENTITY_ENRICHMENT|UNKNOWN": 2264,
+  "cross_analysis.status|COUNTER_SNAPSHOT|uid_inconnu": 2267,
+  "cross_analysis.status|COUNTER_SNAPSHOT|uid_observe": 50008,
+  "cross_analysis.status|COUNTER_SNAPSHOT|uid_partage_non_resolu": 126,
+  "cross_analysis.status|DNS_QUESTION|uid_inconnu": 1,
+  "cross_analysis.status|DNS_QUESTION|uid_observe": 8046,
+  "cross_analysis.status|DNS_QUESTION|uid_partage_non_resolu": 30,
+  "cross_analysis.status|FIRST_PACKET|uid_inconnu": 189,
+  "cross_analysis.status|FIRST_PACKET|uid_observe": 29217,
+  "cross_analysis.status|FIRST_PACKET|uid_partage_non_resolu": 146,
+  "cross_analysis.status|FLOW_METADATA|uid_inconnu": 17028,
+  "cross_analysis.status|FLOW_METADATA|uid_observe": 6488,
+  "cross_analysis.status|FLOW_METADATA|uid_partage_non_resolu": 39,
+  "cross_analysis.status|IDENTITY_ENRICHMENT|uid_inconnu": 2264,
+  "cross_analysis.status|IDENTITY_ENRICHMENT|uid_observe": 14689,
+  "cross_analysis.status|IDENTITY_ENRICHMENT|uid_partage_non_resolu": 76
+ },
+ "sha256_calcule": "32868b91b7be2f60ca2508d45df9ededb53ccb19e7cf35de53f6be23b2e9febf",
+ "sondeur_producteur": {
+  "evenements_avec_fuite": 0,
+  "fuites_par_cle": {
+   "egal_libelle_ferme:genre": 114,
+   "egal_libelle_ferme:origine_geste": 8,
+   "valeur_de_code:classe_fenetre": 14,
+   "valeur_de_code:permission": 1
+  },
+  "textes_source_examines": 383998
+ },
+ "sortis_memoire": {
+  "flux": 7028
+ },
+ "types_anciens": {
+  "acces-etat|*": 141,
+  "acces|aiv-permission-usage/1": 10676,
+  "aiv-maintien|permission_reapply": 3258,
+  "aiv-maintien|permission_user_exception": 10,
+  "aiv-permissions|appop": 1,
+  "aiv-permissions|permission": 21,
+  "collecteur|Bilan de la file d’observation": 11,
+  "collecteur|Capture réseau arrêtée": 11,
+  "collecteur|Capture réseau démarrée": 12,
+  "collecteur|Collecte démarrée": 19,
+  "collecteur|Connexions TCP antérieures réinitialisées pour reconnexion": 1270,
+  "collecteur|Intervalle sans signal de vie": 12,
+  "collecteur|Protocoles ou extensions non relayés": 175,
+  "collecteur|Reprise après interruption": 18,
+  "collecteur|Signal de vie": 4553,
+  "dns|DNS_QUESTION": 8077,
+  "frontend|aiv-frontend/1": 12182,
+  "reseau|Configuration réseau reçue": 49,
+  "reseau|Internet de nouveau validé par Android": 2,
+  "reseau|Internet non validé par Android": 2,
+  "reseau|Lecture des compteurs réseau Android": 4553,
+  "reseau|Réseau par défaut disponible": 46,
+  "reseau|Réseau par défaut perdu": 14,
+  "reseau|État du réseau par défaut reçu": 3956,
+  "reseau|État initial de disponibilité Internet": 19,
+  "sensor-health|*": 13,
+  "systeme|Alimentation branchée": 24,
+  "systeme|Alimentation débranchée": 25,
+  "systeme|Écran allumé": 12,
+  "systeme|Écran éteint": 12,
+  "systeme|État de batterie reçu": 2423,
+  "systeme|État initial de la batterie": 19,
+  "systeme|État initial de l’écran": 19,
+  "trafic|COUNTER_SNAPSHOT": 52401,
+  "trafic|FIRST_PACKET": 29552,
+  "trafic|FLOW_METADATA": 23555,
+  "trafic|IDENTITY_ENRICHMENT": 17029
+ }
+}

@@ -1,0 +1,1480 @@
+{
+ "format": "ident/1 vecteurs",
+ "avertissement": "Mots, graines et cles d ESSAI seulement. Valeurs fictives.",
+ "bornes": {
+  "liste_fr": "bip39/french.txt",
+  "ligne_max_octets": 1024,
+  "libelle_max_car": 512,
+  "langue_defaut": "fr",
+  "choix_par_mot": 6,
+  "paquet_max_car": 255,
+  "table_entrees_max": 100000,
+  "mots_redemandes": 4,
+  "schema": "ident/1",
+  "liste_en": "bip39/english.txt"
+ },
+ "bip39_officiels": [
+  {
+   "entropie": "00000000000000000000000000000000",
+   "phrase": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
+   "passe": "TREZOR",
+   "graine": "c55257c360c07c72029aebc1b53c05ed0362ada38ead3e3e9efa3708e53495531f09a6987599d18264c1e1c92f2cf141630c7a3c4ab7c81b2f001698e7463b04"
+  },
+  {
+   "entropie": "7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f",
+   "phrase": "legal winner thank year wave sausage worth useful legal winner thank yellow",
+   "passe": "TREZOR",
+   "graine": "2e8905819b8723fe2c1d161860e5ee1830318dbf49a83bd451cfb8440c28bd6fa457fe1296106559a3c80937a1c1069be3a3a5bd381ee6260e8d9739fce1f607"
+  },
+  {
+   "entropie": "80808080808080808080808080808080",
+   "phrase": "letter advice cage absurd amount doctor acoustic avoid letter advice cage above",
+   "passe": "TREZOR",
+   "graine": "d71de856f81a8acc65e6fc851a38d4d7ec216fd0796d0a6827a3ad6ed5511a30fa280f12eb2e47ed2ac03b5c462a0358d18d69fe4f985ec81778c1b370b652a8"
+  },
+  {
+   "entropie": "ffffffffffffffffffffffffffffffff",
+   "phrase": "zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo wrong",
+   "passe": "TREZOR",
+   "graine": "ac27495480225222079d7be181583751e86f571027b0497b5b5d11218e0a8a13332572917f0f8e5a589620c6f15b11c61dee327651a14c34e18231052e48c069"
+  },
+  {
+   "entropie": "000000000000000000000000000000000000000000000000",
+   "phrase": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon agent",
+   "passe": "TREZOR",
+   "graine": "035895f2f481b1b0f01fcf8c289c794660b289981a78f8106447707fdd9666ca06da5a9a565181599b79f53b844d8a71dd9f439c52a3d7b3e8a79c906ac845fa"
+  },
+  {
+   "entropie": "7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f",
+   "phrase": "legal winner thank year wave sausage worth useful legal winner thank year wave sausage worth useful legal will",
+   "passe": "TREZOR",
+   "graine": "f2b94508732bcbacbcc020faefecfc89feafa6649a5491b8c952cede496c214a0c7b3c392d168748f2d4a612bada0753b52a1c7ac53c1e93abd5c6320b9e95dd"
+  },
+  {
+   "entropie": "808080808080808080808080808080808080808080808080",
+   "phrase": "letter advice cage absurd amount doctor acoustic avoid letter advice cage absurd amount doctor acoustic avoid letter always",
+   "passe": "TREZOR",
+   "graine": "107d7c02a5aa6f38c58083ff74f04c607c2d2c0ecc55501dadd72d025b751bc27fe913ffb796f841c49b1d33b610cf0e91d3aa239027f5e99fe4ce9e5088cd65"
+  },
+  {
+   "entropie": "ffffffffffffffffffffffffffffffffffffffffffffffff",
+   "phrase": "zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo when",
+   "passe": "TREZOR",
+   "graine": "0cd6e5d827bb62eb8fc1e262254223817fd068a74b5b449cc2f667c3f1f985a76379b43348d952e2265b4cd129090758b3e3c2c49103b5051aac2eaeb890a528"
+  },
+  {
+   "entropie": "0000000000000000000000000000000000000000000000000000000000000000",
+   "phrase": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon art",
+   "passe": "TREZOR",
+   "graine": "bda85446c68413707090a52022edd26a1c9462295029f2e60cd7c4f2bbd3097170af7a4d73245cafa9c3cca8d561a7c3de6f5d4a10be8ed2a5e608d68f92fcc8"
+  },
+  {
+   "entropie": "7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f",
+   "phrase": "legal winner thank year wave sausage worth useful legal winner thank year wave sausage worth useful legal winner thank year wave sausage worth title",
+   "passe": "TREZOR",
+   "graine": "bc09fca1804f7e69da93c2f2028eb238c227f2e9dda30cd63699232578480a4021b146ad717fbb7e451ce9eb835f43620bf5c514db0f8add49f5d121449d3e87"
+  },
+  {
+   "entropie": "8080808080808080808080808080808080808080808080808080808080808080",
+   "phrase": "letter advice cage absurd amount doctor acoustic avoid letter advice cage absurd amount doctor acoustic avoid letter advice cage absurd amount doctor acoustic bless",
+   "passe": "TREZOR",
+   "graine": "c0c519bd0e91a2ed54357d9d1ebef6f5af218a153624cf4f2da911a0ed8f7a09e2ef61af0aca007096df430022f7a2b6fb91661a9589097069720d015e4e982f"
+  },
+  {
+   "entropie": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+   "phrase": "zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo vote",
+   "passe": "TREZOR",
+   "graine": "dd48c104698c30cfe2b6142103248622fb7bb0ff692eebb00089b32d22484e1613912f0a5b694407be899ffd31ed3992c456cdf60f5d4564b8ba3f05a69890ad"
+  },
+  {
+   "entropie": "9e885d952ad362caeb4efe34a8e91bd2",
+   "phrase": "ozone drill grab fiber curtain grace pudding thank cruise elder eight picnic",
+   "passe": "TREZOR",
+   "graine": "274ddc525802f7c828d8ef7ddbcdc5304e87ac3535913611fbbfa986d0c9e5476c91689f9c8a54fd55bd38606aa6a8595ad213d4c9c9f9aca3fb217069a41028"
+  },
+  {
+   "entropie": "6610b25967cdcca9d59875f5cb50b0ea75433311869e930b",
+   "phrase": "gravity machine north sort system female filter attitude volume fold club stay feature office ecology stable narrow fog",
+   "passe": "TREZOR",
+   "graine": "628c3827a8823298ee685db84f55caa34b5cc195a778e52d45f59bcf75aba68e4d7590e101dc414bc1bbd5737666fbbef35d1f1903953b66624f910feef245ac"
+  },
+  {
+   "entropie": "68a79eaca2324873eacc50cb9c6eca8cc68ea5d936f98787c60c7ebc74e6ce7c",
+   "phrase": "hamster diagram private dutch cause delay private meat slide toddler razor book happy fancy gospel tennis maple dilemma loan word shrug inflict delay length",
+   "passe": "TREZOR",
+   "graine": "64c87cde7e12ecf6704ab95bb1408bef047c22db4cc7491c4271d170a1b213d20b385bc1588d9c7b38f1b39d415665b8a9030c9ec653d75e65f847d8fc1fc440"
+  },
+  {
+   "entropie": "c0ba5a8e914111210f2bd131f3d5e08d",
+   "phrase": "scheme spot photo card baby mountain device kick cradle pact join borrow",
+   "passe": "TREZOR",
+   "graine": "ea725895aaae8d4c1cf682c1bfd2d358d52ed9f0f0591131b559e2724bb234fca05aa9c02c57407e04ee9dc3b454aa63fbff483a8b11de949624b9f1831a9612"
+  },
+  {
+   "entropie": "6d9be1ee6ebd27a258115aad99b7317b9c8d28b6d76431c3",
+   "phrase": "horn tenant knee talent sponsor spell gate clip pulse soap slush warm silver nephew swap uncle crack brave",
+   "passe": "TREZOR",
+   "graine": "fd579828af3da1d32544ce4db5c73d53fc8acc4ddb1e3b251a31179cdb71e853c56d2fcb11aed39898ce6c34b10b5382772db8796e52837b54468aeb312cfc3d"
+  },
+  {
+   "entropie": "9f6a2878b2520799a44ef18bc7df394e7061a224d2c33cd015b157d746869863",
+   "phrase": "panda eyebrow bullet gorilla call smoke muffin taste mesh discover soft ostrich alcohol speed nation flash devote level hobby quick inner drive ghost inside",
+   "passe": "TREZOR",
+   "graine": "72be8e052fc4919d2adf28d5306b5474b0069df35b02303de8c1729c9538dbb6fc2d731d5f832193cd9fb6aeecbc469594a70e3dd50811b5067f3b88b28c3e8d"
+  },
+  {
+   "entropie": "23db8160a31d3e0dca3688ed941adbf3",
+   "phrase": "cat swing flag economy stadium alone churn speed unique patch report train",
+   "passe": "TREZOR",
+   "graine": "deb5f45449e615feff5640f2e49f933ff51895de3b4381832b3139941c57b59205a42480c52175b6efcffaa58a2503887c1e8b363a707256bdd2b587b46541f5"
+  },
+  {
+   "entropie": "8197a4a47f0425faeaa69deebc05ca29c0a5b5cc76ceacc0",
+   "phrase": "light rule cinnamon wrap drastic word pride squirrel upgrade then income fatal apart sustain crack supply proud access",
+   "passe": "TREZOR",
+   "graine": "4cbdff1ca2db800fd61cae72a57475fdc6bab03e441fd63f96dabd1f183ef5b782925f00105f318309a7e9c3ea6967c7801e46c8a58082674c860a37b93eda02"
+  },
+  {
+   "entropie": "066dca1a2bb7e8a1db2832148ce9933eea0f3ac9548d793112d9a95c9407efad",
+   "phrase": "all hour make first leader extend hole alien behind guard gospel lava path output census museum junior mass reopen famous sing advance salt reform",
+   "passe": "TREZOR",
+   "graine": "26e975ec644423f4a4c4f4215ef09b4bd7ef924e85d1d17c4cf3f136c2863cf6df0a475045652c57eb5fb41513ca2a2d67722b77e954b4b3fc11f7590449191d"
+  },
+  {
+   "entropie": "f30f8c1da665478f49b001d94c5fc452",
+   "phrase": "vessel ladder alter error federal sibling chat ability sun glass valve picture",
+   "passe": "TREZOR",
+   "graine": "2aaa9242daafcee6aa9d7269f17d4efe271e1b9a529178d7dc139cd18747090bf9d60295d0ce74309a78852a9caadf0af48aae1c6253839624076224374bc63f"
+  },
+  {
+   "entropie": "c10ec20dc3cd9f652c7fac2f1230f7a3c828389a14392f05",
+   "phrase": "scissors invite lock maple supreme raw rapid void congress muscle digital elegant little brisk hair mango congress clump",
+   "passe": "TREZOR",
+   "graine": "7b4a10be9d98e6cba265566db7f136718e1398c71cb581e1b2f464cac1ceedf4f3e274dc270003c670ad8d02c4558b2f8e39edea2775c9e232c7cb798b069e88"
+  },
+  {
+   "entropie": "f585c11aec520db57dd353c69554b21a89b20fb0650966fa0a9d6f74fd989d8f",
+   "phrase": "void come effort suffer camp survey warrior heavy shoot primary clutch crush open amazing screen patrol group space point ten exist slush involve unfold",
+   "passe": "TREZOR",
+   "graine": "01f5bced59dec48e362f2c45b5de68b9fd6c92c6634f44d6d40aab69056506f0e35524a518034ddc1192e1dacd32c1ed3eaa3c3b131c88ed8e7e54c49a5d0998"
+  }
+ ],
+ "bip39_fr": [
+  {
+   "entropie": "0000000000000000000000000000000000000000000000000000000000000000",
+   "mots": [
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "abaisser",
+    "anaphore"
+   ],
+   "graine": "b14dbc7e4e7d3b5312014da8d2d13fde24936c2e766f3fbc306a944e3648a649a83c8ab4d06a775f43c2ef3df02e8df0e814c310cde0104cde00f1f672355a5c",
+   "cles": {
+    "contenu": "664fc4c38d5499075e10cfb64c4910c598103f9c3d235c8001468874ac4997b4",
+    "ident": "501bf25116c209515cdb248e9ec407acc109ee8a5217ad5e2183d05927283d01",
+    "table": "32a913eb953b28b0142b7e31cefd87eca86aa58ac843135ceaf054e51366b677"
+   }
+  },
+  {
+   "entropie": "7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f",
+   "mots": [
+    "implorer",
+    "visage",
+    "sonnette",
+    "voyage",
+    "véloce",
+    "pourpre",
+    "volaille",
+    "tribunal",
+    "implorer",
+    "visage",
+    "sonnette",
+    "voyage",
+    "véloce",
+    "pourpre",
+    "volaille",
+    "tribunal",
+    "implorer",
+    "visage",
+    "sonnette",
+    "voyage",
+    "véloce",
+    "pourpre",
+    "volaille",
+    "studieux"
+   ],
+   "graine": "f458694f86177c431892605a367f17a292bdb0a099ca5f8565fd21d1f431069516cf917769c85e52388d0b036ddf11c3731a0b174ae264f95e2dd89232dd6113",
+   "cles": {
+    "contenu": "c0b96a68867c16d2ca1013b9f198bf72b36b3b63e8ad9d50754e2754c6763d9b",
+    "ident": "0f0d858f17eacfc3c557731dc00085e3903335a09d081cc2dbd0a9a01c1e9d60",
+    "table": "57995d1519514119c94474c72dcfcb0d1d3d462f0c6cb0f93e26f92a617cc829"
+   }
+  },
+  {
+   "entropie": "8080808080808080808080808080808080808080808080808080808080808080",
+   "mots": [
+    "indexer",
+    "acompte",
+    "bolide",
+    "abrasif",
+    "agréable",
+    "dédale",
+    "abusif",
+    "appuyer",
+    "indexer",
+    "acompte",
+    "bolide",
+    "abrasif",
+    "agréable",
+    "dédale",
+    "abusif",
+    "appuyer",
+    "indexer",
+    "acompte",
+    "bolide",
+    "abrasif",
+    "agréable",
+    "dédale",
+    "abusif",
+    "axiome"
+   ],
+   "graine": "8efc5d3b0d83bc67d432f821fda9ac32a333d9945649d2b00def9ded8ec53b9f5cf22209e9b14fd8555aafaa0806f53da96a38f9b95ae2e2030bf9513dc055aa",
+   "cles": {
+    "contenu": "7e1f3dd94e034276b770235956ee2efa55fcc8e5455a15d6bf2e1e55d3ff6387",
+    "ident": "2138cd185385834ef830ea65af47a22938df21f92a49aec53bb7322d951da058",
+    "table": "cc98f3bb2ed626ba8d3cf50c02ce48a814ba138158ab080fbd524795711cb455"
+   }
+  },
+  {
+   "entropie": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+   "mots": [
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "zoologie",
+    "valable"
+   ],
+   "graine": "1def497888cedd65469db2027e19da074a11e16ba1d368684fb2e658f5f8a92bb9a5debb97b255c74a897d825a24981367979b167f060588aebcc7a1ccefa518",
+   "cles": {
+    "contenu": "5ec80f172ac2fb5fe05190433579f7582599142465e264c7805ca3e8b6cdd853",
+    "ident": "743c742026632215f5a1122e9c3e58589ea5a9341ec0a022f1e2ce47ac961e9f",
+    "table": "61f3ca659a9b00a2ea3912668fa803f2daf79f714902a67546cdc1b0510ff0f6"
+   }
+  },
+  {
+   "entropie": "68a79eaca2324873eacc50cb9c6eca8cc68ea5d936f98787c60c7ebc74e6ce7c",
+   "mots": [
+    "flatteur",
+    "cultiver",
+    "oisillon",
+    "destrier",
+    "brusque",
+    "crainte",
+    "oisillon",
+    "labourer",
+    "remède",
+    "substrat",
+    "parfumer",
+    "banquier",
+    "flèche",
+    "enclave",
+    "fémur",
+    "sombre",
+    "jongler",
+    "damier",
+    "insigne",
+    "voguer",
+    "rasage",
+    "gomme",
+    "crainte",
+    "incendie"
+   ],
+   "graine": "1a4a03902c4057e04e2c5cea296f19b3d7310863866c5c6588dc504b89034f207df82d013200110fb1eba478158c22b9a15b9506e37bfbd9718c74585e757b99",
+   "cles": {
+    "contenu": "23128dfaa8723ebd6ba22cfd385094bcd879a9d87be72242495a0f7ec4ac3d03",
+    "ident": "b94743895655dc8f3a618db707d2ed8d1fda8ab9d1d325abaa90001fb9f67529",
+    "table": "1f3fb3c4360498622efc07dce4bd3cd6c771296ecd5f3b7629cc7f8f659d42e4"
+   }
+  },
+  {
+   "entropie": "9f6a2878b2520799a44ef18bc7df394e7061a224d2c33cd015b157d746869863",
+   "mots": [
+    "mouche",
+    "embryon",
+    "bison",
+    "femme",
+    "bondir",
+    "renvoi",
+    "louer",
+    "social",
+    "largeur",
+    "déborder",
+    "rétablir",
+    "miracle",
+    "adresse",
+    "rivière",
+    "machine",
+    "époque",
+    "culminer",
+    "indice",
+    "frégate",
+    "ouvrage",
+    "gourmand",
+    "déposer",
+    "exulter",
+    "grappin"
+   ],
+   "graine": "a10459669e10f016fa5b27e07bad4ac0c2fcf67fc1217b4f416ed40915a72c394f9a582e19d2ca5230be673f0dac4e49e4dd56cff1fb0c6186d698c6fe175ba3",
+   "cles": {
+    "contenu": "55f1db0222373d6da885bc43f620f730dc8d4e08bc3e41675baa0f36d0a94719",
+    "ident": "e3fca712a55e53b5460dc1efb4355f43c191b5a6718e7f96273493a6fd159b1d",
+    "table": "91b4ae47ccaa99b24607f0fc07fb49742976bce06c4ddc187f624ca0273b0c95"
+   }
+  },
+  {
+   "entropie": "066dca1a2bb7e8a1db2832148ce9933eea0f3ac9548d793112d9a95c9407efad",
+   "mots": [
+    "adverbe",
+    "fuite",
+    "jaune",
+    "épaule",
+    "imbiber",
+    "éluder",
+    "frémir",
+    "adulte",
+    "attentif",
+    "filou",
+    "fémur",
+    "idylle",
+    "muséum",
+    "mobile",
+    "bureau",
+    "loyal",
+    "hélium",
+    "jugement",
+    "péplum",
+    "encadrer",
+    "rédiger",
+    "acier",
+    "posséder",
+    "pavillon"
+   ],
+   "graine": "2bf5e246354429691ff95d29ecf85c2183a3f9e01a6d934034884cff2bedb9d58238e7e055fad2ee4ecf2afab9fec731bab23a715e33f8d602e9ca1935a7be8e",
+   "cles": {
+    "contenu": "805a71bf1aced05a2f89b0b87c65592592e1ed2f1758435f230c3b723c067a0d",
+    "ident": "85ac57359aebb6a7fbb352e714aca9366dfe93a2e91dfcd6192dfbd203bb491a",
+    "table": "09ad4f82bbd3502e1ba31d8e0ce2043f8d9aabf2de33a4d0889c7115fc36fc80"
+   }
+  },
+  {
+   "entropie": "f585c11aec520db57dd353c69554b21a89b20fb0650966fa0a9d6f74fd989d8f",
+   "mots": [
+    "vaillant",
+    "chance",
+    "dimanche",
+    "sécable",
+    "bonus",
+    "séparer",
+    "vecteur",
+    "forcer",
+    "raideur",
+    "officier",
+    "censurer",
+    "cohésion",
+    "meuble",
+    "agiter",
+    "prison",
+    "mutation",
+    "filière",
+    "rincer",
+    "novice",
+    "solitude",
+    "élargir",
+    "renfort",
+    "gronder",
+    "tornade"
+   ],
+   "graine": "c0b98d650d39fbb29283cad045bdde49b8558433103722de2ef2323ab4b54a9dc682043e4e6458555761a9dfcb97c1548da16b4aacb10cddecb5c666f934b32f",
+   "cles": {
+    "contenu": "ae190a9889fd2641953afc5c265c2af119844c4b04ecc57221b1ffc6716e9884",
+    "ident": "6d8d3ba4f7a402a3cf9478fb214d8edc33bbe80ac2e115814c8048e194e907c7",
+    "table": "a6ac76fdea9692aa858d5a62fd9f0e0044ec85481746e7f67830be1244f938ac"
+   }
+  },
+  {
+   "entropie": "b2879174be3d407d86861afb57a5b3edbce88723cc7139f380e3eb003229a4f3",
+   "mots": [
+    "paresse",
+    "cuisine",
+    "étourdir",
+    "hublot",
+    "rustique",
+    "débiter",
+    "barque",
+    "prouesse",
+    "violon",
+    "poivre",
+    "frère",
+    "sérum",
+    "réticule",
+    "dérober",
+    "limpide",
+    "liège",
+    "crainte",
+    "million",
+    "coton",
+    "sarcasme",
+    "accroche",
+    "attraper",
+    "maigre",
+    "hydromel"
+   ],
+   "graine": "0ffc54dc3dd4e71198088e0431c33583d3746cca5d8de0ad02a2fe98a9e4be29af964a244cd47fb319b27485961aeaec836755ca9f3e9059777ce22749361259",
+   "cles": {
+    "contenu": "5dd9dc393de9945769ed083ab99d2a332b41b1efd085b20e4aa5afa4fa86e060",
+    "ident": "2e7da73f564a7d96404fa9bfb4fb195a73b2da1eb8b2246a98a8b3f9dfcc9e33",
+    "table": "281a458929dbcda66bd324b173907d780df55971a410da80549e25fa8dbaf928"
+   }
+  },
+  {
+   "entropie": "9ab1352ba81d9f126f241d08c5cb8a0a343c4004c27d4f43d7bf001c2058e2a8",
+   "mots": [
+    "métal",
+    "kiosque",
+    "draper",
+    "éléphant",
+    "sembler",
+    "juteux",
+    "poésie",
+    "intact",
+    "aisance",
+    "charbon",
+    "stimulus",
+    "attaque",
+    "descente",
+    "boiser",
+    "asservir",
+    "élaborer",
+    "égaliser",
+    "blafard",
+    "triage",
+    "abandon",
+    "prodige",
+    "cendrier",
+    "laisser",
+    "amusant"
+   ],
+   "graine": "d03328a90cca7cdd34efc0aafdfd6e045c6ecdb43f0f72e4a25d737cd01d4acd34c29c8716200c88f4096c9d3209b6c1821d28a64ed668d9836abfc6239019bc",
+   "cles": {
+    "contenu": "c50b6b0e547a054e7644a3b626c01e0fa8f7ad9413b6f98bc4326644136ddec2",
+    "ident": "d6beb97450623bd482eb5cf163f1051c91709d79b3a54d45562764998fa4dd17",
+    "table": "1ef10ea05dd53b05be10930f789726acff856a0e38221b3aeb1493f1a44f5d3e"
+   }
+  }
+ ],
+ "bip39_refus": [
+  {
+   "nom": "23 mots",
+   "langue": "fr",
+   "mots": [
+    "paresse",
+    "cuisine",
+    "étourdir",
+    "hublot",
+    "rustique",
+    "débiter",
+    "barque",
+    "prouesse",
+    "violon",
+    "poivre",
+    "frère",
+    "sérum",
+    "réticule",
+    "dérober",
+    "limpide",
+    "liège",
+    "crainte",
+    "million",
+    "coton",
+    "sarcasme",
+    "accroche",
+    "attraper",
+    "maigre"
+   ],
+   "refus": "NOMBRE_DE_MOTS@mots"
+  },
+  {
+   "nom": "25 mots",
+   "langue": "fr",
+   "mots": [
+    "paresse",
+    "cuisine",
+    "étourdir",
+    "hublot",
+    "rustique",
+    "débiter",
+    "barque",
+    "prouesse",
+    "violon",
+    "poivre",
+    "frère",
+    "sérum",
+    "réticule",
+    "dérober",
+    "limpide",
+    "liège",
+    "crainte",
+    "million",
+    "coton",
+    "sarcasme",
+    "accroche",
+    "attraper",
+    "maigre",
+    "hydromel",
+    "paresse"
+   ],
+   "refus": "NOMBRE_DE_MOTS@mots"
+  },
+  {
+   "nom": "mot inconnu",
+   "langue": "fr",
+   "mots": [
+    "paresse",
+    "cuisine",
+    "étourdir",
+    "hublot",
+    "rustique",
+    "débiter",
+    "barque",
+    "prouesse",
+    "violon",
+    "poivre",
+    "frère",
+    "sérum",
+    "réticule",
+    "dérober",
+    "limpide",
+    "liège",
+    "crainte",
+    "million",
+    "coton",
+    "sarcasme",
+    "accroche",
+    "attraper",
+    "maigre",
+    "zzzz"
+   ],
+   "refus": "MOT_INCONNU@mots"
+  },
+  {
+   "nom": "majuscule",
+   "langue": "fr",
+   "mots": [
+    "PARESSE",
+    "cuisine",
+    "étourdir",
+    "hublot",
+    "rustique",
+    "débiter",
+    "barque",
+    "prouesse",
+    "violon",
+    "poivre",
+    "frère",
+    "sérum",
+    "réticule",
+    "dérober",
+    "limpide",
+    "liège",
+    "crainte",
+    "million",
+    "coton",
+    "sarcasme",
+    "accroche",
+    "attraper",
+    "maigre",
+    "hydromel"
+   ],
+   "refus": "MOT_INCONNU@mots"
+  },
+  {
+   "nom": "mot anglais dans une phrase francaise",
+   "langue": "fr",
+   "mots": [
+    "paresse",
+    "cuisine",
+    "étourdir",
+    "hublot",
+    "rustique",
+    "débiter",
+    "barque",
+    "prouesse",
+    "violon",
+    "poivre",
+    "frère",
+    "sérum",
+    "réticule",
+    "dérober",
+    "limpide",
+    "liège",
+    "crainte",
+    "million",
+    "coton",
+    "sarcasme",
+    "accroche",
+    "attraper",
+    "maigre",
+    "ability"
+   ],
+   "refus": "MOT_INCONNU@mots"
+  },
+  {
+   "nom": "somme fausse",
+   "langue": "fr",
+   "mots": [
+    "paresse",
+    "cuisine",
+    "étourdir",
+    "hublot",
+    "rustique",
+    "débiter",
+    "barque",
+    "prouesse",
+    "violon",
+    "poivre",
+    "frère",
+    "sérum",
+    "réticule",
+    "dérober",
+    "limpide",
+    "liège",
+    "crainte",
+    "million",
+    "coton",
+    "sarcasme",
+    "accroche",
+    "attraper",
+    "maigre",
+    "hygiène"
+   ],
+   "refus": "SOMME_FAUSSE@mots"
+  }
+ ],
+ "hkdf": [
+  {
+   "ikm": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "sel": "000102030405060708090a0b0c",
+   "info": "f0f1f2f3f4f5f6f7f8f9",
+   "l": 42,
+   "prk": "077709362c2e32df0ddc3f0dc47bba6390b6c73bb50f9c3122ec844ad7c2b3e5",
+   "okm": "3cb25f25faacd57a90434f64d0362f2a2d2d0a90cf1a5a4c5db02d56ecc4c5bf34007208d5b887185865"
+  },
+  {
+   "ikm": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f",
+   "sel": "606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+   "info": "b0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+   "l": 82,
+   "prk": "06a6b88c5853361a06104c9ceb35b45cef760014904671014a193f40c15fc244",
+   "okm": "b11e398dc80327a1c8e7f78c596a49344f012eda2d4efad8a050cc4c19afa97c59045a99cac7827271cb41c65e590e09da3275600c2f09b8367793a9aca3db71cc30c58179ec3e87c14c01d5c1f3434f1d87"
+  },
+  {
+   "ikm": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "sel": "",
+   "info": "",
+   "l": 42,
+   "prk": "19ef24a32c717b167f33a91d6f648bdf96596776afdb6377ac434c1c293ccb04",
+   "okm": "8da4e775a563c18f715f802a063c5a31b8a11f5c5ee1879ec3454e5f3c738d2d9d201395faa4b61a96c8"
+  }
+ ],
+ "cle_ident": "2e7da73f564a7d96404fa9bfb4fb195a73b2da1eb8b2246a98a8b3f9dfcc9e33",
+ "copies": [
+  {
+   "nom": "base",
+   "valeur": {
+    "appareil_id": "appareil-essai-A0001",
+    "paquet": "org.exemple.app",
+    "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+    "version_code": 42,
+    "uid": 10123,
+    "premiere_install_ms": 1700000000000
+   },
+   "id": "3d4130c0e41e449f27b109af4b59dec4",
+   "message_b64": "AAAACWNvcGllX2FwcAAAABRhcHBhcmVpbC1lc3NhaS1BMDAwMQAAAA9vcmcuZXhlbXBsZS5hcHAAAABAY2UyOGE5MjIzYWJiN2I3Nzg2ZTdjN2Q4MTQ4YzBmOTM5ZTU4NGExODg5MjBjZmUwMWU3ZmQ3ODM0MjNlZTI5YgAAAAI0MgAAAAUxMDEyMwAAAA0xNzAwMDAwMDAwMDAw"
+  },
+  {
+   "nom": "version 43",
+   "valeur": {
+    "appareil_id": "appareil-essai-A0001",
+    "paquet": "org.exemple.app",
+    "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+    "version_code": 43,
+    "uid": 10123,
+    "premiere_install_ms": 1700000000000
+   },
+   "id": "e852256efef2e3f8e4d6beac705bf1bf",
+   "message_b64": "AAAACWNvcGllX2FwcAAAABRhcHBhcmVpbC1lc3NhaS1BMDAwMQAAAA9vcmcuZXhlbXBsZS5hcHAAAABAY2UyOGE5MjIzYWJiN2I3Nzg2ZTdjN2Q4MTQ4YzBmOTM5ZTU4NGExODg5MjBjZmUwMWU3ZmQ3ODM0MjNlZTI5YgAAAAI0MwAAAAUxMDEyMwAAAA0xNzAwMDAwMDAwMDAw"
+  },
+  {
+   "nom": "appareil B",
+   "valeur": {
+    "appareil_id": "appareil-essai-B0002",
+    "paquet": "org.exemple.app",
+    "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+    "version_code": 42,
+    "uid": 10123,
+    "premiere_install_ms": 1700000000000
+   },
+   "id": "b90738c77712de0000fe99b48be49ee7",
+   "message_b64": "AAAACWNvcGllX2FwcAAAABRhcHBhcmVpbC1lc3NhaS1CMDAwMgAAAA9vcmcuZXhlbXBsZS5hcHAAAABAY2UyOGE5MjIzYWJiN2I3Nzg2ZTdjN2Q4MTQ4YzBmOTM5ZTU4NGExODg5MjBjZmUwMWU3ZmQ3ODM0MjNlZTI5YgAAAAI0MgAAAAUxMDEyMwAAAA0xNzAwMDAwMDAwMDAw"
+  },
+  {
+   "nom": "android sans signataire",
+   "valeur": {
+    "appareil_id": "appareil-essai-A0001",
+    "paquet": "android",
+    "signataire_sha256": null,
+    "version_code": null,
+    "uid": 1000,
+    "premiere_install_ms": null
+   },
+   "id": "54f2dd93f8d58960bccd4a20ecfdbbed",
+   "message_b64": "AAAACWNvcGllX2FwcAAAABRhcHBhcmVpbC1lc3NhaS1BMDAwMQAAAAdhbmRyb2lkAAAAAAAAAAAAAAAEMTAwMAAAAAA="
+  },
+  {
+   "nom": "bornes hautes",
+   "valeur": {
+    "appareil_id": "appareil-essai-A0001",
+    "paquet": "org.exemple.app",
+    "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+    "version_code": 9223372036854775807,
+    "uid": 9223372036854775807,
+    "premiere_install_ms": 0
+   },
+   "id": "366ecf68d52a9bfcb0e145e447edde21",
+   "message_b64": "AAAACWNvcGllX2FwcAAAABRhcHBhcmVpbC1lc3NhaS1BMDAwMQAAAA9vcmcuZXhlbXBsZS5hcHAAAABAY2UyOGE5MjIzYWJiN2I3Nzg2ZTdjN2Q4MTQ4YzBmOTM5ZTU4NGExODg5MjBjZmUwMWU3ZmQ3ODM0MjNlZTI5YgAAABM5MjIzMzcyMDM2ODU0Nzc1ODA3AAAAEzkyMjMzNzIwMzY4NTQ3NzU4MDcAAAABMA=="
+  }
+ ],
+ "copies_refus": [
+  {
+   "nom": "appareil trop court",
+   "valeur": {
+    "appareil_id": "court",
+    "paquet": "org.exemple.app",
+    "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+    "version_code": 42,
+    "uid": 10123,
+    "premiere_install_ms": 1700000000000
+   },
+   "refus": "HORS_FORME@appareil_id"
+  },
+  {
+   "nom": "appareil absent",
+   "valeur": {
+    "appareil_id": null,
+    "paquet": "org.exemple.app",
+    "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+    "version_code": 42,
+    "uid": 10123,
+    "premiere_install_ms": 1700000000000
+   },
+   "refus": "CHAMP_ABSENT@appareil_id"
+  },
+  {
+   "nom": "paquet avec espace",
+   "valeur": {
+    "appareil_id": "appareil-essai-A0001",
+    "paquet": "org.exemple app",
+    "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+    "version_code": 42,
+    "uid": 10123,
+    "premiere_install_ms": 1700000000000
+   },
+   "refus": "HORS_FORME@paquet"
+  },
+  {
+   "nom": "paquet trop long",
+   "valeur": {
+    "appareil_id": "appareil-essai-A0001",
+    "paquet": "a.bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+    "version_code": 42,
+    "uid": 10123,
+    "premiere_install_ms": 1700000000000
+   },
+   "refus": "TROP_LONG@paquet"
+  },
+  {
+   "nom": "paquet entier",
+   "valeur": {
+    "appareil_id": "appareil-essai-A0001",
+    "paquet": 7,
+    "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+    "version_code": 42,
+    "uid": 10123,
+    "premiere_install_ms": 1700000000000
+   },
+   "refus": "TYPE_FAUX@paquet"
+  },
+  {
+   "nom": "signataire majuscule",
+   "valeur": {
+    "appareil_id": "appareil-essai-A0001",
+    "paquet": "org.exemple.app",
+    "signataire_sha256": "CE28A9223ABB7B7786E7C7D8148C0F939E584A188920CFE01E7FD783423EE29B",
+    "version_code": 42,
+    "uid": 10123,
+    "premiere_install_ms": 1700000000000
+   },
+   "refus": "HORS_FORME@signataire_sha256"
+  },
+  {
+   "nom": "version negative",
+   "valeur": {
+    "appareil_id": "appareil-essai-A0001",
+    "paquet": "org.exemple.app",
+    "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+    "version_code": -1,
+    "uid": 10123,
+    "premiere_install_ms": 1700000000000
+   },
+   "refus": "HORS_FORME@version_code"
+  },
+  {
+   "nom": "version texte",
+   "valeur": {
+    "appareil_id": "appareil-essai-A0001",
+    "paquet": "org.exemple.app",
+    "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+    "version_code": "42",
+    "uid": 10123,
+    "premiere_install_ms": 1700000000000
+   },
+   "refus": "TYPE_FAUX@version_code"
+  },
+  {
+   "nom": "uid absent",
+   "valeur": {
+    "appareil_id": "appareil-essai-A0001",
+    "paquet": "org.exemple.app",
+    "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+    "version_code": 42,
+    "uid": null,
+    "premiere_install_ms": 1700000000000
+   },
+   "refus": "CHAMP_ABSENT@uid"
+  },
+  {
+   "nom": "cle en trop",
+   "valeur": {
+    "appareil_id": "appareil-essai-A0001",
+    "paquet": "org.exemple.app",
+    "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+    "version_code": 42,
+    "uid": 10123,
+    "premiere_install_ms": 1700000000000,
+    "nom_affiche": "Exemple"
+   },
+   "refus": "CHAMP_INCONNU@valeur"
+  },
+  {
+   "nom": "cle absente",
+   "valeur": {
+    "appareil_id": "appareil-essai-A0001",
+    "paquet": "org.exemple.app",
+    "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+    "version_code": 42,
+    "premiere_install_ms": 1700000000000
+   },
+   "refus": "CHAMP_ABSENT@uid"
+  }
+ ],
+ "libelles": [
+  {
+   "nom": "base",
+   "texte": "Télécharger  le relevé Zorglub 4417",
+   "normalise": "télécharger le relevé zorglub 4417",
+   "id": "831f70deb3b2e007e7c530da7eb41e30",
+   "pli_simple": true
+  },
+  {
+   "nom": "blancs et casse",
+   "texte": "  TÉLÉCHARGER le\tRelevé\n zorglub   4417 ",
+   "normalise": "télécharger le relevé zorglub 4417",
+   "id": "831f70deb3b2e007e7c530da7eb41e30",
+   "pli_simple": true
+  },
+  {
+   "nom": "accents decomposes",
+   "texte": "Télécharger  le relevé Zorglub 4417",
+   "normalise": "télécharger le relevé zorglub 4417",
+   "id": "831f70deb3b2e007e7c530da7eb41e30",
+   "pli_simple": true
+  },
+  {
+   "nom": "eszett",
+   "texte": "Straße",
+   "normalise": "strasse",
+   "id": "1455e05c86e17ab618db936efcd45f3b",
+   "pli_simple": false
+  },
+  {
+   "nom": "sigma final",
+   "texte": "ΟΔΟΣ",
+   "normalise": "οδοσ",
+   "id": "2656239a14c543080fe6e6d6d550e0fb",
+   "pli_simple": false
+  },
+  {
+   "nom": "i pointe",
+   "texte": "İstanbul",
+   "normalise": "i̇stanbul",
+   "id": "f026b11c9d3945ee2f9fe84d09b4d7fc",
+   "pli_simple": true
+  },
+  {
+   "nom": "espace fine",
+   "texte": "a b c　d",
+   "normalise": "a b c d",
+   "id": "f5dc46149d6347611d488d2958d80d1d",
+   "pli_simple": true
+  },
+  {
+   "nom": "ascii",
+   "texte": "Download file",
+   "normalise": "download file",
+   "id": "383c621451fdc1b121b6daa566512daf",
+   "pli_simple": true
+  }
+ ],
+ "libelles_refus": [
+  {
+   "nom": "vide",
+   "texte": "  \t",
+   "refus": "VIDE@libelle"
+  },
+  {
+   "nom": "trop long",
+   "texte": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "refus": "TROP_LONG@libelle"
+  }
+ ],
+ "table": {
+  "operations": [
+   {
+    "op": "copie",
+    "nom": "v42",
+    "valeur": {
+     "appareil_id": "appareil-essai-A0001",
+     "paquet": "org.exemple.app",
+     "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+     "version_code": 42,
+     "uid": 10123,
+     "premiere_install_ms": 1700000000000
+    },
+    "vu_seq": 10,
+    "boot_id": "11111111-2222-4333-8444-555555555555",
+    "elapsed_ms": 10000,
+    "id": "3d4130c0e41e449f27b109af4b59dec4",
+    "ligne": "{\"domaine\":\"copie_app\",\"horloge\":{\"boot_id\":\"11111111-2222-4333-8444-555555555555\",\"elapsed_ms\":10000},\"id\":\"3d4130c0e41e449f27b109af4b59dec4\",\"schema\":\"ident/1\",\"suit\":null,\"valeur\":{\"appareil_id\":\"appareil-essai-A0001\",\"paquet\":\"org.exemple.app\",\"premiere_install_ms\":1700000000000,\"signataire_sha256\":\"ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b\",\"uid\":10123,\"version_code\":42},\"vu_seq\":10}",
+    "suit": null,
+    "table_sha256": "d584afd74cfc1214cd83fc2bb281e9ec2f882bb369b8ef43356b1087683f260f"
+   },
+   {
+    "op": "copie",
+    "nom": "v42 revue",
+    "valeur": {
+     "appareil_id": "appareil-essai-A0001",
+     "paquet": "org.exemple.app",
+     "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+     "version_code": 42,
+     "uid": 10123,
+     "premiere_install_ms": 1700000000000
+    },
+    "vu_seq": 11,
+    "boot_id": "11111111-2222-4333-8444-555555555555",
+    "elapsed_ms": 11000,
+    "id": "3d4130c0e41e449f27b109af4b59dec4",
+    "ligne": null,
+    "suit": null,
+    "table_sha256": "d584afd74cfc1214cd83fc2bb281e9ec2f882bb369b8ef43356b1087683f260f"
+   },
+   {
+    "op": "copie",
+    "nom": "v43",
+    "valeur": {
+     "appareil_id": "appareil-essai-A0001",
+     "paquet": "org.exemple.app",
+     "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+     "version_code": 43,
+     "uid": 10123,
+     "premiere_install_ms": 1700000000000
+    },
+    "vu_seq": 12,
+    "boot_id": "11111111-2222-4333-8444-555555555555",
+    "elapsed_ms": 12000,
+    "id": "e852256efef2e3f8e4d6beac705bf1bf",
+    "ligne": "{\"domaine\":\"copie_app\",\"horloge\":{\"boot_id\":\"11111111-2222-4333-8444-555555555555\",\"elapsed_ms\":12000},\"id\":\"e852256efef2e3f8e4d6beac705bf1bf\",\"schema\":\"ident/1\",\"suit\":\"3d4130c0e41e449f27b109af4b59dec4\",\"valeur\":{\"appareil_id\":\"appareil-essai-A0001\",\"paquet\":\"org.exemple.app\",\"premiere_install_ms\":1700000000000,\"signataire_sha256\":\"ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b\",\"uid\":10123,\"version_code\":43},\"vu_seq\":12}",
+    "suit": "3d4130c0e41e449f27b109af4b59dec4",
+    "table_sha256": "e949c2bf91dbea574a05e8cd2d0b4dc8b72940717a1e7cb9573827ea1a7f8fe4"
+   },
+   {
+    "op": "copie",
+    "nom": "retour a v42",
+    "valeur": {
+     "appareil_id": "appareil-essai-A0001",
+     "paquet": "org.exemple.app",
+     "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+     "version_code": 42,
+     "uid": 10123,
+     "premiere_install_ms": 1700000000000
+    },
+    "vu_seq": 13,
+    "boot_id": "11111111-2222-4333-8444-555555555555",
+    "elapsed_ms": 13000,
+    "id": "3d4130c0e41e449f27b109af4b59dec4",
+    "ligne": null,
+    "suit": null,
+    "table_sha256": "e949c2bf91dbea574a05e8cd2d0b4dc8b72940717a1e7cb9573827ea1a7f8fe4"
+   },
+   {
+    "op": "copie",
+    "nom": "v44",
+    "valeur": {
+     "appareil_id": "appareil-essai-A0001",
+     "paquet": "org.exemple.app",
+     "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+     "version_code": 44,
+     "uid": 10123,
+     "premiere_install_ms": 1700000000000
+    },
+    "vu_seq": 14,
+    "boot_id": "11111111-2222-4333-8444-555555555555",
+    "elapsed_ms": 14000,
+    "id": "474b47dad64c82327fcc8db7474c4a27",
+    "ligne": "{\"domaine\":\"copie_app\",\"horloge\":{\"boot_id\":\"11111111-2222-4333-8444-555555555555\",\"elapsed_ms\":14000},\"id\":\"474b47dad64c82327fcc8db7474c4a27\",\"schema\":\"ident/1\",\"suit\":\"e852256efef2e3f8e4d6beac705bf1bf\",\"valeur\":{\"appareil_id\":\"appareil-essai-A0001\",\"paquet\":\"org.exemple.app\",\"premiere_install_ms\":1700000000000,\"signataire_sha256\":\"ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b\",\"uid\":10123,\"version_code\":44},\"vu_seq\":14}",
+    "suit": "e852256efef2e3f8e4d6beac705bf1bf",
+    "table_sha256": "2c6983c3763abbee13d287d03f7d1622a20cb854b6db242c5d01b6d8452133f7"
+   },
+   {
+    "op": "copie",
+    "nom": "meme app, autre appareil",
+    "valeur": {
+     "appareil_id": "appareil-essai-B0002",
+     "paquet": "org.exemple.app",
+     "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+     "version_code": 42,
+     "uid": 10123,
+     "premiere_install_ms": 1700000000000
+    },
+    "vu_seq": 15,
+    "boot_id": "11111111-2222-4333-8444-555555555555",
+    "elapsed_ms": 15000,
+    "id": "b90738c77712de0000fe99b48be49ee7",
+    "ligne": "{\"domaine\":\"copie_app\",\"horloge\":{\"boot_id\":\"11111111-2222-4333-8444-555555555555\",\"elapsed_ms\":15000},\"id\":\"b90738c77712de0000fe99b48be49ee7\",\"schema\":\"ident/1\",\"suit\":null,\"valeur\":{\"appareil_id\":\"appareil-essai-B0002\",\"paquet\":\"org.exemple.app\",\"premiere_install_ms\":1700000000000,\"signataire_sha256\":\"ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b\",\"uid\":10123,\"version_code\":42},\"vu_seq\":15}",
+    "suit": null,
+    "table_sha256": "c7a69bb2ad6d85b4a88f62893b3b84938ad38fefae087dbd2a72ede122de27d6"
+   },
+   {
+    "op": "copie",
+    "nom": "autre app",
+    "valeur": {
+     "appareil_id": "appareil-essai-A0001",
+     "paquet": "org.exemple.autre",
+     "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+     "version_code": 42,
+     "uid": 10124,
+     "premiere_install_ms": 1700000000000
+    },
+    "vu_seq": 16,
+    "boot_id": "11111111-2222-4333-8444-555555555555",
+    "elapsed_ms": 16000,
+    "id": "e3df6efbdd6f314718fe1ff718bfa68f",
+    "ligne": "{\"domaine\":\"copie_app\",\"horloge\":{\"boot_id\":\"11111111-2222-4333-8444-555555555555\",\"elapsed_ms\":16000},\"id\":\"e3df6efbdd6f314718fe1ff718bfa68f\",\"schema\":\"ident/1\",\"suit\":null,\"valeur\":{\"appareil_id\":\"appareil-essai-A0001\",\"paquet\":\"org.exemple.autre\",\"premiere_install_ms\":1700000000000,\"signataire_sha256\":\"ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b\",\"uid\":10124,\"version_code\":42},\"vu_seq\":16}",
+    "suit": null,
+    "table_sha256": "12102cf0513d16b24b433beed7aa1aefa1ce28596d0c5ca0909efc54956be87f"
+   },
+   {
+    "op": "copie",
+    "nom": "reinstallation (autre premiere installation)",
+    "valeur": {
+     "appareil_id": "appareil-essai-A0001",
+     "paquet": "org.exemple.app",
+     "signataire_sha256": "ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b",
+     "version_code": 42,
+     "uid": 10123,
+     "premiere_install_ms": 1700000999000
+    },
+    "vu_seq": 17,
+    "boot_id": "11111111-2222-4333-8444-555555555555",
+    "elapsed_ms": 17000,
+    "id": "0e5384ef2492f199c121fae1070e30bb",
+    "ligne": "{\"domaine\":\"copie_app\",\"horloge\":{\"boot_id\":\"11111111-2222-4333-8444-555555555555\",\"elapsed_ms\":17000},\"id\":\"0e5384ef2492f199c121fae1070e30bb\",\"schema\":\"ident/1\",\"suit\":null,\"valeur\":{\"appareil_id\":\"appareil-essai-A0001\",\"paquet\":\"org.exemple.app\",\"premiere_install_ms\":1700000999000,\"signataire_sha256\":\"ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b\",\"uid\":10123,\"version_code\":42},\"vu_seq\":17}",
+    "suit": null,
+    "table_sha256": "a6dcb3ed6f719296ee26ea79de2cdd22f03c8b1c47bbd4758823896c23087717"
+   },
+   {
+    "op": "copie",
+    "nom": "signataire change",
+    "valeur": {
+     "appareil_id": "appareil-essai-A0001",
+     "paquet": "org.exemple.app",
+     "signataire_sha256": "abababababababababababababababababababababababababababababababab",
+     "version_code": 45,
+     "uid": 10123,
+     "premiere_install_ms": 1700000000000
+    },
+    "vu_seq": 18,
+    "boot_id": "11111111-2222-4333-8444-555555555555",
+    "elapsed_ms": 18000,
+    "id": "a3073b852f5da3e747ae6a0babfa3c0b",
+    "ligne": "{\"domaine\":\"copie_app\",\"horloge\":{\"boot_id\":\"11111111-2222-4333-8444-555555555555\",\"elapsed_ms\":18000},\"id\":\"a3073b852f5da3e747ae6a0babfa3c0b\",\"schema\":\"ident/1\",\"suit\":null,\"valeur\":{\"appareil_id\":\"appareil-essai-A0001\",\"paquet\":\"org.exemple.app\",\"premiere_install_ms\":1700000000000,\"signataire_sha256\":\"abababababababababababababababababababababababababababababababab\",\"uid\":10123,\"version_code\":45},\"vu_seq\":18}",
+    "suit": null,
+    "table_sha256": "6037e3d03623d8f4cd0cc7ba5eec11e5f2df5461ee675569c54db832cc929d51"
+   },
+   {
+    "op": "libelle",
+    "nom": "libelle",
+    "texte": "Ouvrir le menu",
+    "vu_seq": 19,
+    "boot_id": "11111111-2222-4333-8444-555555555555",
+    "elapsed_ms": 19000,
+    "id": "265fe5a860ef0c47c712fe7ae2105b8e",
+    "ligne": "{\"domaine\":\"libelle\",\"horloge\":{\"boot_id\":\"11111111-2222-4333-8444-555555555555\",\"elapsed_ms\":19000},\"id\":\"265fe5a860ef0c47c712fe7ae2105b8e\",\"schema\":\"ident/1\",\"suit\":null,\"valeur\":null,\"vu_seq\":19}",
+    "suit": null,
+    "table_sha256": "e9f63c20aba150d524e8acd963382940db7e553eacc66b5496a1baa63a9def19",
+    "pli_simple": true
+   },
+   {
+    "op": "libelle",
+    "nom": "libelle revu",
+    "texte": "  OUVRIR  le menu",
+    "vu_seq": 20,
+    "boot_id": "11111111-2222-4333-8444-555555555555",
+    "elapsed_ms": 20000,
+    "id": "265fe5a860ef0c47c712fe7ae2105b8e",
+    "ligne": null,
+    "suit": null,
+    "table_sha256": "e9f63c20aba150d524e8acd963382940db7e553eacc66b5496a1baa63a9def19",
+    "pli_simple": true
+   },
+   {
+    "op": "libelle",
+    "nom": "libelle prive",
+    "texte": "télécharger le relevé zorglub 4417",
+    "vu_seq": 21,
+    "boot_id": "11111111-2222-4333-8444-555555555555",
+    "elapsed_ms": 21000,
+    "id": "831f70deb3b2e007e7c530da7eb41e30",
+    "ligne": "{\"domaine\":\"libelle\",\"horloge\":{\"boot_id\":\"11111111-2222-4333-8444-555555555555\",\"elapsed_ms\":21000},\"id\":\"831f70deb3b2e007e7c530da7eb41e30\",\"schema\":\"ident/1\",\"suit\":null,\"valeur\":null,\"vu_seq\":21}",
+    "suit": null,
+    "table_sha256": "b7d29c0ad7565d67d42bf9b804b1150f67a68d648ff52343dc9cac42d44bc929",
+    "pli_simple": true
+   }
+  ],
+  "lignes": [
+   "{\"domaine\":\"copie_app\",\"horloge\":{\"boot_id\":\"11111111-2222-4333-8444-555555555555\",\"elapsed_ms\":10000},\"id\":\"3d4130c0e41e449f27b109af4b59dec4\",\"schema\":\"ident/1\",\"suit\":null,\"valeur\":{\"appareil_id\":\"appareil-essai-A0001\",\"paquet\":\"org.exemple.app\",\"premiere_install_ms\":1700000000000,\"signataire_sha256\":\"ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b\",\"uid\":10123,\"version_code\":42},\"vu_seq\":10}",
+   "{\"domaine\":\"copie_app\",\"horloge\":{\"boot_id\":\"11111111-2222-4333-8444-555555555555\",\"elapsed_ms\":12000},\"id\":\"e852256efef2e3f8e4d6beac705bf1bf\",\"schema\":\"ident/1\",\"suit\":\"3d4130c0e41e449f27b109af4b59dec4\",\"valeur\":{\"appareil_id\":\"appareil-essai-A0001\",\"paquet\":\"org.exemple.app\",\"premiere_install_ms\":1700000000000,\"signataire_sha256\":\"ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b\",\"uid\":10123,\"version_code\":43},\"vu_seq\":12}",
+   "{\"domaine\":\"copie_app\",\"horloge\":{\"boot_id\":\"11111111-2222-4333-8444-555555555555\",\"elapsed_ms\":14000},\"id\":\"474b47dad64c82327fcc8db7474c4a27\",\"schema\":\"ident/1\",\"suit\":\"e852256efef2e3f8e4d6beac705bf1bf\",\"valeur\":{\"appareil_id\":\"appareil-essai-A0001\",\"paquet\":\"org.exemple.app\",\"premiere_install_ms\":1700000000000,\"signataire_sha256\":\"ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b\",\"uid\":10123,\"version_code\":44},\"vu_seq\":14}",
+   "{\"domaine\":\"copie_app\",\"horloge\":{\"boot_id\":\"11111111-2222-4333-8444-555555555555\",\"elapsed_ms\":15000},\"id\":\"b90738c77712de0000fe99b48be49ee7\",\"schema\":\"ident/1\",\"suit\":null,\"valeur\":{\"appareil_id\":\"appareil-essai-B0002\",\"paquet\":\"org.exemple.app\",\"premiere_install_ms\":1700000000000,\"signataire_sha256\":\"ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b\",\"uid\":10123,\"version_code\":42},\"vu_seq\":15}",
+   "{\"domaine\":\"copie_app\",\"horloge\":{\"boot_id\":\"11111111-2222-4333-8444-555555555555\",\"elapsed_ms\":16000},\"id\":\"e3df6efbdd6f314718fe1ff718bfa68f\",\"schema\":\"ident/1\",\"suit\":null,\"valeur\":{\"appareil_id\":\"appareil-essai-A0001\",\"paquet\":\"org.exemple.autre\",\"premiere_install_ms\":1700000000000,\"signataire_sha256\":\"ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b\",\"uid\":10124,\"version_code\":42},\"vu_seq\":16}",
+   "{\"domaine\":\"copie_app\",\"horloge\":{\"boot_id\":\"11111111-2222-4333-8444-555555555555\",\"elapsed_ms\":17000},\"id\":\"0e5384ef2492f199c121fae1070e30bb\",\"schema\":\"ident/1\",\"suit\":null,\"valeur\":{\"appareil_id\":\"appareil-essai-A0001\",\"paquet\":\"org.exemple.app\",\"premiere_install_ms\":1700000999000,\"signataire_sha256\":\"ce28a9223abb7b7786e7c7d8148c0f939e584a188920cfe01e7fd783423ee29b\",\"uid\":10123,\"version_code\":42},\"vu_seq\":17}",
+   "{\"domaine\":\"copie_app\",\"horloge\":{\"boot_id\":\"11111111-2222-4333-8444-555555555555\",\"elapsed_ms\":18000},\"id\":\"a3073b852f5da3e747ae6a0babfa3c0b\",\"schema\":\"ident/1\",\"suit\":null,\"valeur\":{\"appareil_id\":\"appareil-essai-A0001\",\"paquet\":\"org.exemple.app\",\"premiere_install_ms\":1700000000000,\"signataire_sha256\":\"abababababababababababababababababababababababababababababababab\",\"uid\":10123,\"version_code\":45},\"vu_seq\":18}",
+   "{\"domaine\":\"libelle\",\"horloge\":{\"boot_id\":\"11111111-2222-4333-8444-555555555555\",\"elapsed_ms\":19000},\"id\":\"265fe5a860ef0c47c712fe7ae2105b8e\",\"schema\":\"ident/1\",\"suit\":null,\"valeur\":null,\"vu_seq\":19}",
+   "{\"domaine\":\"libelle\",\"horloge\":{\"boot_id\":\"11111111-2222-4333-8444-555555555555\",\"elapsed_ms\":21000},\"id\":\"831f70deb3b2e007e7c530da7eb41e30\",\"schema\":\"ident/1\",\"suit\":null,\"valeur\":null,\"vu_seq\":21}"
+  ],
+  "table_sha256": "b7d29c0ad7565d67d42bf9b804b1150f67a68d648ff52343dc9cac42d44bc929"
+ },
+ "table_refus": [
+  {
+   "nom": "champ en trop",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIzZDQxMzBjMGU0MWU0NDlmMjdiMTA5YWY0YjU5ZGVjNCIsInRleHRlIjoieCIsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwicGFxdWV0Ijoib3JnLmV4ZW1wbGUuYXBwIiwicHJlbWllcmVfaW5zdGFsbF9tcyI6MTcwMDAwMDAwMDAwMCwic2lnbmF0YWlyZV9zaGEyNTYiOiJjZTI4YTkyMjNhYmI3Yjc3ODZlN2M3ZDgxNDhjMGY5MzllNTg0YTE4ODkyMGNmZTAxZTdmZDc4MzQyM2VlMjliIiwidWlkIjoxMDEyMywidmVyc2lvbl9jb2RlIjo0M30sInZ1X3NlcSI6MTJ9",
+   "refus": "CHAMP_INCONNU@ligne"
+  },
+  {
+   "nom": "schema faux",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMiIsInN1aXQiOiIzZDQxMzBjMGU0MWU0NDlmMjdiMTA5YWY0YjU5ZGVjNCIsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwicGFxdWV0Ijoib3JnLmV4ZW1wbGUuYXBwIiwicHJlbWllcmVfaW5zdGFsbF9tcyI6MTcwMDAwMDAwMDAwMCwic2lnbmF0YWlyZV9zaGEyNTYiOiJjZTI4YTkyMjNhYmI3Yjc3ODZlN2M3ZDgxNDhjMGY5MzllNTg0YTE4ODkyMGNmZTAxZTdmZDc4MzQyM2VlMjliIiwidWlkIjoxMDEyMywidmVyc2lvbl9jb2RlIjo0M30sInZ1X3NlcSI6MTJ9",
+   "refus": "HORS_FORME@schema"
+  },
+  {
+   "nom": "id pas hexa",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6IlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIzZDQxMzBjMGU0MWU0NDlmMjdiMTA5YWY0YjU5ZGVjNCIsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwicGFxdWV0Ijoib3JnLmV4ZW1wbGUuYXBwIiwicHJlbWllcmVfaW5zdGFsbF9tcyI6MTcwMDAwMDAwMDAwMCwic2lnbmF0YWlyZV9zaGEyNTYiOiJjZTI4YTkyMjNhYmI3Yjc3ODZlN2M3ZDgxNDhjMGY5MzllNTg0YTE4ODkyMGNmZTAxZTdmZDc4MzQyM2VlMjliIiwidWlkIjoxMDEyMywidmVyc2lvbl9jb2RlIjo0M30sInZ1X3NlcSI6MTJ9",
+   "refus": "HORS_FORME@id"
+  },
+  {
+   "nom": "id entier",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6NSwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIzZDQxMzBjMGU0MWU0NDlmMjdiMTA5YWY0YjU5ZGVjNCIsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwicGFxdWV0Ijoib3JnLmV4ZW1wbGUuYXBwIiwicHJlbWllcmVfaW5zdGFsbF9tcyI6MTcwMDAwMDAwMDAwMCwic2lnbmF0YWlyZV9zaGEyNTYiOiJjZTI4YTkyMjNhYmI3Yjc3ODZlN2M3ZDgxNDhjMGY5MzllNTg0YTE4ODkyMGNmZTAxZTdmZDc4MzQyM2VlMjliIiwidWlkIjoxMDEyMywidmVyc2lvbl9jb2RlIjo0M30sInZ1X3NlcSI6MTJ9",
+   "refus": "TYPE_FAUX@id"
+  },
+  {
+   "nom": "domaine reserve",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoicGVyc29ubmUiLCJob3Jsb2dlIjp7ImJvb3RfaWQiOiIxMTExMTExMS0yMjIyLTQzMzMtODQ0NC01NTU1NTU1NTU1NTUiLCJlbGFwc2VkX21zIjoxMjAwMH0sImlkIjoiZTg1MjI1NmVmZWYyZTNmOGU0ZDZiZWFjNzA1YmYxYmYiLCJzY2hlbWEiOiJpZGVudC8xIiwic3VpdCI6IjNkNDEzMGMwZTQxZTQ0OWYyN2IxMDlhZjRiNTlkZWM0IiwidmFsZXVyIjp7ImFwcGFyZWlsX2lkIjoiYXBwYXJlaWwtZXNzYWktQTAwMDEiLCJwYXF1ZXQiOiJvcmcuZXhlbXBsZS5hcHAiLCJwcmVtaWVyZV9pbnN0YWxsX21zIjoxNzAwMDAwMDAwMDAwLCJzaWduYXRhaXJlX3NoYTI1NiI6ImNlMjhhOTIyM2FiYjdiNzc4NmU3YzdkODE0OGMwZjkzOWU1ODRhMTg4OTIwY2ZlMDFlN2ZkNzgzNDIzZWUyOWIiLCJ1aWQiOjEwMTIzLCJ2ZXJzaW9uX2NvZGUiOjQzfSwidnVfc2VxIjoxMn0=",
+   "refus": "DOMAINE_INCONNU@domaine"
+  },
+  {
+   "nom": "domaine entier",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjozLCJob3Jsb2dlIjp7ImJvb3RfaWQiOiIxMTExMTExMS0yMjIyLTQzMzMtODQ0NC01NTU1NTU1NTU1NTUiLCJlbGFwc2VkX21zIjoxMjAwMH0sImlkIjoiZTg1MjI1NmVmZWYyZTNmOGU0ZDZiZWFjNzA1YmYxYmYiLCJzY2hlbWEiOiJpZGVudC8xIiwic3VpdCI6IjNkNDEzMGMwZTQxZTQ0OWYyN2IxMDlhZjRiNTlkZWM0IiwidmFsZXVyIjp7ImFwcGFyZWlsX2lkIjoiYXBwYXJlaWwtZXNzYWktQTAwMDEiLCJwYXF1ZXQiOiJvcmcuZXhlbXBsZS5hcHAiLCJwcmVtaWVyZV9pbnN0YWxsX21zIjoxNzAwMDAwMDAwMDAwLCJzaWduYXRhaXJlX3NoYTI1NiI6ImNlMjhhOTIyM2FiYjdiNzc4NmU3YzdkODE0OGMwZjkzOWU1ODRhMTg4OTIwY2ZlMDFlN2ZkNzgzNDIzZWUyOWIiLCJ1aWQiOjEwMTIzLCJ2ZXJzaW9uX2NvZGUiOjQzfSwidnVfc2VxIjoxMn0=",
+   "refus": "TYPE_FAUX@domaine"
+  },
+  {
+   "nom": "horloge texte",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6IngiLCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIzZDQxMzBjMGU0MWU0NDlmMjdiMTA5YWY0YjU5ZGVjNCIsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwicGFxdWV0Ijoib3JnLmV4ZW1wbGUuYXBwIiwicHJlbWllcmVfaW5zdGFsbF9tcyI6MTcwMDAwMDAwMDAwMCwic2lnbmF0YWlyZV9zaGEyNTYiOiJjZTI4YTkyMjNhYmI3Yjc3ODZlN2M3ZDgxNDhjMGY5MzllNTg0YTE4ODkyMGNmZTAxZTdmZDc4MzQyM2VlMjliIiwidWlkIjoxMDEyMywidmVyc2lvbl9jb2RlIjo0M30sInZ1X3NlcSI6MTJ9",
+   "refus": "TYPE_FAUX@horloge"
+  },
+  {
+   "nom": "horloge avec utc",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDAsInV0Y19tcyI6MX0sImlkIjoiZTg1MjI1NmVmZWYyZTNmOGU0ZDZiZWFjNzA1YmYxYmYiLCJzY2hlbWEiOiJpZGVudC8xIiwic3VpdCI6IjNkNDEzMGMwZTQxZTQ0OWYyN2IxMDlhZjRiNTlkZWM0IiwidmFsZXVyIjp7ImFwcGFyZWlsX2lkIjoiYXBwYXJlaWwtZXNzYWktQTAwMDEiLCJwYXF1ZXQiOiJvcmcuZXhlbXBsZS5hcHAiLCJwcmVtaWVyZV9pbnN0YWxsX21zIjoxNzAwMDAwMDAwMDAwLCJzaWduYXRhaXJlX3NoYTI1NiI6ImNlMjhhOTIyM2FiYjdiNzc4NmU3YzdkODE0OGMwZjkzOWU1ODRhMTg4OTIwY2ZlMDFlN2ZkNzgzNDIzZWUyOWIiLCJ1aWQiOjEwMTIzLCJ2ZXJzaW9uX2NvZGUiOjQzfSwidnVfc2VxIjoxMn0=",
+   "refus": "CHAMP_INCONNU@horloge"
+  },
+  {
+   "nom": "horloge sans boot",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJlbGFwc2VkX21zIjoxfSwiaWQiOiJlODUyMjU2ZWZlZjJlM2Y4ZTRkNmJlYWM3MDViZjFiZiIsInNjaGVtYSI6ImlkZW50LzEiLCJzdWl0IjoiM2Q0MTMwYzBlNDFlNDQ5ZjI3YjEwOWFmNGI1OWRlYzQiLCJ2YWxldXIiOnsiYXBwYXJlaWxfaWQiOiJhcHBhcmVpbC1lc3NhaS1BMDAwMSIsInBhcXVldCI6Im9yZy5leGVtcGxlLmFwcCIsInByZW1pZXJlX2luc3RhbGxfbXMiOjE3MDAwMDAwMDAwMDAsInNpZ25hdGFpcmVfc2hhMjU2IjoiY2UyOGE5MjIzYWJiN2I3Nzg2ZTdjN2Q4MTQ4YzBmOTM5ZTU4NGExODg5MjBjZmUwMWU3ZmQ3ODM0MjNlZTI5YiIsInVpZCI6MTAxMjMsInZlcnNpb25fY29kZSI6NDN9LCJ2dV9zZXEiOjEyfQ==",
+   "refus": "CHAMP_ABSENT@boot_id"
+  },
+  {
+   "nom": "elapsed negatif",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6LTF9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIzZDQxMzBjMGU0MWU0NDlmMjdiMTA5YWY0YjU5ZGVjNCIsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwicGFxdWV0Ijoib3JnLmV4ZW1wbGUuYXBwIiwicHJlbWllcmVfaW5zdGFsbF9tcyI6MTcwMDAwMDAwMDAwMCwic2lnbmF0YWlyZV9zaGEyNTYiOiJjZTI4YTkyMjNhYmI3Yjc3ODZlN2M3ZDgxNDhjMGY5MzllNTg0YTE4ODkyMGNmZTAxZTdmZDc4MzQyM2VlMjliIiwidWlkIjoxMDEyMywidmVyc2lvbl9jb2RlIjo0M30sInZ1X3NlcSI6MTJ9",
+   "refus": "HORS_FORME@elapsed_ms"
+  },
+  {
+   "nom": "vu_seq texte",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIzZDQxMzBjMGU0MWU0NDlmMjdiMTA5YWY0YjU5ZGVjNCIsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwicGFxdWV0Ijoib3JnLmV4ZW1wbGUuYXBwIiwicHJlbWllcmVfaW5zdGFsbF9tcyI6MTcwMDAwMDAwMDAwMCwic2lnbmF0YWlyZV9zaGEyNTYiOiJjZTI4YTkyMjNhYmI3Yjc3ODZlN2M3ZDgxNDhjMGY5MzllNTg0YTE4ODkyMGNmZTAxZTdmZDc4MzQyM2VlMjliIiwidWlkIjoxMDEyMywidmVyc2lvbl9jb2RlIjo0M30sInZ1X3NlcSI6IjEyIn0=",
+   "refus": "TYPE_FAUX@vu_seq"
+  },
+  {
+   "nom": "vu_seq nul",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIzZDQxMzBjMGU0MWU0NDlmMjdiMTA5YWY0YjU5ZGVjNCIsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwicGFxdWV0Ijoib3JnLmV4ZW1wbGUuYXBwIiwicHJlbWllcmVfaW5zdGFsbF9tcyI6MTcwMDAwMDAwMDAwMCwic2lnbmF0YWlyZV9zaGEyNTYiOiJjZTI4YTkyMjNhYmI3Yjc3ODZlN2M3ZDgxNDhjMGY5MzllNTg0YTE4ODkyMGNmZTAxZTdmZDc4MzQyM2VlMjliIiwidWlkIjoxMDEyMywidmVyc2lvbl9jb2RlIjo0M30sInZ1X3NlcSI6bnVsbH0=",
+   "refus": "CHAMP_ABSENT@vu_seq"
+  },
+  {
+   "nom": "suit pas hexa",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiJ4IiwidmFsZXVyIjp7ImFwcGFyZWlsX2lkIjoiYXBwYXJlaWwtZXNzYWktQTAwMDEiLCJwYXF1ZXQiOiJvcmcuZXhlbXBsZS5hcHAiLCJwcmVtaWVyZV9pbnN0YWxsX21zIjoxNzAwMDAwMDAwMDAwLCJzaWduYXRhaXJlX3NoYTI1NiI6ImNlMjhhOTIyM2FiYjdiNzc4NmU3YzdkODE0OGMwZjkzOWU1ODRhMTg4OTIwY2ZlMDFlN2ZkNzgzNDIzZWUyOWIiLCJ1aWQiOjEwMTIzLCJ2ZXJzaW9uX2NvZGUiOjQzfSwidnVfc2VxIjoxMn0=",
+   "refus": "HORS_FORME@suit"
+  },
+  {
+   "nom": "suit inconnu",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMCIsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwicGFxdWV0Ijoib3JnLmV4ZW1wbGUuYXBwIiwicHJlbWllcmVfaW5zdGFsbF9tcyI6MTcwMDAwMDAwMDAwMCwic2lnbmF0YWlyZV9zaGEyNTYiOiJjZTI4YTkyMjNhYmI3Yjc3ODZlN2M3ZDgxNDhjMGY5MzllNTg0YTE4ODkyMGNmZTAxZTdmZDc4MzQyM2VlMjliIiwidWlkIjoxMDEyMywidmVyc2lvbl9jb2RlIjo0M30sInZ1X3NlcSI6MTJ9",
+   "refus": "LIEN_INCONNU@suit"
+  },
+  {
+   "nom": "suit avant sa cible",
+   "lignes_avant": 0,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIzZDQxMzBjMGU0MWU0NDlmMjdiMTA5YWY0YjU5ZGVjNCIsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwicGFxdWV0Ijoib3JnLmV4ZW1wbGUuYXBwIiwicHJlbWllcmVfaW5zdGFsbF9tcyI6MTcwMDAwMDAwMDAwMCwic2lnbmF0YWlyZV9zaGEyNTYiOiJjZTI4YTkyMjNhYmI3Yjc3ODZlN2M3ZDgxNDhjMGY5MzllNTg0YTE4ODkyMGNmZTAxZTdmZDc4MzQyM2VlMjliIiwidWlkIjoxMDEyMywidmVyc2lvbl9jb2RlIjo0M30sInZ1X3NlcSI6MTJ9",
+   "refus": "LIEN_INCONNU@suit"
+  },
+  {
+   "nom": "suit vers une autre lignee",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIzZDQxMzBjMGU0MWU0NDlmMjdiMTA5YWY0YjU5ZGVjNCIsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwicGFxdWV0Ijoib3JnLmV4ZW1wbGUuYXBwIiwicHJlbWllcmVfaW5zdGFsbF9tcyI6MTcwMDAwMDAwMDAwMCwic2lnbmF0YWlyZV9zaGEyNTYiOiJjZTI4YTkyMjNhYmI3Yjc3ODZlN2M3ZDgxNDhjMGY5MzllNTg0YTE4ODkyMGNmZTAxZTdmZDc4MzQyM2VlMjliIiwidWlkIjoxLCJ2ZXJzaW9uX2NvZGUiOjQzfSwidnVfc2VxIjoxMn0=",
+   "refus": "INCOHERENT@suit"
+  },
+  {
+   "nom": "suit vers la meme version",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIzZDQxMzBjMGU0MWU0NDlmMjdiMTA5YWY0YjU5ZGVjNCIsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwicGFxdWV0Ijoib3JnLmV4ZW1wbGUuYXBwIiwicHJlbWllcmVfaW5zdGFsbF9tcyI6MTcwMDAwMDAwMDAwMCwic2lnbmF0YWlyZV9zaGEyNTYiOiJjZTI4YTkyMjNhYmI3Yjc3ODZlN2M3ZDgxNDhjMGY5MzllNTg0YTE4ODkyMGNmZTAxZTdmZDc4MzQyM2VlMjliIiwidWlkIjoxMDEyMywidmVyc2lvbl9jb2RlIjo0Mn0sInZ1X3NlcSI6MTJ9",
+   "refus": "INCOHERENT@suit"
+  },
+  {
+   "nom": "copie sans valeur",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIzZDQxMzBjMGU0MWU0NDlmMjdiMTA5YWY0YjU5ZGVjNCIsInZhbGV1ciI6bnVsbCwidnVfc2VxIjoxMn0=",
+   "refus": "CHAMP_ABSENT@valeur"
+  },
+  {
+   "nom": "copie valeur texte",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIzZDQxMzBjMGU0MWU0NDlmMjdiMTA5YWY0YjU5ZGVjNCIsInZhbGV1ciI6Im9yZy5leGVtcGxlLmFwcCIsInZ1X3NlcSI6MTJ9",
+   "refus": "TYPE_FAUX@valeur"
+  },
+  {
+   "nom": "copie valeur avec nom",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIzZDQxMzBjMGU0MWU0NDlmMjdiMTA5YWY0YjU5ZGVjNCIsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwibm9tIjoieCIsInBhcXVldCI6Im9yZy5leGVtcGxlLmFwcCIsInByZW1pZXJlX2luc3RhbGxfbXMiOjE3MDAwMDAwMDAwMDAsInNpZ25hdGFpcmVfc2hhMjU2IjoiY2UyOGE5MjIzYWJiN2I3Nzg2ZTdjN2Q4MTQ4YzBmOTM5ZTU4NGExODg5MjBjZmUwMWU3ZmQ3ODM0MjNlZTI5YiIsInVpZCI6MTAxMjMsInZlcnNpb25fY29kZSI6NDN9LCJ2dV9zZXEiOjEyfQ==",
+   "refus": "CHAMP_INCONNU@valeur"
+  },
+  {
+   "nom": "copie paquet faux",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIzZDQxMzBjMGU0MWU0NDlmMjdiMTA5YWY0YjU5ZGVjNCIsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwicGFxdWV0IjoiZGV1eCBtb3RzIiwicHJlbWllcmVfaW5zdGFsbF9tcyI6MTcwMDAwMDAwMDAwMCwic2lnbmF0YWlyZV9zaGEyNTYiOiJjZTI4YTkyMjNhYmI3Yjc3ODZlN2M3ZDgxNDhjMGY5MzllNTg0YTE4ODkyMGNmZTAxZTdmZDc4MzQyM2VlMjliIiwidWlkIjoxMDEyMywidmVyc2lvbl9jb2RlIjo0M30sInZ1X3NlcSI6MTJ9",
+   "refus": "HORS_FORME@paquet"
+  },
+  {
+   "nom": "doublon",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTAwMDB9LCJpZCI6IjNkNDEzMGMwZTQxZTQ0OWYyN2IxMDlhZjRiNTlkZWM0Iiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOm51bGwsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwicGFxdWV0Ijoib3JnLmV4ZW1wbGUuYXBwIiwicHJlbWllcmVfaW5zdGFsbF9tcyI6MTcwMDAwMDAwMDAwMCwic2lnbmF0YWlyZV9zaGEyNTYiOiJjZTI4YTkyMjNhYmI3Yjc3ODZlN2M3ZDgxNDhjMGY5MzllNTg0YTE4ODkyMGNmZTAxZTdmZDc4MzQyM2VlMjliIiwidWlkIjoxMDEyMywidmVyc2lvbl9jb2RlIjo0Mn0sInZ1X3NlcSI6MTB9",
+   "refus": "DOUBLON@id"
+  },
+  {
+   "nom": "libelle avec texte (Q5)",
+   "lignes_avant": 7,
+   "entree_b64": "eyJkb21haW5lIjoibGliZWxsZSIsImhvcmxvZ2UiOnsiYm9vdF9pZCI6IjExMTExMTExLTIyMjItNDMzMy04NDQ0LTU1NTU1NTU1NTU1NSIsImVsYXBzZWRfbXMiOjE5MDAwfSwiaWQiOiIyNjVmZTVhODYwZWYwYzQ3YzcxMmZlN2FlMjEwNWI4ZSIsInNjaGVtYSI6ImlkZW50LzEiLCJzdWl0IjpudWxsLCJ2YWxldXIiOiJPdXZyaXIgbGUgbWVudSIsInZ1X3NlcSI6MTl9",
+   "refus": "VALEUR_INTERDITE@valeur"
+  },
+  {
+   "nom": "libelle avec objet (Q5)",
+   "lignes_avant": 7,
+   "entree_b64": "eyJkb21haW5lIjoibGliZWxsZSIsImhvcmxvZ2UiOnsiYm9vdF9pZCI6IjExMTExMTExLTIyMjItNDMzMy04NDQ0LTU1NTU1NTU1NTU1NSIsImVsYXBzZWRfbXMiOjE5MDAwfSwiaWQiOiIyNjVmZTVhODYwZWYwYzQ3YzcxMmZlN2FlMjEwNWI4ZSIsInNjaGVtYSI6ImlkZW50LzEiLCJzdWl0IjpudWxsLCJ2YWxldXIiOnsidGV4dGUiOiJ4In0sInZ1X3NlcSI6MTl9",
+   "refus": "VALEUR_INTERDITE@valeur"
+  },
+  {
+   "nom": "libelle avec lien",
+   "lignes_avant": 7,
+   "entree_b64": "eyJkb21haW5lIjoibGliZWxsZSIsImhvcmxvZ2UiOnsiYm9vdF9pZCI6IjExMTExMTExLTIyMjItNDMzMy04NDQ0LTU1NTU1NTU1NTU1NSIsImVsYXBzZWRfbXMiOjE5MDAwfSwiaWQiOiIyNjVmZTVhODYwZWYwYzQ3YzcxMmZlN2FlMjEwNWI4ZSIsInNjaGVtYSI6ImlkZW50LzEiLCJzdWl0IjoiM2Q0MTMwYzBlNDFlNDQ5ZjI3YjEwOWFmNGI1OWRlYzQiLCJ2YWxldXIiOm51bGwsInZ1X3NlcSI6MTl9",
+   "refus": "INCOHERENT@suit"
+  },
+  {
+   "nom": "suit vers un libelle",
+   "lignes_avant": 8,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6IjExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIyNjVmZTVhODYwZWYwYzQ3YzcxMmZlN2FlMjEwNWI4ZSIsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwicGFxdWV0Ijoib3JnLmV4ZW1wbGUuYXBwIiwicHJlbWllcmVfaW5zdGFsbF9tcyI6MTcwMDAwMDAwMDAwMCwic2lnbmF0YWlyZV9zaGEyNTYiOiJjZTI4YTkyMjNhYmI3Yjc3ODZlN2M3ZDgxNDhjMGY5MzllNTg0YTE4ODkyMGNmZTAxZTdmZDc4MzQyM2VlMjliIiwidWlkIjoxMDEyMywidmVyc2lvbl9jb2RlIjo0M30sInZ1X3NlcSI6MTJ9",
+   "refus": "LIEN_INCONNU@suit"
+  },
+  {
+   "nom": "sans domaine",
+   "lignes_avant": 1,
+   "entree_b64": "eyJob3Jsb2dlIjp7ImJvb3RfaWQiOiIxMTExMTExMS0yMjIyLTQzMzMtODQ0NC01NTU1NTU1NTU1NTUiLCJlbGFwc2VkX21zIjoxMjAwMH0sImlkIjoiZTg1MjI1NmVmZWYyZTNmOGU0ZDZiZWFjNzA1YmYxYmYiLCJzY2hlbWEiOiJpZGVudC8xIiwic3VpdCI6IjNkNDEzMGMwZTQxZTQ0OWYyN2IxMDlhZjRiNTlkZWM0IiwidmFsZXVyIjp7ImFwcGFyZWlsX2lkIjoiYXBwYXJlaWwtZXNzYWktQTAwMDEiLCJwYXF1ZXQiOiJvcmcuZXhlbXBsZS5hcHAiLCJwcmVtaWVyZV9pbnN0YWxsX21zIjoxNzAwMDAwMDAwMDAwLCJzaWduYXRhaXJlX3NoYTI1NiI6ImNlMjhhOTIyM2FiYjdiNzc4NmU3YzdkODE0OGMwZjkzOWU1ODRhMTg4OTIwY2ZlMDFlN2ZkNzgzNDIzZWUyOWIiLCJ1aWQiOjEwMTIzLCJ2ZXJzaW9uX2NvZGUiOjQzfSwidnVfc2VxIjoxMn0=",
+   "refus": "CHAMP_ABSENT@domaine"
+  },
+  {
+   "nom": "sans horloge",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaWQiOiJlODUyMjU2ZWZlZjJlM2Y4ZTRkNmJlYWM3MDViZjFiZiIsInNjaGVtYSI6ImlkZW50LzEiLCJzdWl0IjoiM2Q0MTMwYzBlNDFlNDQ5ZjI3YjEwOWFmNGI1OWRlYzQiLCJ2YWxldXIiOnsiYXBwYXJlaWxfaWQiOiJhcHBhcmVpbC1lc3NhaS1BMDAwMSIsInBhcXVldCI6Im9yZy5leGVtcGxlLmFwcCIsInByZW1pZXJlX2luc3RhbGxfbXMiOjE3MDAwMDAwMDAwMDAsInNpZ25hdGFpcmVfc2hhMjU2IjoiY2UyOGE5MjIzYWJiN2I3Nzg2ZTdjN2Q4MTQ4YzBmOTM5ZTU4NGExODg5MjBjZmUwMWU3ZmQ3ODM0MjNlZTI5YiIsInVpZCI6MTAxMjMsInZlcnNpb25fY29kZSI6NDN9LCJ2dV9zZXEiOjEyfQ==",
+   "refus": "CHAMP_ABSENT@horloge"
+  },
+  {
+   "nom": "sans id",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJzY2hlbWEiOiJpZGVudC8xIiwic3VpdCI6IjNkNDEzMGMwZTQxZTQ0OWYyN2IxMDlhZjRiNTlkZWM0IiwidmFsZXVyIjp7ImFwcGFyZWlsX2lkIjoiYXBwYXJlaWwtZXNzYWktQTAwMDEiLCJwYXF1ZXQiOiJvcmcuZXhlbXBsZS5hcHAiLCJwcmVtaWVyZV9pbnN0YWxsX21zIjoxNzAwMDAwMDAwMDAwLCJzaWduYXRhaXJlX3NoYTI1NiI6ImNlMjhhOTIyM2FiYjdiNzc4NmU3YzdkODE0OGMwZjkzOWU1ODRhMTg4OTIwY2ZlMDFlN2ZkNzgzNDIzZWUyOWIiLCJ1aWQiOjEwMTIzLCJ2ZXJzaW9uX2NvZGUiOjQzfSwidnVfc2VxIjoxMn0=",
+   "refus": "CHAMP_ABSENT@id"
+  },
+  {
+   "nom": "sans schema",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic3VpdCI6IjNkNDEzMGMwZTQxZTQ0OWYyN2IxMDlhZjRiNTlkZWM0IiwidmFsZXVyIjp7ImFwcGFyZWlsX2lkIjoiYXBwYXJlaWwtZXNzYWktQTAwMDEiLCJwYXF1ZXQiOiJvcmcuZXhlbXBsZS5hcHAiLCJwcmVtaWVyZV9pbnN0YWxsX21zIjoxNzAwMDAwMDAwMDAwLCJzaWduYXRhaXJlX3NoYTI1NiI6ImNlMjhhOTIyM2FiYjdiNzc4NmU3YzdkODE0OGMwZjkzOWU1ODRhMTg4OTIwY2ZlMDFlN2ZkNzgzNDIzZWUyOWIiLCJ1aWQiOjEwMTIzLCJ2ZXJzaW9uX2NvZGUiOjQzfSwidnVfc2VxIjoxMn0=",
+   "refus": "CHAMP_ABSENT@schema"
+  },
+  {
+   "nom": "sans suit",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMSIsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwicGFxdWV0Ijoib3JnLmV4ZW1wbGUuYXBwIiwicHJlbWllcmVfaW5zdGFsbF9tcyI6MTcwMDAwMDAwMDAwMCwic2lnbmF0YWlyZV9zaGEyNTYiOiJjZTI4YTkyMjNhYmI3Yjc3ODZlN2M3ZDgxNDhjMGY5MzllNTg0YTE4ODkyMGNmZTAxZTdmZDc4MzQyM2VlMjliIiwidWlkIjoxMDEyMywidmVyc2lvbl9jb2RlIjo0M30sInZ1X3NlcSI6MTJ9",
+   "refus": "CHAMP_ABSENT@suit"
+  },
+  {
+   "nom": "sans valeur",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIzZDQxMzBjMGU0MWU0NDlmMjdiMTA5YWY0YjU5ZGVjNCIsInZ1X3NlcSI6MTJ9",
+   "refus": "CHAMP_ABSENT@valeur"
+  },
+  {
+   "nom": "sans vu_seq",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIzZDQxMzBjMGU0MWU0NDlmMjdiMTA5YWY0YjU5ZGVjNCIsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwicGFxdWV0Ijoib3JnLmV4ZW1wbGUuYXBwIiwicHJlbWllcmVfaW5zdGFsbF9tcyI6MTcwMDAwMDAwMDAwMCwic2lnbmF0YWlyZV9zaGEyNTYiOiJjZTI4YTkyMjNhYmI3Yjc3ODZlN2M3ZDgxNDhjMGY5MzllNTg0YTE4ODkyMGNmZTAxZTdmZDc4MzQyM2VlMjliIiwidWlkIjoxMDEyMywidmVyc2lvbl9jb2RlIjo0M319",
+   "refus": "CHAMP_ABSENT@vu_seq"
+  },
+  {
+   "nom": "non canonique (espace)",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjogImNvcGllX2FwcCIsImhvcmxvZ2UiOnsiYm9vdF9pZCI6IjExMTExMTExLTIyMjItNDMzMy04NDQ0LTU1NTU1NTU1NTU1NSIsImVsYXBzZWRfbXMiOjEyMDAwfSwiaWQiOiJlODUyMjU2ZWZlZjJlM2Y4ZTRkNmJlYWM3MDViZjFiZiIsInNjaGVtYSI6ImlkZW50LzEiLCJzdWl0IjoiM2Q0MTMwYzBlNDFlNDQ5ZjI3YjEwOWFmNGI1OWRlYzQiLCJ2YWxldXIiOnsiYXBwYXJlaWxfaWQiOiJhcHBhcmVpbC1lc3NhaS1BMDAwMSIsInBhcXVldCI6Im9yZy5leGVtcGxlLmFwcCIsInByZW1pZXJlX2luc3RhbGxfbXMiOjE3MDAwMDAwMDAwMDAsInNpZ25hdGFpcmVfc2hhMjU2IjoiY2UyOGE5MjIzYWJiN2I3Nzg2ZTdjN2Q4MTQ4YzBmOTM5ZTU4NGExODg5MjBjZmUwMWU3ZmQ3ODM0MjNlZTI5YiIsInVpZCI6MTAxMjMsInZlcnNpb25fY29kZSI6NDN9LCJ2dV9zZXEiOjEyfQ==",
+   "refus": "NON_CANONIQUE@ligne"
+  },
+  {
+   "nom": "cles non triees",
+   "lignes_avant": 1,
+   "entree_b64": "eyJ2dV9zZXEiOjEsInNjaGVtYSI6ImlkZW50LzEifQ==",
+   "refus": "NON_CANONIQUE@ligne"
+  },
+  {
+   "nom": "pas du JSON",
+   "lignes_avant": 0,
+   "entree_b64": "ew==",
+   "refus": "ILLISIBLE@ligne"
+  },
+  {
+   "nom": "pas de l UTF-8",
+   "lignes_avant": 0,
+   "entree_b64": "//4=",
+   "refus": "ILLISIBLE@ligne"
+  },
+  {
+   "nom": "nombre a virgule",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIzZDQxMzBjMGU0MWU0NDlmMjdiMTA5YWY0YjU5ZGVjNCIsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwicGFxdWV0Ijoib3JnLmV4ZW1wbGUuYXBwIiwicHJlbWllcmVfaW5zdGFsbF9tcyI6MTcwMDAwMDAwMDAwMCwic2lnbmF0YWlyZV9zaGEyNTYiOiJjZTI4YTkyMjNhYmI3Yjc3ODZlN2M3ZDgxNDhjMGY5MzllNTg0YTE4ODkyMGNmZTAxZTdmZDc4MzQyM2VlMjliIiwidWlkIjoxMDEyMywidmVyc2lvbl9jb2RlIjo0M30sInZ1X3NlcSI6MTIuMH0=",
+   "refus": "ILLISIBLE@ligne"
+  },
+  {
+   "nom": "cle en double",
+   "lignes_avant": 1,
+   "entree_b64": "eyJkb21haW5lIjoiY29waWVfYXBwIiwiaG9ybG9nZSI6eyJib290X2lkIjoiMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1IiwiZWxhcHNlZF9tcyI6MTIwMDB9LCJpZCI6ImU4NTIyNTZlZmVmMmUzZjhlNGQ2YmVhYzcwNWJmMWJmIiwic2NoZW1hIjoiaWRlbnQvMSIsInN1aXQiOiIzZDQxMzBjMGU0MWU0NDlmMjdiMTA5YWY0YjU5ZGVjNCIsInZhbGV1ciI6eyJhcHBhcmVpbF9pZCI6ImFwcGFyZWlsLWVzc2FpLUEwMDAxIiwicGFxdWV0Ijoib3JnLmV4ZW1wbGUuYXBwIiwicHJlbWllcmVfaW5zdGFsbF9tcyI6MTcwMDAwMDAwMDAwMCwic2lnbmF0YWlyZV9zaGEyNTYiOiJjZTI4YTkyMjNhYmI3Yjc3ODZlN2M3ZDgxNDhjMGY5MzllNTg0YTE4ODkyMGNmZTAxZTdmZDc4MzQyM2VlMjliIiwidWlkIjoxMDEyMywidmVyc2lvbl9jb2RlIjo0M30sInZ1X3NlcSI6MTIsInZ1X3NlcSI6MTJ9",
+   "refus": "ILLISIBLE@ligne"
+  },
+  {
+   "nom": "trop gros",
+   "lignes_avant": 0,
+   "entree_b64": "Inh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHgi",
+   "refus": "TROP_GROS@ligne"
+  },
+  {
+   "nom": "liste a la racine",
+   "lignes_avant": 0,
+   "entree_b64": "W10=",
+   "refus": "TYPE_FAUX@ligne"
+  },
+  {
+   "nom": "trop profond",
+   "lignes_avant": 0,
+   "entree_b64": "eyJhIjp7ImIiOnsiYyI6e319fX0=",
+   "refus": "ILLISIBLE@ligne"
+  }
+ ]
+}
