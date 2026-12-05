@@ -1,0 +1,149 @@
+[36mcontrôles : 868[0m
+[31mécarts : 147[0m
+  - res : colors.xml non vide : aucune couleur déclarée
+  - res : color/jv_attention (dans pastille/ServicePastille.kt) : absente de values/colors.xml
+  - res : color/jv_bordure (dans pastille/ServicePastille.kt) : absente de values/colors.xml
+  - res : color/jv_bordure_controle (dans pastille/ServicePastille.kt) : absente de values/colors.xml
+  - res : color/jv_fond_profond (dans pastille/ServicePastille.kt) : absente de values/colors.xml
+  - res : color/jv_ok (dans pastille/ServicePastille.kt) : absente de values/colors.xml
+  - res : color/jv_texte (dans pastille/ServicePastille.kt) : absente de values/colors.xml
+  - res : color/jv_texte_secondaire (dans pastille/ServicePastille.kt) : absente de values/colors.xml
+  - res : color/aiv_niveau_a1 (dans ui/EcranApplications.kt) : absente de values/colors.xml
+  - res : color/aiv_niveau_a2 (dans ui/EcranApplications.kt) : absente de values/colors.xml
+  - res : color/aiv_niveau_a3 (dans ui/EcranApplications.kt) : absente de values/colors.xml
+  - res : color/aiv_niveau_a4 (dans ui/EcranApplications.kt) : absente de values/colors.xml
+  - res : color/aiv_niveau_a5 (dans ui/EcranApplications.kt) : absente de values/colors.xml
+  - res : color/aiv_niveau_aucun (dans ui/EcranApplications.kt) : absente de values/colors.xml
+  - layout ecran_principal.xml : @color/jv_bordure : référence inexistante
+  - layout ecran_principal.xml : @color/jv_fond : référence inexistante
+  - layout ecran_principal.xml : @color/jv_fond_profond : référence inexistante
+  - layout ecran_principal.xml : @color/jv_texte : référence inexistante
+  - layout ecran_principal.xml : @style/jv_LigneMenu : référence inexistante
+  - layout ecran_principal.xml : @style/jv_Pastille : référence inexistante
+  - layout ecran_principal.xml : @style/jv_etat : référence inexistante
+  - layout ecran_principal.xml : @style/jv_libelle : référence inexistante
+  - layout ecran_principal.xml : @style/jv_titre_section : référence inexistante
+  - layout fenetre_ligne.xml : @style/jv_libelle : référence inexistante
+  - layout fenetre_ligne.xml : @style/jv_valeur : référence inexistante
+  - layout fenetre_pastille.xml : @style/jv_BoutonPrincipal : référence inexistante
+  - layout fenetre_pastille.xml : @style/jv_BoutonSecondaire : référence inexistante
+  - layout fenetre_pastille.xml : @style/jv_Carte : référence inexistante
+  - layout fenetre_pastille.xml : @style/jv_etat : référence inexistante
+  - layout fenetre_pastille.xml : @style/jv_libelle : référence inexistante
+  - layout fenetre_pastille.xml : @style/jv_texte_carte : référence inexistante
+  - layout fenetre_pastille.xml : @style/jv_titre_ecran : référence inexistante
+  - layout fenetre_pastille.xml : @style/jv_titre_section : référence inexistante
+  - layout ligne_journal.xml : @color/jv_texte : référence inexistante
+  - layout ligne_journal.xml : @color/jv_texte_secondaire : référence inexistante
+  - layout ligne_journal.xml : @style/jv_valeur : référence inexistante
+  - layout vue_a_venir.xml : @color/jv_fond : référence inexistante
+  - layout vue_a_venir.xml : @style/jv_Carte : référence inexistante
+  - layout vue_a_venir.xml : @style/jv_texte_carte : référence inexistante
+  - layout vue_a_venir.xml : @style/jv_titre_ecran : référence inexistante
+  - layout vue_a_venir.xml : @style/jv_titre_section : référence inexistante
+  - layout vue_accueil.xml : @color/jv_fond : référence inexistante
+  - layout vue_accueil.xml : @style/jv_BoutonSecondaire : référence inexistante
+  - layout vue_accueil.xml : @style/jv_Carte : référence inexistante
+  - layout vue_accueil.xml : @style/jv_Pastille : référence inexistante
+  - layout vue_accueil.xml : @style/jv_etat : référence inexistante
+  - layout vue_accueil.xml : @style/jv_libelle : référence inexistante
+  - layout vue_accueil.xml : @style/jv_texte_carte : référence inexistante
+  - layout vue_accueil.xml : @style/jv_titre_section : référence inexistante
+  - layout vue_accueil.xml : @style/jv_valeur : référence inexistante
+  - layout vue_anomalies.xml : @color/jv_fond : référence inexistante
+  - layout vue_anomalies.xml : @style/jv_BoutonSecondaire : référence inexistante
+  - layout vue_anomalies.xml : @style/jv_Carte : référence inexistante
+  - layout vue_anomalies.xml : @style/jv_libelle : référence inexistante
+  - layout vue_anomalies.xml : @style/jv_texte_carte : référence inexistante
+  - layout vue_anomalies.xml : @style/jv_titre_ecran : référence inexistante
+  - layout vue_anomalies.xml : @style/jv_titre_section : référence inexistante
+  - layout vue_anomalies.xml : @style/jv_valeur : référence inexistante
+  - layout vue_journal.xml : @color/jv_bordure : référence inexistante
+  - layout vue_journal.xml : @color/jv_fond : référence inexistante
+  - layout vue_journal.xml : @color/jv_fond_profond : référence inexistante
+  - layout vue_journal.xml : @style/jv_BoutonSecondaire : référence inexistante
+  - layout vue_journal.xml : @style/jv_etat : référence inexistante
+  - layout vue_journal.xml : @style/jv_libelle : référence inexistante
+  - layout vue_observe.xml : @color/jv_fond : référence inexistante
+  - layout vue_observe.xml : @style/jv_Carte : référence inexistante
+  - layout vue_observe.xml : @style/jv_libelle : référence inexistante
+  - layout vue_observe.xml : @style/jv_texte_carte : référence inexistante
+  - layout vue_observe.xml : @style/jv_titre_ecran : référence inexistante
+  - layout vue_observe.xml : @style/jv_titre_section : référence inexistante
+  - layout vue_reglages.xml : @color/jv_fond : référence inexistante
+  - layout vue_reglages.xml : @style/jv_Carte : référence inexistante
+  - layout vue_reglages.xml : @style/jv_Segment : référence inexistante
+  - layout vue_reglages.xml : @style/jv_libelle : référence inexistante
+  - layout vue_reglages.xml : @style/jv_titre_ecran : référence inexistante
+  - layout vue_reglages.xml : @style/jv_titre_section : référence inexistante
+  - layout vue_reglages.xml : @style/jv_valeur : référence inexistante
+  - écran : chaque findViewById existe dans le layout : utilisés mais absents : ['pastille_ads']
+  - écran : aucun identifiant orphelin dans le layout : déclarés mais inutilisés : ['barre_sous_titre', 'barre_titre', 'bouton_menu', 'contenu', 'menu_accueil', 'menu_ads', 'menu_anomalies', 'menu_applications', 'menu_flux', 'menu_jaivu', 'menu_journal', 'menu_navigateur', 'menu_observe', 'menu_reglages', 'panneau']
+  - icône ronde : mipmap-anydpi-v26/ic_launcher_round.xml absent
+  - premier plan d'icône : drawable/ic_launcher_foreground.xml absent
+  - icône : premier plan et fond référencés : l'icône adaptative doit référencer un premier plan et un fond définis
+  - config.json : chemin d'ingestion : le contrat de la porte fixe /v1/events
+  - config.json : AIV figure dans le trio : sinon ADS ne surveille pas AIV
+  - symbole : `TypeChangementApp.APP_CHANGEE` (dans coeur/EmpreinteApp.kt) : `TypeChangementApp` ne déclare pas `APP_CHANGEE` ; membres connus : []
+  - symbole : `TypeChangementApp.APP_NEUVE` (dans coeur/EmpreinteApp.kt) : `TypeChangementApp` ne déclare pas `APP_NEUVE` ; membres connus : []
+  - symbole : `TypeChangementApp.APP_CHANGEE` (dans coeur/EmpreinteApp.kt) : `TypeChangementApp` ne déclare pas `APP_CHANGEE` ; membres connus : []
+  - symbole : `TypeChangementApp.APP_DISPARUE` (dans coeur/EmpreinteApp.kt) : `TypeChangementApp` ne déclare pas `APP_DISPARUE` ; membres connus : []
+  - symbole : `VerdictExodus.PREMIERE_FOIS` (dans coeur/MiseAJourExodus.kt) : `VerdictExodus` ne déclare pas `PREMIERE_FOIS` ; membres connus : []
+  - symbole : `VerdictExodus.INCHANGE` (dans coeur/MiseAJourExodus.kt) : `VerdictExodus` ne déclare pas `INCHANGE` ; membres connus : []
+  - symbole : `VerdictExodus.CHANGE` (dans coeur/MiseAJourExodus.kt) : `VerdictExodus` ne déclare pas `CHANGE` ; membres connus : []
+  - symbole : `Visibilite.CONCORDANTE` (dans coeur/NiveauxApps.kt) : `Visibilite` ne déclare pas `CONCORDANTE` ; membres connus : []
+  - symbole : `Niveau.A1` (dans coeur/NiveauxApps.kt) : `Niveau` ne déclare pas `A1` ; membres connus : []
+  - symbole : `Niveau.A2` (dans coeur/NiveauxApps.kt) : `Niveau` ne déclare pas `A2` ; membres connus : []
+  - symbole : `Niveau.A3` (dans coeur/NiveauxApps.kt) : `Niveau` ne déclare pas `A3` ; membres connus : []
+  - symbole : `Niveau.A3` (dans coeur/NiveauxApps.kt) : `Niveau` ne déclare pas `A3` ; membres connus : []
+  - symbole : `Niveau.A4` (dans coeur/NiveauxApps.kt) : `Niveau` ne déclare pas `A4` ; membres connus : []
+  - symbole : `Niveau.A5` (dans coeur/NiveauxApps.kt) : `Niveau` ne déclare pas `A5` ; membres connus : []
+  - symbole : `Visibilite.NON_VERIFIEE` (dans coeur/NiveauxApps.kt) : `Visibilite` ne déclare pas `NON_VERIFIEE` ; membres connus : []
+  - symbole : `Visibilite.NON_VERIFIEE` (dans coeur/NiveauxApps.kt) : `Visibilite` ne déclare pas `NON_VERIFIEE` ; membres connus : []
+  - symbole : `Visibilite.CONCORDANTE` (dans coeur/NiveauxApps.kt) : `Visibilite` ne déclare pas `CONCORDANTE` ; membres connus : []
+  - symbole : `Visibilite.CONTRADICTOIRE` (dans coeur/NiveauxApps.kt) : `Visibilite` ne déclare pas `CONTRADICTOIRE` ; membres connus : []
+  - symbole : `Niveau.A1` (dans coeur/NiveauxApps.kt) : `Niveau` ne déclare pas `A1` ; membres connus : []
+  - symbole : `Niveau.A1` (dans coeur/NiveauxApps.kt) : `Niveau` ne déclare pas `A1` ; membres connus : []
+  - symbole : `Niveau.A2` (dans coeur/NiveauxApps.kt) : `Niveau` ne déclare pas `A2` ; membres connus : []
+  - symbole : `Visibilite.CONCORDANTE` (dans coeur/NiveauxApps.kt) : `Visibilite` ne déclare pas `CONCORDANTE` ; membres connus : []
+  - symbole : `CategorieApp.ANDROID` (dans coeur/NiveauxApps.kt) : `CategorieApp` ne déclare pas `ANDROID` ; membres connus : []
+  - symbole : `CategorieApp.SYSTEME` (dans coeur/NiveauxApps.kt) : `CategorieApp` ne déclare pas `SYSTEME` ; membres connus : []
+  - symbole : `CategorieApp.UTILISATEUR` (dans coeur/NiveauxApps.kt) : `CategorieApp` ne déclare pas `UTILISATEUR` ; membres connus : []
+  - symbole : `StatutWebView.ERREUR` (dans coeur/SondeWebView.kt) : `StatutWebView` ne déclare pas `ERREUR` ; membres connus : []
+  - symbole : `StatutWebView.ABSENT` (dans coeur/SondeWebView.kt) : `StatutWebView` ne déclare pas `ABSENT` ; membres connus : []
+  - symbole : `StatutWebView.PRESENT` (dans coeur/SondeWebView.kt) : `StatutWebView` ne déclare pas `PRESENT` ; membres connus : []
+  - symbole : `StatutWebView.ERREUR` (dans coeur/SondeWebView.kt) : `StatutWebView` ne déclare pas `ERREUR` ; membres connus : []
+  - symbole : `StatutWebView.ABSENT` (dans coeur/SondeWebView.kt) : `StatutWebView` ne déclare pas `ABSENT` ; membres connus : []
+  - symbole : `TypeChangementApp.APP_CHANGEE` (dans coeur/ValidateurApp.kt) : `TypeChangementApp` ne déclare pas `APP_CHANGEE` ; membres connus : []
+  - symbole : `GestePastille.DUREE_APPUI_MS` (dans pastille/ServicePastille.kt) : `GestePastille` ne déclare pas `DUREE_APPUI_MS` ; membres connus : ['MILLE', 'PAR_DEFAUT', 'depuisPixels', 'depuisTexte']
+  - symbole : `Niveau.A1` (dans ui/EcranApplications.kt) : `Niveau` ne déclare pas `A1` ; membres connus : []
+  - symbole : `Niveau.A2` (dans ui/EcranApplications.kt) : `Niveau` ne déclare pas `A2` ; membres connus : []
+  - symbole : `Niveau.A3` (dans ui/EcranApplications.kt) : `Niveau` ne déclare pas `A3` ; membres connus : []
+  - symbole : `Niveau.A4` (dans ui/EcranApplications.kt) : `Niveau` ne déclare pas `A4` ; membres connus : []
+  - symbole : `Niveau.A5` (dans ui/EcranApplications.kt) : `Niveau` ne déclare pas `A5` ; membres connus : []
+  - symbole : `CategorieApp.ANDROID` (dans ui/EcranApplications.kt) : `CategorieApp` ne déclare pas `ANDROID` ; membres connus : []
+  - symbole : `CategorieApp.SYSTEME` (dans ui/EcranApplications.kt) : `CategorieApp` ne déclare pas `SYSTEME` ; membres connus : []
+  - symbole : `CategorieApp.UTILISATEUR` (dans ui/EcranApplications.kt) : `CategorieApp` ne déclare pas `UTILISATEUR` ; membres connus : []
+  - symbole : `CategorieApp.ANDROID` (dans ui/EcranApplications.kt) : `CategorieApp` ne déclare pas `ANDROID` ; membres connus : []
+  - symbole : `CategorieApp.SYSTEME` (dans ui/EcranApplications.kt) : `CategorieApp` ne déclare pas `SYSTEME` ; membres connus : []
+  - symbole : `CategorieApp.UTILISATEUR` (dans ui/EcranApplications.kt) : `CategorieApp` ne déclare pas `UTILISATEUR` ; membres connus : []
+  - symbole : `Niveau.A1` (dans ui/EcranApplications.kt) : `Niveau` ne déclare pas `A1` ; membres connus : []
+  - symbole : `Niveau.A2` (dans ui/EcranApplications.kt) : `Niveau` ne déclare pas `A2` ; membres connus : []
+  - symboles : aucune constante inconnue référencée : 45 référence(s) inconnue(s)
+  - câblage : `app.mesureWebView` existe (dans ui/EcranPrincipal.kt) : AivApplication ne déclare pas `mesureWebView`
+  - câblage : tous les membres d'AivApplication utilisés existent : 1 membre(s) manquant(s)
+  - trio : AIV_PAQUET = com.jaivu.aiv : le nom doit être identique à celui de TrioRegistry.kt (source ADS)
+  - trio : JARVIS_PAQUET = com.jaivu.jarvis : le nom doit être identique à celui de TrioRegistry.kt (source ADS)
+  - trio : config.json déclare le trio complet : observé : ['com.jarvis.ads', 'com.jarvis.aiv', 'com.jarvis.jaiview']
+  - vie privée : pas de liste complète des paquets (inutile ici) (app/src/main/java/com/jaivu/aiv/collecte/InventaireApps.kt) : motif détecté : getInstalledPackages
+  - vie privée : pas de lecture du contenu d'écran (app/src/main/java/com/jaivu/aiv/pastille/ServicePastille.kt) : motif détecté : AccessibilityService
+  - document : CHECKLIST-AIV.md : absent
+  - document : AVANCEMENT.md : absent
+  - CHECKLIST-AIV.md : dit que la compilation Gradle n'a pas eu lieu : la compilation réelle est impossible ici : la checklist doit le dire
+  - CHECKLIST-AIV.md : sépare prouvé et déduit : un document qui mélange preuve et relecture n'est pas honnête
+  - CHECKLIST-AIV.md : au moins vingt lignes vérifiables : 0 ligne(s)
+  - AVANCEMENT.md : non vide : un avancement vide ne dit rien
+  - AVANCEMENT.md : mentionne les scripts exécutés : l'avancement doit nommer les contrôles réellement lancés
+  - gradle : aucune signature versionnée : la signature est fournie au build, sur décision du propriétaire
+  - gradle : AndroidX désactivé (aucune dépendance) : le projet n'utilise aucune bibliothèque AndroidX
+  - gradle : une seule dépendance, kotlin-stdlib : observé : ['org.jetbrains.kotlin:kotlin-stdlib:2.0.21', 'androidx.appcompat:appcompat:1.7.1', 'androidx.drawerlayout:drawerlayout:1.2.0']
