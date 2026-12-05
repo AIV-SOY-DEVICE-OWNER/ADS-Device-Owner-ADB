@@ -1,0 +1,70 @@
+# Compile la série vendue (com.jaivu.* : AIV, ADS, JAIVU, Navigateur) en release NON SIGNÉE.
+# Dépôt public = minutes sans limite. Le code vient du dépôt public AIV-SOY/Jarvis (branche au choix).
+# Aucun secret ici. La signature se fait hors de GitHub, avec la clé de chaque client.
+name: Compiler la série jaivu
+
+on:
+  push:
+    branches: ["depot-termux/jaivu-*"]
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Branche ou commit de AIV-SOY/Jarvis"
+        default: depot-termux/jaivu-produit
+
+permissions:
+  contents: read
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { nom: AIV-jaivu, dir: aiv-neuf/android, gradle: "8.10.2" }
+          - { nom: ADS-jaivu, dir: ads, gradle: "8.13" }
+          - { nom: Jaivu, dir: jaiview/android, gradle: "8.13" }
+          - { nom: Nav-jaivu, dir: navigateur/android, gradle: "8.13" }
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: AIV-SOY/Jarvis
+          ref: ${{ inputs.ref || 'depot-termux/jaivu-produit' }}
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Kit Android
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "platforms;android-36" "build-tools;35.0.0" "build-tools;36.0.0"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: ${{ matrix.gradle }}
+      - name: Compiler
+        run: gradle -p "${{ matrix.dir }}" ":app:assembleJaivuRelease" --no-daemon --stacktrace
+      - name: Fiche JSON de chaque APK
+        run: |
+          BT="${ANDROID_HOME}/build-tools/36.0.0"
+          for apk in $(find "${{ matrix.dir }}" -path '*build/outputs/apk*' -name '*.apk'); do
+            "${BT}/zipalign" -c -P 16 4 "$apk" && AL=true || AL=false
+            B="$("${BT}/aapt2" dump badging "$apk")"
+            v(){ echo "$B" | grep -oP "$1" | head -1; }
+            D="$("${BT}/aapt2" dump xmltree --file AndroidManifest.xml "$apk" | grep -ciE 'debuggable.*=true|testOnly.*=true' || true)"
+            python3 -c 'import json,sys; k=["paquet","versionCode","versionName","minSdk","targetSdk","taille","sha256","aligne","debug_ou_testOnly"]; print(json.dumps(dict(zip(k,sys.argv[1:])),indent=1))' \
+              "$(v "package: name='\K[^']+")" "$(v "versionCode='\K[0-9]+")" "$(v "versionName='\K[^']+")" \
+              "$(v "sdkVersion:'\K[0-9]+")" "$(v "targetSdkVersion:'\K[0-9]+")" "$(stat -c %s "$apk")" \
+              "$(sha256sum "$apk" | cut -d' ' -f1)" "$AL" "$D" > "${apk%.apk}.fiche.json"
+            cat "${apk%.apk}.fiche.json"
+            "${BT}/aapt2" dump xmltree --file AndroidManifest.xml "$apk" | grep -iE 'sharedUserId|protectionLevel' || echo "aucun sharedUserId ni protectionLevel"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.nom }}-release-non-signe
+          path: |
+            ${{ matrix.dir }}/**/build/outputs/apk/**/*.apk
+            ${{ matrix.dir }}/**/build/outputs/apk/**/*.fiche.json
+          retention-days: 30
+          if-no-files-found: error
