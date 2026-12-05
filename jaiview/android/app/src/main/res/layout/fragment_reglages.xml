@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Réglages (maquette Reglages-Jaivu) : Apparence, Niveau de détail, Personnaliser (taille du
+     texte, couleur d'action en trois ronds), Assistant, À propos. Chaque choix est gardé.
+     AUCUNE case pour une clé de modèle. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/jv_fond">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/jv_espace_5"
+        android:paddingTop="@dimen/jv_espace_4"
+        android:paddingEnd="@dimen/jv_espace_5"
+        android:paddingBottom="@dimen/jv_espace_6">
+
+        <!-- Apparence -->
+        <LinearLayout style="@style/jv_Carte" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView style="@style/jv_titre_section" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_reg_apparence" />
+            <!-- Bloc commun aux 4 apps : Sombre / Clair / Téléphone + Appliquer partout (cadre design 2026-11-23). -->
+            <include layout="@layout/jv_apparence" />
+        </LinearLayout>
+
+        <!-- Langue de test (lignée Jarvis seulement) : ADS change la langue d'ANDROID pour vérifier que
+             les 4 apps suivent. Ne change pas la langue de l'app elle-même. -->
+        <LinearLayout android:id="@+id/langue_test_carte" style="@style/jv_Carte" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/jv_espace_4" android:orientation="vertical" android:visibility="gone">
+            <TextView style="@style/jv_titre_section" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_langue_test" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:background="@drawable/jv_selecteur_cadre" android:orientation="horizontal" android:padding="@dimen/jv_espace_1">
+                <TextView android:id="@+id/langue_test_fr" style="@style/jv_Segment" android:maxLines="1" android:ellipsize="end" android:text="@string/jv_langue_francais" />
+                <TextView android:id="@+id/langue_test_en" style="@style/jv_Segment" android:maxLines="1" android:ellipsize="end" android:text="@string/jv_langue_anglais" />
+            </LinearLayout>
+            <TextView android:id="@+id/langue_test_etat" style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_langue_test_aide" />
+            <TextView android:id="@+id/langue_test_android" style="@style/jv_bouton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48dp" android:gravity="center_vertical" android:text="@string/jv_langue_test_android" android:textColor="@color/jv_info" />
+        </LinearLayout>
+
+        <!-- Niveau de détail -->
+        <LinearLayout style="@style/jv_Carte" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:orientation="vertical">
+            <TextView style="@style/jv_titre_section" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_reg_detail" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:background="@drawable/jv_selecteur_cadre" android:orientation="horizontal" android:padding="@dimen/jv_espace_1">
+                <TextView android:id="@+id/vue_utilisateur" style="@style/jv_Segment" android:text="@string/jv_reg_vue_utilisateur" />
+                <TextView android:id="@+id/vue_ti" style="@style/jv_Segment" android:text="@string/jv_reg_vue_ti" />
+            </LinearLayout>
+            <TextView style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_reg_detail_aide" />
+        </LinearLayout>
+
+        <!-- Personnaliser -->
+        <LinearLayout style="@style/jv_Carte" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:orientation="vertical">
+            <TextView style="@style/jv_titre_section" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_reg_personnaliser" />
+            <TextView style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_reg_taille" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_2" android:background="@drawable/jv_selecteur_cadre" android:orientation="horizontal" android:padding="@dimen/jv_espace_1">
+                <TextView android:id="@+id/taille_petit" style="@style/jv_Segment" android:text="@string/jv_reg_taille_petit" />
+                <TextView android:id="@+id/taille_normal" style="@style/jv_Segment" android:text="@string/jv_reg_taille_normal" />
+                <TextView android:id="@+id/taille_grand" style="@style/jv_Segment" android:text="@string/jv_reg_taille_grand" />
+            </LinearLayout>
+            <TextView style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:text="@string/jv_reg_couleur" />
+            <!-- Trois ronds de 44 dp, 16 dp entre eux, la coche sur le choisi. -->
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_2" android:orientation="horizontal" android:padding="@dimen/jv_espace_1">
+                <ImageButton android:id="@+id/couleur_orange" android:layout_width="44dp" android:layout_height="44dp" android:contentDescription="@string/jv_reg_couleur_orange" android:scaleType="center" />
+                <ImageButton android:id="@+id/couleur_lavande" android:layout_width="44dp" android:layout_height="44dp" android:layout_marginStart="@dimen/jv_espace_4" android:contentDescription="@string/jv_reg_couleur_lavande" android:scaleType="center" />
+                <ImageButton android:id="@+id/couleur_neutre" android:layout_width="44dp" android:layout_height="44dp" android:layout_marginStart="@dimen/jv_espace_4" android:contentDescription="@string/jv_reg_couleur_neutre" android:scaleType="center" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Personnalisation de l'assistant (pas dans les maquettes : mêmes composants et jetons).
+             Aucun choix de modèle. Tout reste sur le téléphone. -->
+        <LinearLayout style="@style/jv_Carte" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:orientation="vertical">
+            <TextView android:id="@+id/perso_titre" style="@style/jv_titre_section" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_perso_ton" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_2" android:background="@drawable/jv_selecteur_cadre" android:orientation="horizontal" android:padding="@dimen/jv_espace_1">
+                <TextView android:id="@+id/ton_neutre" style="@style/jv_Segment" android:text="@string/jv_perso_ton_neutre" />
+                <TextView android:id="@+id/ton_chaleureux" style="@style/jv_Segment" android:text="@string/jv_perso_ton_chaleureux" />
+                <TextView android:id="@+id/ton_direct" style="@style/jv_Segment" android:text="@string/jv_perso_ton_direct" />
+            </LinearLayout>
+            <TextView style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_perso_style" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_2" android:background="@drawable/jv_selecteur_cadre" android:orientation="horizontal" android:padding="@dimen/jv_espace_1">
+                <TextView android:id="@+id/style_simple" style="@style/jv_Segment" android:text="@string/jv_perso_style_simple" />
+                <TextView android:id="@+id/style_technique" style="@style/jv_Segment" android:text="@string/jv_perso_style_technique" />
+            </LinearLayout>
+            <TextView style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_perso_longueur" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_2" android:background="@drawable/jv_selecteur_cadre" android:orientation="horizontal" android:padding="@dimen/jv_espace_1">
+                <TextView android:id="@+id/longueur_courte" style="@style/jv_Segment" android:text="@string/jv_perso_longueur_courte" />
+                <TextView android:id="@+id/longueur_normale" style="@style/jv_Segment" android:text="@string/jv_perso_longueur_normale" />
+                <TextView android:id="@+id/longueur_detaillee" style="@style/jv_Segment" android:text="@string/jv_perso_longueur_detaillee" />
+            </LinearLayout>
+            <TextView style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_perso_langue" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_2" android:background="@drawable/jv_selecteur_cadre" android:orientation="horizontal" android:padding="@dimen/jv_espace_1">
+                <TextView android:id="@+id/langue_auto" style="@style/jv_Segment" android:text="@string/jv_perso_langue_auto" />
+                <TextView android:id="@+id/langue_francais" style="@style/jv_Segment" android:text="@string/jv_perso_langue_francais" />
+                <TextView android:id="@+id/langue_anglais" style="@style/jv_Segment" android:text="@string/jv_perso_langue_anglais" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- JV3 : la voix de Jarvis et le service de dictée. -->
+        <LinearLayout android:id="@+id/voix_carte" style="@style/jv_Carte" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:orientation="vertical">
+            <TextView style="@style/jv_titre_section" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_regvoix_titre" />
+            <TextView style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_regvoix_choix" />
+            <TextView android:id="@+id/voix_aide" style="@style/jv_corps" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_regvoix_chargement" />
+            <LinearLayout android:id="@+id/voix_liste" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_2" android:orientation="vertical" />
+            <Button android:id="@+id/voix_installer" style="@style/jv_BoutonSecondaire" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_regvoix_installer" />
+            <TextView style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:text="@string/jv_regvoix_dictee" />
+            <LinearLayout android:id="@+id/dictee_liste" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_2" android:orientation="vertical" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/jv_Carte" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:orientation="vertical">
+            <TextView style="@style/jv_titre_section" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_perso_instructions" />
+            <TextView style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_perso_a_propos" />
+            <EditText android:id="@+id/perso_a_propos" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_2" android:background="@drawable/jv_champ_chat" android:gravity="top" android:hint="@string/jv_perso_a_propos_aide" android:importantForAutofill="no" android:inputType="textCapSentences|textMultiLine" android:maxLength="2000" android:minLines="3" android:padding="@dimen/jv_espace_3" android:textColor="@color/jv_texte" android:textColorHint="@color/jv_texte_secondaire" android:textSize="16sp" />
+            <TextView style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_perso_facon" />
+            <EditText android:id="@+id/perso_facon" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_2" android:background="@drawable/jv_champ_chat" android:gravity="top" android:hint="@string/jv_perso_facon_aide" android:importantForAutofill="no" android:inputType="textCapSentences|textMultiLine" android:maxLength="2000" android:minLines="3" android:padding="@dimen/jv_espace_3" android:textColor="@color/jv_texte" android:textColorHint="@color/jv_texte_secondaire" android:textSize="16sp" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/jv_Carte" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:orientation="vertical">
+            <TextView style="@style/jv_titre_section" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_memoire" />
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/memoire_active"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/jv_espace_2"
+                android:minHeight="44dp"
+                android:text="@string/jv_memoire_active"
+                android:textColor="@color/jv_texte"
+                android:textSize="15sp"
+                android:thumb="@drawable/jv_interrupteur_rond"
+                app:showText="false"
+                app:thumbTint="@null"
+                app:track="@drawable/jv_interrupteur_piste"
+                app:trackTint="@null" />
+            <TextView android:id="@+id/memoire_aide" style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_2" />
+            <LinearLayout android:id="@+id/memoire_liste" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_2" android:orientation="vertical" />
+            <Button android:id="@+id/memoire_ajouter" style="@style/jv_BoutonSecondaire" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_memoire_ajouter" />
+            <Button android:id="@+id/memoire_tout_effacer" style="@style/jv_BoutonGrave" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_memoire_tout_effacer" />
+        </LinearLayout>
+
+        <!-- Assistant : nom du modèle lu dans assets/config.json, jamais une clé -->
+        <LinearLayout style="@style/jv_Carte" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:orientation="vertical">
+            <TextView style="@style/jv_titre_section" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_reg_assistant" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:orientation="horizontal">
+                <TextView style="@style/jv_libelle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/jv_reg_modele" />
+                <TextView android:id="@+id/reg_modele" style="@style/jv_valeur" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="@dimen/jv_espace_4" android:layout_weight="1" android:gravity="end" android:text="@string/jv_reg_modele_inconnu" />
+            </LinearLayout>
+            <!-- 0.17.0 : source de réponse de la Conversation (aucune, ou un membre externe de la table signée) -->
+            <LinearLayout android:id="@+id/reg_source_ligne" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:orientation="horizontal" android:visibility="gone" android:background="?android:attr/selectableItemBackground" android:minHeight="44dp" android:gravity="center_vertical">
+                <TextView style="@style/jv_libelle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/jv_reg_source" />
+                <TextView android:id="@+id/reg_source" style="@style/jv_valeur" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="@dimen/jv_espace_4" android:layout_weight="1" android:gravity="end" />
+            </LinearLayout>
+            <TextView android:id="@+id/reg_pied" style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_reg_pied" />
+            <Button android:id="@+id/reg_exemple" style="@style/jv_BoutonSecondaire" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_reg_exemple" />
+        </LinearLayout>
+
+        <!-- Modèles des postes : réglage libre, envoyé signé à la porte (hors de la table) -->
+        <LinearLayout android:id="@+id/modeles_carte" style="@style/jv_Carte" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:orientation="vertical">
+            <TextView style="@style/jv_titre_section" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_mp_titre" />
+            <LinearLayout android:id="@+id/modeles_postes" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+            <TextView style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_mp_aide" />
+            <TextView android:id="@+id/modeles_etat" style="@style/jv_valeur" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:textIsSelectable="true" />
+            <Button android:id="@+id/modeles_actualiser" style="@style/jv_BoutonSecondaire" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_mp_actualiser" />
+        </LinearLayout>
+
+        <!-- Serveurs MCP externes (claude.ai, chatgpt.com…) : délégation signée par la clé d'Erick -->
+        <LinearLayout android:id="@+id/mcp_carte" style="@style/jv_Carte" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:orientation="vertical">
+            <TextView style="@style/jv_titre_section" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_mcp_titre" />
+            <LinearLayout android:id="@+id/mcp_liste" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+            <TextView style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_mcp_aide" />
+            <TextView android:id="@+id/mcp_etat" style="@style/jv_valeur" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:textIsSelectable="true" android:visibility="gone" />
+            <Button android:id="@+id/mcp_ajouter" style="@style/jv_BoutonSecondaire" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_mcp_ajouter" />
+        </LinearLayout>
+
+        <!-- À propos -->
+        <LinearLayout style="@style/jv_Carte" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:orientation="vertical">
+            <TextView style="@style/jv_titre_section" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_reg_a_propos" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:orientation="horizontal">
+                <TextView style="@style/jv_libelle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/jv_reg_app" />
+                <TextView style="@style/jv_valeur" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="@dimen/jv_espace_4" android:layout_weight="1" android:gravity="end" android:text="@string/app_nom" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:orientation="horizontal">
+                <TextView style="@style/jv_libelle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/jv_reg_version" />
+                <TextView android:id="@+id/reg_version" style="@style/jv_valeur" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="@dimen/jv_espace_4" android:layout_weight="1" android:gravity="end" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

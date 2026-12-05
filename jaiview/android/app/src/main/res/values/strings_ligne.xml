@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Line to apigateway.aiv.soy (manifest apigateway v0.6, AG03). Jarvis series only. -->
+<resources>
+    <string name="jv_ligne_canal">Jarvis line</string>
+    <string name="jv_ligne_notif_titre">Jarvis line to aiv.soy</string>
+    <string name="jv_ligne_notif_connexion">Keeps Jarvis reachable by your connectors</string>
+    <string name="jv_ligne_arreter">Stop</string>
+    <string name="jv_ligne_activation_en_cours">Activating Jarvis on this phone…</string>
+    <string name="jv_ligne_activation_reussie">Jarvis is activated. Its line to aiv.soy is open.</string>
+    <string name="jv_ligne_activation_refusee">Activation refused: %1$s</string>
+    <string name="jv_ligne_activation_deja">This phone is already activated.</string>
+    <string name="jv_ligne_activation_code_absent">This activation link has no valid code.</string>
+</resources>

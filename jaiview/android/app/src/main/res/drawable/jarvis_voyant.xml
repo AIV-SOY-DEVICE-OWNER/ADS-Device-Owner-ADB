@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.18.0 : voyant d'état, le même partout (cadre claude.ai du 26 nov., repris d'ADS 1.7.0) : pilule,
+     fond jv_fond, contour 1 dp jv_bordure, rayon jv_rayon_pastille. Le point de couleur est posé par Voyant.kt. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/jv_fond" />
+    <stroke android:width="1dp" android:color="@color/jv_bordure" />
+    <corners android:radius="@dimen/jv_rayon_pastille" />
+</shape>

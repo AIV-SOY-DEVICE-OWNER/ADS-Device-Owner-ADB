@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jv_connecteurs_persona_titre">Persona</string>
+    <string name="jv_connecteurs_persona_aide">A few words the agent receives at each wake-up: who it is and what it does. Optional.</string>
+    <string name="jv_connecteurs_persona_indice">E.g. You are claude-frontend: you build Jarvis screens, on your own branch only.</string>
+    <string name="jv_connecteurs_persona_invalide">Persona: at most %1$d characters.</string>
+    <string name="jv_connecteurs_persona_resume">Persona: %1$s</string>
+    <string name="jv_connecteurs_branches_indice">Allowed branch prefixes, e.g. depot-frontend/ (empty = site rule)</string>
+    <string name="jv_connecteurs_comptes_aide">For each repository, account by account: no access, read, own branches (read, plus write only on the branch prefixes you type), or write (the whole repository). The gateway never gives more, never the main branch, and never .github/.</string>
+    <string name="jv_connecteurs_modifier">Edit</string>
+    <string name="jv_connecteurs_enregistrer">Save for %1$s (fingerprint)</string>
+    <string name="jv_connecteurs_modif_aide">Editing %1$s: same address, same memory. Change access above, then save.</string>
+    <string name="jv_connecteurs_modif_titre">Change access of %1$s</string>
+    <string name="jv_connecteurs_modif_ok">%1$s updated (same address).</string>
+</resources>

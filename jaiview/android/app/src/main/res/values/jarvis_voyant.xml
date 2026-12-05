@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.18.0 : mesures du voyant (reprises d'ADS 1.7.0 ; le module jaivu-design est GÉNÉRÉ, on n'y écrit pas). -->
+<resources>
+    <dimen name="jarvis_voyant_hauteur">28dp</dimen>
+    <dimen name="jarvis_voyant_marge">12dp</dimen>
+    <dimen name="jarvis_voyant_ecart">8dp</dimen>
+    <dimen name="jarvis_voyant_texte">13sp</dimen>
+    <dimen name="jarvis_ligne_voyant">52dp</dimen>
+</resources>

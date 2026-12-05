@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Rendu du texte des bulles (0.15.0, demande d'Erick n° 368) et découpe de la réflexion. VALEUR_ID : rien en dur dans le code.
+     Le texte reçu reste NON FIABLE : seuls ces quelques signes de mise en forme sont reconnus, rien n'est interprété comme du HTML. -->
+<resources>
+    <!-- Taille des titres « # » et « ## » (et plus), en pour cent de la taille de la bulle. -->
+    <integer name="jv_md_titre1_pct">130</integer>
+    <integer name="jv_md_titre2_pct">118</integer>
+    <integer name="jv_md_titre3_pct">108</integer>
+    <string name="jv_md_puce" translatable="false">•  </string>
+    <!-- Réflexion : un paragraphe = une étape ; hauteur maximale du panneau avant défilement (dp). -->
+    <integer name="jv_reflexion_hauteur_max_dp">320</integer>
+    <integer name="jv_reflexion_etapes_max">200</integer>
+    <!-- Postes que la fenêtre Membres s'attend à trouver dans la table signée (sinon elle le dit). -->
+    <string-array name="jv_postes_attendus" translatable="false">
+        <item>jarvis</item>
+        <item>chief-code</item>
+        <item>chief-analyst</item>
+        <item>codeur-back-end</item>
+        <item>codeur-front-end</item>
+        <item>analyste-pattern</item>
+        <item>analyste-deep</item>
+    </string-array>
+    <!-- 0.17.3 : actions d'un projet qui ne font PAS de bulle dans le fil (toujours journalisées par la porte ; l'onglet Étapes dit qui et quand). 27 nov. : « creer » aussi, le manifeste du projet dit déjà son titre et son but. -->
+    <string-array name="jv_projet_fil_sans_bulle" translatable="false">
+        <item>cocher</item>
+        <item>creer</item>
+    </string-array>
+</resources>

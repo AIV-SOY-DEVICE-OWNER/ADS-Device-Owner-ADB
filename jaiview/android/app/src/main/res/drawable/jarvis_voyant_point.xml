@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.18.0 : point du voyant, 12 dp ; couleur (jv_ok, jv_attention, jv_action, jv_grave) posée par le code. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <solid android:color="@color/jv_texte_secondaire" />
+    <size android:width="12dp" android:height="12dp" />
+</shape>

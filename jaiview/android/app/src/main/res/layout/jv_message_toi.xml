@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Message de l'utilisateur (maquette Jaivu-chat) : « Toi » à droite, bulle bulle-utilisateur. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/jv_espace_4"
+    android:gravity="end"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/auteur"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawablePadding="6dp"
+        android:drawableTint="@color/jv_texte_secondaire"
+        android:fontFamily="sans-serif-medium"
+        android:text="@string/jv_chat_toi"
+        android:textColor="@color/jv_texte_secondaire"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/bulle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:background="@drawable/jv_bulle_toi"
+        android:paddingStart="@dimen/jv_espace_4"
+        android:paddingTop="@dimen/jv_espace_3"
+        android:paddingEnd="@dimen/jv_espace_4"
+        android:paddingBottom="@dimen/jv_espace_3"
+        android:textColor="@color/jv_texte"
+        android:textIsSelectable="true"
+        android:textSize="16sp" />
+</LinearLayout>

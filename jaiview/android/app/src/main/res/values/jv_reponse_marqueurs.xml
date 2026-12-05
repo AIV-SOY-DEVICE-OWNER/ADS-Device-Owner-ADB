@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Marqueurs de la réponse d'un poste (24 nov., 0.14.3). VALEUR_ID : la logique les lit ici, rien en dur.
+     <reflexion>…</reflexion> au DÉBUT = réflexion du modèle, montrée dans le panneau, retirée de la bulle.
+     Lignes qui commencent par « → » = ce que le poste a fait par la porte (ordre, projet, étape). -->
+<resources>
+    <string name="jv_marque_reflexion_debut" translatable="false">&lt;reflexion&gt;</string>
+    <string name="jv_marque_reflexion_fin" translatable="false">&lt;/reflexion&gt;</string>
+    <string name="jv_marque_outil" translatable="false">→</string>
+    <!-- Mots qui disent qu'un geste a échoué (cherchés en premier) puis qu'il a réussi. -->
+    <string-array name="jv_outil_mots_ko" translatable="false">
+        <item>REFUSÉ</item>
+        <item>non remis</item>
+    </string-array>
+    <string-array name="jv_outil_mots_ok" translatable="false">
+        <item>remis</item>
+        <item>écrit</item>
+        <item>ajoutée</item>
+        <item>cochée</item>
+    </string-array>
+    <integer name="jv_reflexion_lignes_max">14</integer>
+</resources>

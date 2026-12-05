@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jv_connecteurs_persona_titre">Persona</string>
+    <string name="jv_connecteurs_persona_aide">Quelques mots que l’agent reçoit à chaque réveil : qui il est et ce qu’il fait. Facultatif.</string>
+    <string name="jv_connecteurs_persona_indice">Ex. Tu es claude-frontend : tu fais les écrans de Jarvis, dans ta branche seulement.</string>
+    <string name="jv_connecteurs_persona_invalide">Persona : %1$d caractères au plus.</string>
+    <string name="jv_connecteurs_persona_resume">Persona : %1$s</string>
+    <string name="jv_connecteurs_branches_indice">Préfixes de branche permis, ex. depot-frontend/ (vide = règle du site)</string>
+    <string name="jv_connecteurs_comptes_aide">Pour chaque dépôt, compte par compte : aucun accès, lecture, ses branches (lecture, plus écrire seulement sur les préfixes de branche tapés), ou écriture (tout le dépôt). La passerelle ne donne jamais plus, jamais la branche principale, et jamais .github/.</string>
+    <string name="jv_connecteurs_modifier">Modifier</string>
+    <string name="jv_connecteurs_enregistrer">Enregistrer pour %1$s (pouce)</string>
+    <string name="jv_connecteurs_modif_aide">Modification de %1$s : même adresse, même mémoire. Change les accès plus haut, puis enregistre.</string>
+    <string name="jv_connecteurs_modif_titre">Changer les accès de %1$s</string>
+    <string name="jv_connecteurs_modif_ok">%1$s mis à jour (même adresse).</string>
+</resources>

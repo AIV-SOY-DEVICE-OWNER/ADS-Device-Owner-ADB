@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Feuille « Ton avis sur cette réponse » (maquette Jaivu-avis). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/jv_feuille"
+    android:orientation="vertical"
+    android:padding="@dimen/jv_espace_5">
+
+    <TextView style="@style/jv_etat" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_avis_titre" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/jv_espace_4"
+        android:background="@drawable/jv_selecteur_cadre"
+        android:orientation="horizontal"
+        android:padding="@dimen/jv_espace_1">
+        <TextView android:id="@+id/avis_inexacte" style="@style/jv_Segment" android:text="@string/jv_avis_inexacte" />
+        <TextView android:id="@+id/avis_pas_utile" style="@style/jv_Segment" android:text="@string/jv_avis_pas_utile" />
+        <TextView android:id="@+id/avis_trop_longue" style="@style/jv_Segment" android:text="@string/jv_avis_trop_longue" />
+        <TextView android:id="@+id/avis_autre" style="@style/jv_Segment" android:text="@string/jv_avis_autre" />
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/avis_precision"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/jv_espace_4"
+        android:background="@drawable/jv_champ_chat"
+        android:gravity="top"
+        android:hint="@string/jv_avis_precision"
+        android:importantForAutofill="no"
+        android:inputType="textCapSentences|textMultiLine"
+        android:minLines="3"
+        android:padding="@dimen/jv_espace_3"
+        android:textColor="@color/jv_texte"
+        android:textColorHint="@color/jv_texte_secondaire"
+        android:textSize="16sp" />
+
+    <TextView style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_avis_note" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:gravity="end" android:orientation="horizontal">
+        <Button android:id="@+id/avis_annuler" style="@style/jv_BoutonSecondaire" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/jv_annuler" />
+        <Button android:id="@+id/avis_envoyer" style="@style/jv_BoutonPrincipal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/jv_espace_3" android:text="@string/jv_avis_garder" />
+    </LinearLayout>
+</LinearLayout>

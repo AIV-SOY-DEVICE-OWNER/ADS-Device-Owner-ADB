@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Porte locale (0.16.0) : état, réglages en clair, puis signature par l'empreinte d'Erick. Rien d'automatique. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="@dimen/jv_espace_5"
+    android:background="@drawable/jv_carte"
+    android:orientation="vertical"
+    android:padding="@dimen/jv_espace_5">
+
+    <TextView style="@style/jv_etat" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_porte_titre" />
+    <TextView android:id="@+id/porte_etat" style="@style/jv_valeur" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" />
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="@dimen/jv_espace_3">
+        <TextView android:id="@+id/porte_texte" style="@style/jv_texte_carte" android:layout_width="match_parent" android:layout_height="wrap_content" android:textIsSelectable="true" android:fontFamily="monospace" android:textSize="12sp" />
+    </ScrollView>
+
+    <TextView android:id="@+id/porte_message" style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_2" />
+    <TextView android:id="@+id/porte_entree_etat" style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_2" android:visibility="gone" />
+    <Button android:id="@+id/porte_entree" style="@style/jv_BoutonSecondaire" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_2" android:visibility="gone" />
+    <Button android:id="@+id/porte_transport" style="@style/jv_BoutonSecondaire" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_2" />
+    <Button android:id="@+id/porte_importer" style="@style/jv_BoutonSecondaire" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_2" android:text="@string/jv_porte_importer" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:gravity="end" android:orientation="horizontal">
+        <Button android:id="@+id/porte_fermer" style="@style/jv_BoutonSecondaire" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/jv_porte_fermer_fenetre" />
+        <Button android:id="@+id/porte_signer" style="@style/jv_BoutonGrave" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/jv_espace_3" android:text="@string/jv_porte_signer" />
+    </LinearLayout>
+</LinearLayout>

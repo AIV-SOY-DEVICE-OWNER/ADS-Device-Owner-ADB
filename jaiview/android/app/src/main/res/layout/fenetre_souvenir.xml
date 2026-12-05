@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fenêtre « Souvenir » : ajouter ou modifier une chose que l'assistant retient (gabarit 5.10). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="@dimen/jv_espace_5">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/jv_carte" android:orientation="vertical" android:padding="@dimen/jv_espace_5">
+        <TextView android:id="@+id/souvenir_titre" style="@style/jv_etat" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <EditText android:id="@+id/souvenir_texte" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:background="@drawable/jv_champ_chat" android:gravity="top" android:importantForAutofill="no" android:inputType="textCapSentences|textMultiLine" android:maxLength="500" android:minLines="2" android:padding="@dimen/jv_espace_3" android:textColor="@color/jv_texte" android:textSize="16sp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:gravity="end" android:orientation="horizontal">
+            <Button android:id="@+id/souvenir_annuler" style="@style/jv_BoutonSecondaire" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/jv_annuler" />
+            <Button android:id="@+id/souvenir_garder" style="@style/jv_BoutonPrincipal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/jv_espace_3" android:text="@string/jv_memoire_garder" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

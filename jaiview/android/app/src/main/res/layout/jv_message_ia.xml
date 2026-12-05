@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Réponse de l'assistant (maquettes Jaivu-chat et Jaivu-reflexion-*) : nom à gauche, ligne de
+     réflexion (anneau + étape + détail), bulle(s), puis la rangée d'actions. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/jv_espace_4"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/auteur"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:textColor="@color/jv_texte_secondaire"
+        android:textSize="12sp" />
+
+    <!-- Ligne de réflexion -->
+    <LinearLayout
+        android:id="@+id/reflexion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center_vertical"
+        android:minHeight="44dp"
+        android:orientation="horizontal">
+
+        <com.jarvis.jaiview.ui.AnneauReflexion
+            android:id="@+id/anneau"
+            android:layout_width="32dp"
+            android:layout_height="32dp" />
+
+        <TextView
+            android:id="@+id/etape"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/jv_texte_secondaire"
+            android:textSize="15sp" />
+
+        <ImageButton
+            android:id="@+id/detail"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/jv_bouton_barre"
+            android:contentDescription="@string/jv_reflexion_voir"
+            android:src="@drawable/jv_ic_chevron_bas"
+            android:tint="@color/jv_texte_secondaire"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <!-- Détail de la réflexion (déplié) -->
+    <LinearLayout
+        android:id="@+id/etapes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="21dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/bulle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:background="@drawable/jv_bulle_ia"
+        android:paddingStart="@dimen/jv_espace_4"
+        android:paddingTop="@dimen/jv_espace_3"
+        android:paddingEnd="@dimen/jv_espace_4"
+        android:paddingBottom="@dimen/jv_espace_3"
+        android:textColor="@color/jv_texte"
+        android:textIsSelectable="true"
+        android:textSize="16sp"
+        android:visibility="gone" />
+
+    <!-- Rangée d'actions sous chaque réponse -->
+    <LinearLayout
+        android:id="@+id/actions"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="-10dp"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <ImageButton android:id="@+id/action_copier" android:layout_width="44dp" android:layout_height="44dp" android:background="@drawable/jv_bouton_barre" android:contentDescription="@string/jv_action_copier" android:padding="12dp" android:scaleType="fitCenter" android:src="@drawable/jv_ic_copier" android:tint="@color/jv_texte_secondaire" />
+        <ImageButton android:id="@+id/action_partager" android:layout_width="44dp" android:layout_height="44dp" android:layout_marginStart="4dp" android:background="@drawable/jv_bouton_barre" android:contentDescription="@string/jv_action_partager" android:padding="12dp" android:scaleType="fitCenter" android:src="@drawable/jv_ic_partager" android:tint="@color/jv_texte_secondaire" />
+        <ImageButton android:id="@+id/action_ecouter" android:layout_width="44dp" android:layout_height="44dp" android:layout_marginStart="4dp" android:background="@drawable/jv_bouton_barre" android:contentDescription="@string/jv_action_ecouter" android:padding="12dp" android:scaleType="fitCenter" android:src="@drawable/jv_ic_ecouter" android:tint="@color/jv_texte_secondaire" />
+        <ImageButton android:id="@+id/action_bonne" android:layout_width="44dp" android:layout_height="44dp" android:layout_marginStart="4dp" android:background="@drawable/jv_bouton_barre" android:contentDescription="@string/jv_action_bonne" android:padding="12dp" android:scaleType="fitCenter" android:src="@drawable/jv_ic_pouce_haut" android:tint="@color/jv_texte_secondaire" />
+        <ImageButton android:id="@+id/action_mauvaise" android:layout_width="44dp" android:layout_height="44dp" android:layout_marginStart="4dp" android:background="@drawable/jv_bouton_barre" android:contentDescription="@string/jv_action_mauvaise" android:padding="12dp" android:scaleType="fitCenter" android:src="@drawable/jv_ic_pouce_bas" android:tint="@color/jv_texte_secondaire" />
+        <ImageButton android:id="@+id/action_reessayer" android:layout_width="44dp" android:layout_height="44dp" android:layout_marginStart="4dp" android:background="@drawable/jv_bouton_barre" android:contentDescription="@string/jv_action_reessayer" android:padding="12dp" android:scaleType="fitCenter" android:src="@drawable/jv_ic_reessayer" android:tint="@color/jv_texte_secondaire" />
+    </LinearLayout>
+
+    <!-- Réponse à une action : dans l'écran, jamais une bulle d'Android (design 9.7). -->
+    <TextView
+        android:id="@+id/retour_action"
+        style="@style/jv_libelle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone" />
+</LinearLayout>

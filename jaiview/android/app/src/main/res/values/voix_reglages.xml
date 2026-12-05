@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Réglages du module de voix (24 nov. 2026). Valeurs ici, jamais dans le code (règle VALEUR_ID). -->
+<resources>
+    <!-- Silence (ms) qui clôt une phrase ; l'écoute continue ensuite (session en segments, Android 13+). -->
+    <integer name="voix_silence_phrase_ms">1500</integer>
+    <!-- Échecs de suite tolérés avant d'arrêter et d'expliquer (plus de bips en boucle). -->
+    <integer name="voix_essais_max">3</integer>
+    <!-- « Rien entendu » de suite avant de mettre le micro en pause. -->
+    <integer name="voix_silences_max">4</integer>
+    <!-- Attente avant de réécouter (ms), multipliée par le nombre d'échecs de suite. -->
+    <integer name="voix_delai_ms">400</integer>
+    <!-- Paquet du service de reconnaissance embarquée, pour expliquer un micro refusé. -->
+    <string name="voix_service_paquet" translatable="false">com.google.android.as</string>
+</resources>

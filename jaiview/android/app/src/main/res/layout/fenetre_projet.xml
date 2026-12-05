@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fenêtre « Créer un nouveau projet » : le nom seulement (même gabarit que la confirmation 5.10). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="@dimen/jv_espace_5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/jv_carte"
+        android:orientation="vertical"
+        android:padding="@dimen/jv_espace_5">
+
+        <TextView style="@style/jv_etat" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_projet_creer_titre" />
+
+        <TextView style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:text="@string/jv_projet_nom" />
+
+        <EditText
+            android:id="@+id/projet_nom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/jv_espace_2"
+            android:background="@drawable/jv_champ_chat"
+            android:importantForAutofill="no"
+            android:inputType="textCapSentences"
+            android:maxLength="80"
+            android:minHeight="48dp"
+            android:paddingStart="@dimen/jv_espace_4"
+            android:paddingEnd="@dimen/jv_espace_4"
+            android:textColor="@color/jv_texte"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/projet_erreur"
+            style="@style/jv_libelle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/jv_espace_2"
+            android:text="@string/jv_projet_nom_vide"
+            android:textColor="@color/jv_grave"
+            android:visibility="gone" />
+
+        <!-- But du projet (porte seulement) : premier message, facultatif -->
+        <TextView android:id="@+id/projet_but_libelle" style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_projet_but" android:visibility="gone" />
+        <EditText
+            android:id="@+id/projet_but"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/jv_espace_2"
+            android:background="@drawable/jv_champ_chat"
+            android:importantForAutofill="no"
+            android:inputType="textCapSentences|textMultiLine"
+            android:maxLength="2000"
+            android:maxLines="4"
+            android:minHeight="48dp"
+            android:paddingStart="@dimen/jv_espace_4"
+            android:paddingEnd="@dimen/jv_espace_4"
+            android:textColor="@color/jv_texte"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <!-- Membres (projet sur la porte) : les identités de la table signée, sauf Erick -->
+        <!-- Défile si la liste est longue : les boutons du bas restent visibles (bogue du 24 nov.) -->
+        <ScrollView android:id="@+id/projet_membres_defile" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3">
+            <LinearLayout android:id="@+id/projet_membres" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone" />
+        </ScrollView>
+
+        <TextView android:id="@+id/projet_note" style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_projet_note" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:gravity="end" android:orientation="horizontal">
+            <Button android:id="@+id/projet_annuler" style="@style/jv_BoutonSecondaire" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/jv_annuler" />
+            <Button android:id="@+id/projet_creer" style="@style/jv_BoutonPrincipal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/jv_espace_3" android:text="@string/jv_projet_creer" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

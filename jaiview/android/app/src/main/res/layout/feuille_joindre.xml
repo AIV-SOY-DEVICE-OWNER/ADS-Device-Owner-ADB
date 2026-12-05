@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Feuille « Joindre » (maquette Jaivu-joindre) : Photos, Appareil photo, Fichiers, puis Annuler. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/jv_feuille"
+    android:orientation="vertical"
+    android:padding="@dimen/jv_espace_5">
+
+    <TextView style="@style/jv_etat" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/jv_espace_3" android:text="@string/jv_joindre_titre" />
+<LinearLayout
+    android:id="@+id/joindre_photos"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/jv_ligne_menu"
+    android:gravity="center_vertical"
+    android:minHeight="56dp"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/jv_espace_3"
+    android:paddingEnd="@dimen/jv_espace_3">
+    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:importantForAccessibility="no" android:src="@drawable/jv_ic_photos" android:tint="@color/jv_texte" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="@dimen/jv_espace_3" android:layout_weight="1" android:orientation="vertical">
+        <TextView style="@style/jv_texte_menu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/jv_joindre_photos" />
+        <TextView style="@style/jv_libelle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/jv_joindre_photos_detail" />
+    </LinearLayout>
+</LinearLayout>
+<LinearLayout
+    android:id="@+id/joindre_appareil"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/jv_ligne_menu"
+    android:gravity="center_vertical"
+    android:minHeight="56dp"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/jv_espace_3"
+    android:paddingEnd="@dimen/jv_espace_3">
+    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:importantForAccessibility="no" android:src="@drawable/jv_ic_appareil" android:tint="@color/jv_texte" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="@dimen/jv_espace_3" android:layout_weight="1" android:orientation="vertical">
+        <TextView style="@style/jv_texte_menu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/jv_joindre_appareil" />
+        <TextView style="@style/jv_libelle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/jv_joindre_appareil_detail" />
+    </LinearLayout>
+</LinearLayout>
+<LinearLayout
+    android:id="@+id/joindre_fichiers"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/jv_ligne_menu"
+    android:gravity="center_vertical"
+    android:minHeight="56dp"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/jv_espace_3"
+    android:paddingEnd="@dimen/jv_espace_3">
+    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:importantForAccessibility="no" android:src="@drawable/jv_ic_document" android:tint="@color/jv_texte" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="@dimen/jv_espace_3" android:layout_weight="1" android:orientation="vertical">
+        <TextView style="@style/jv_texte_menu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/jv_joindre_fichiers" />
+        <TextView style="@style/jv_libelle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/jv_joindre_fichiers_detail" />
+    </LinearLayout>
+</LinearLayout>
+    <TextView android:id="@+id/joindre_note" style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3" android:text="@string/jv_joindre_note" />
+    <Button android:id="@+id/joindre_annuler" style="@style/jv_BoutonSecondaire" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:text="@string/jv_annuler" />
+</LinearLayout>

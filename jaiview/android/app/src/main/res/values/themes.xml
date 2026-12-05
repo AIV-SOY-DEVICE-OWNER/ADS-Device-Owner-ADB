@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Thème JARVIS : tout vient du thème de base JAIVU (module jaivu-design, copié d'ADS).
+         Sombre par défaut : fixé dans JaiviewApplication. -->
+    <style name="Theme.Jaiview" parent="Theme.Jaivu" />
+</resources>

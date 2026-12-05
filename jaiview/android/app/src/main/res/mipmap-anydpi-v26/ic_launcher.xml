@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icône adaptative JARVIS / Jaivu (design 6) : un J et son point. Couches dans le module jaivu-design. -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/jv_icone_fond" />
+    <foreground android:drawable="@drawable/jv_lanceur_jaivu_avant" />
+    <monochrome android:drawable="@drawable/jv_lanceur_jaivu_mono" />
+</adaptive-icon>

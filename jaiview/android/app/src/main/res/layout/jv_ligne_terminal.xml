@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Une entrée du Terminal : l'heure, puis deux lignes (commande et description, dans l'ordre de la vue), puis le résultat. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/jv_espace_4"
+    android:orientation="vertical">
+
+    <TextView android:id="@+id/term_heure" style="@style/jv_journal" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/jv_texte_secondaire" />
+    <TextView android:id="@+id/term_premier" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/term_second" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/term_etat" style="@style/jv_journal" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/jv_texte_secondaire" />
+</LinearLayout>

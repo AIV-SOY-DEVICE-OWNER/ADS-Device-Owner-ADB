@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.18.0 : le voyant posé à droite d'une ligne du panneau (Voyant.envelopper). -->
+    <item name="jarvis_voyant_de_ligne" type="id" />
+</resources>
