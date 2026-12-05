@@ -45,7 +45,10 @@ jobs:
         with:
           gradle-version: ${{ matrix.gradle }}
       - name: Compiler
-        run: gradle -p "${{ matrix.dir }}" ":app:assembleJaivuRelease" --no-daemon --stacktrace
+        # Une 2e tentative après 60 s : Maven Central renvoie parfois 429 (trop de requêtes) aux machines de GitHub.
+        run: |
+          C='gradle -p "${{ matrix.dir }}" :app:assembleJaivuRelease --no-daemon --stacktrace'
+          eval "$C" || { echo "::warning::1re tentative ratée, nouvelle tentative dans 60 s"; sleep 60; eval "$C"; }
       - name: Fiche JSON de chaque APK
         run: |
           BT="${ANDROID_HOME}/build-tools/36.0.0"
