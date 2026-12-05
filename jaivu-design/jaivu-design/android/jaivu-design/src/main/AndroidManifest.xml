@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Apparence commune : chaque app fournit le placeholder permissionFamille (permission de signature
+     de sa série). Seules les apps de même signature peuvent envoyer ou recevoir. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries>
+        <intent><action android:name="com.jaivu.design.APPARENCE" /></intent>
+        <intent><action android:name="com.jaivu.design.LIEN_FAMILLE" /></intent>
+    </queries>
+    <application>
+        <receiver android:name="com.jaivu.design.commun.RecepteurApparence" android:exported="true"
+            android:permission="${permissionFamille}">
+            <intent-filter><action android:name="com.jaivu.design.APPARENCE" /></intent-filter>
+            <intent-filter><action android:name="com.jaivu.design.RETOUR" /></intent-filter>
+        </receiver>
+        <!-- FT51 : point d'attache de la famille (linkToDeath au lieu des « es-tu en vie ? »). -->
+        <service android:name="com.jaivu.design.commun.LienFamille" android:exported="true"
+            android:permission="${permissionFamille}">
+            <intent-filter><action android:name="com.jaivu.design.LIEN_FAMILLE" /></intent-filter>
+            <intent-filter><action android:name="${applicationId}.LIEN_FAMILLE" /></intent-filter>
+        </service>
+    </application>
+</manifest>

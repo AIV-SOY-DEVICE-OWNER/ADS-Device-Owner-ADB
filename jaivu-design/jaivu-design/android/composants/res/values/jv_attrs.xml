@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Couleur d'action choisie dans Réglages (7.4) : elle remplace `action` partout, jamais dans l'icône. -->
+<resources>
+    <attr name="jvAction" format="color" />
+    <attr name="jvSurAction" format="color" />
+
+    <style name="jv_Action_Orange">
+        <item name="jvAction">@color/jv_action</item>
+        <item name="jvSurAction">@color/jv_sur_action</item>
+    </style>
+    <style name="jv_Action_Lavande">
+        <item name="jvAction">@color/jv_action_lavande</item>
+        <item name="jvSurAction">@color/jv_sur_action</item>
+    </style>
+    <style name="jv_Action_Neutre">
+        <item name="jvAction">@color/jv_texte</item>
+        <item name="jvSurAction">@color/jv_fond</item>
+    </style>
+</resources>

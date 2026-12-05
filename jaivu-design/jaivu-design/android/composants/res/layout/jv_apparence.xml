@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bloc Apparence commun (cadre design 2026-11-23) : Sombre / Clair / Téléphone + Appliquer partout.
+     Inclus par l'écran Réglages de chaque app ; branché par Apparence.brancher(bloc). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/jv_apparence_bloc" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_3"
+        android:background="@drawable/jv_selecteur_cadre" android:baselineAligned="false" android:orientation="horizontal" android:padding="@dimen/jv_espace_1">
+        <TextView android:id="@+id/jv_app_sombre" style="@style/jv_Segment" android:maxLines="1" android:ellipsize="end" android:text="@string/jv_commun_sombre" />
+        <TextView android:id="@+id/jv_app_clair" style="@style/jv_Segment" android:maxLines="1" android:ellipsize="end" android:text="@string/jv_commun_clair" />
+        <TextView android:id="@+id/jv_app_telephone" style="@style/jv_Segment" android:maxLines="1" android:ellipsize="end" android:text="@string/jv_commun_telephone" />
+    </LinearLayout>
+    <CheckBox android:id="@+id/jv_app_partout" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp"
+        android:layout_marginTop="@dimen/jv_espace_2" android:text="@string/jv_commun_partout" android:textColor="@color/jv_texte" android:textSize="15sp" />
+    <TextView style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/jv_commun_partout_aide" />
+</LinearLayout>

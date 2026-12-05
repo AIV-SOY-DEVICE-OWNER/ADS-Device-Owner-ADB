@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Selecteur (5.7) : segment choisi, inverse. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/jv_texte" />
+    <corners android:radius="8dp" />
+</shape>

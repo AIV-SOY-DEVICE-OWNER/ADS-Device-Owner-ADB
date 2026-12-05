@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Styles de texte JAIVU (section 3.2). Base commune aux 4 apps.
+     Notes de mise en oeuvre (a redire dans le compte rendu) :
+       - graisse 700 = textStyle bold ; graisse 600 = fontFamily sans-serif-medium (le plus proche a minSdk 26) ;
+         graisse 400 = normal.
+       - android:lineHeight s'applique a partir d'Android 9 (API 28) ; sur 26-27 l'interligne reste celui par defaut.
+       - Deux tailles des maquettes sans jeton nomme ici : jv_texte_menu (15/20) et jv_texte_carte (14/20). -->
+<resources>
+    <style name="jv_affichage">
+        <item name="android:textSize">28sp</item>
+        <item name="android:lineHeight">34sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/jv_texte</item>
+    </style>
+    <style name="jv_titre_ecran">
+        <item name="android:textSize">22sp</item>
+        <item name="android:lineHeight">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/jv_texte</item>
+    </style>
+    <style name="jv_etat">
+        <item name="android:textSize">17sp</item>
+        <item name="android:lineHeight">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/jv_texte</item>
+    </style>
+    <style name="jv_titre_section">
+        <item name="android:textSize">13sp</item>
+        <item name="android:lineHeight">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textColor">@color/jv_info</item>
+    </style>
+    <style name="jv_corps">
+        <item name="android:textSize">16sp</item>
+        <item name="android:lineHeight">24sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/jv_texte</item>
+    </style>
+    <style name="jv_libelle">
+        <item name="android:textSize">13sp</item>
+        <item name="android:lineHeight">18sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/jv_texte_secondaire</item>
+    </style>
+    <style name="jv_bouton">
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineHeight">20sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/jv_texte</item>
+    </style>
+    <style name="jv_valeur">
+        <item name="android:tag">jv_chasse_fixe</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineHeight">20sp</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textColor">@color/jv_texte</item>
+    </style>
+    <style name="jv_journal">
+        <item name="android:tag">jv_chasse_fixe</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:lineHeight">18sp</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textColor">@color/jv_texte</item>
+    </style>
+    <style name="jv_texte_menu">
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineHeight">20sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/jv_texte</item>
+    </style>
+    <style name="jv_texte_carte">
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineHeight">20sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/jv_texte</item>
+    </style>
+</resources>
