@@ -1,0 +1,21 @@
+# Jamais versionné : clés, secrets, binaires, caches, données
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+local.properties
+keystore.properties
+*.db
+*.sqlite
+*.sqlite3
+*.apk
+*.aab
+build/
+.gradle/
+.cxx/
+.idea/
+captures/

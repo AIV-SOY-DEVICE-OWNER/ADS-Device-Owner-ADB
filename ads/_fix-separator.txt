@@ -1,0 +1,4 @@
+Ce fichier est un marqueur vidé de son contenu : il ne contient aucun code et n'entre dans
+aucune compilation (extension .txt). Il a été créé pendant la seconde passe comme brouillon de
+correctif, puis abandonné. Il peut être supprimé sans conséquence ; il est listé comme tel dans
+LISEZMOI.md § 7.
