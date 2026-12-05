@@ -1,0 +1,550 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<issues format="6" by="lint 8.13.0" type="baseline" client="gradle" dependencies="false" name="AGP (8.13.0)" variant="all" version="8.13.0">
+
+    <issue
+        id="MissingPermission"
+        message="Missing permissions required by BiometricPrompt.authenticate: android.permission.USE_BIOMETRIC"
+        errorLine1="        BiometricPrompt.Builder(this).setTitle(getString(titre))"
+        errorLine2="        ^">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/NavigateurActivity.kt"
+            line="830"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 29 (current min is 26): `android.app.role.RoleManager#ROLE_BROWSER`"
+        errorLine1="        val defaut = try { getSystemService(RoleManager::class.java)?.isRoleHeld(RoleManager.ROLE_BROWSER) == true } catch (_: Exception) { false }"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/ReglagesActivity.kt"
+            line="60"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Class requires API level 29 (current min is 26): `android.app.role.RoleManager`"
+        errorLine1="        val defaut = try { getSystemService(RoleManager::class.java)?.isRoleHeld(RoleManager.ROLE_BROWSER) == true } catch (_: Exception) { false }"
+        errorLine2="                                            ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/ReglagesActivity.kt"
+            line="60"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="OldTargetApi"
+        message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details."
+        errorLine1="        targetSdk = 36"
+        errorLine2="        ~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="56"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="WrongThread"
+        message="Method setMessageDelegate must be called from the UI thread, currently inferred thread is any thread"
+        errorLine1="                ext.setMessageDelegate(fond, &quot;jaiview&quot;)"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/Moteur.kt"
+            line="224"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="AndroidGradlePluginVersion"
+        message="A newer version of Gradle than 8.13 is available: 8.14.8"
+        errorLine1="distributionUrl=https\://services.gradle.org/distributions/gradle-8.13-bin.zip"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="$HOME/work/Jarvis/Jarvis/navigateur/android/gradle/wrapper/gradle-wrapper.properties"
+            line="6"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.core:core-ktx than 1.17.0 is available: 1.19.1"
+        errorLine1="    implementation(&quot;androidx.core:core-ktx:1.17.0&quot;)"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="99"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.appcompat:appcompat than 1.7.1 is available: 1.8.0"
+        errorLine1="    implementation(&quot;androidx.appcompat:appcompat:1.7.1&quot;)"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="100"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.activity:activity-ktx than 1.11.0 is available: 1.13.0"
+        errorLine1="    implementation(&quot;androidx.activity:activity-ktx:1.11.0&quot;)"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="101"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="NewerVersionAvailable"
+        message="A newer version of org.jsoup:jsoup than 1.21.2 is available: 1.24.1"
+        errorLine1="    implementation(&quot;org.jsoup:jsoup:1.21.2&quot;)"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="104"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="UseCompatLoadingForDrawables"
+        message="Use `AppCompatResources.getDrawable()`"
+        errorLine1="        val d = getDrawable(icone)!!.mutate().apply { setBounds(0, 0, t, t) }"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/NavigateurActivity.kt"
+            line="660"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`"
+        errorLine1="                        android:layout_marginStart=&quot;@dimen/jv_espace_2&quot; android:drawableStart=&quot;@drawable/jv_nav_ic_bouclier&quot; android:drawablePadding=&quot;@dimen/jv_espace_1&quot;"
+        errorLine2="                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/activity_navigateur.xml"
+            line="97"
+            column="73"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableTopCompat` instead of `android:drawableTop`"
+        errorLine1="                    &lt;TextView android:id=&quot;@+id/action_mode&quot; style=&quot;@style/jvNavAction&quot; android:drawableTop=&quot;@drawable/jv_nav_ic_cadenas&quot; android:text=&quot;@string/jv_action_mode&quot; />"
+        errorLine2="                                                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/activity_navigateur.xml"
+            line="107"
+            column="88"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableTopCompat` instead of `android:drawableTop`"
+        errorLine1="                    &lt;TextView android:id=&quot;@+id/action_tuer&quot; style=&quot;@style/jvNavAction&quot; android:drawableTop=&quot;@drawable/jv_nav_ic_tuer&quot; android:text=&quot;@string/jv_action_tuer&quot; />"
+        errorLine2="                                                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/activity_navigateur.xml"
+            line="108"
+            column="88"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableTopCompat` instead of `android:drawableTop`"
+        errorLine1="                    &lt;TextView android:id=&quot;@+id/action_purger&quot; style=&quot;@style/jvNavAction&quot; android:drawableTop=&quot;@drawable/jv_nav_ic_purger&quot; android:text=&quot;@string/jv_action_purger&quot; />"
+        errorLine2="                                                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/activity_navigateur.xml"
+            line="109"
+            column="90"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;tracker&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;jv_nav_bilan&quot;>Cleaned version · %1$d tracker(s) removed · %2$d script(s) off · design: %3$d item(s) copied into the page · %4$d not loaded&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="8"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;site&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;jv_bilan_interactif&quot;>Interactive · %1$d site script(s) · %2$d tracker(s) · %3$d unknown domain(s) · %4$d request(s) blocked&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="29"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;site&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;jv_bilan_brut&quot;>Raw · %1$d site script(s) · %2$d tracker(s) · %3$d unknown domain(s) · %4$d blocked&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="30"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;entries&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;jv_reg_journal&quot;>Audit log kept on the phone: %1$d entries&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="87"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;tabs&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;jv_onglets_plein&quot;>%1$d tabs already open: close one first.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="120"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="ChromeOsAbiSupport"
+        message="Missing x86_64 ABI support for ChromeOS"
+        errorLine1="        ndk { abiFilters += listOf(&quot;arm64-v8a&quot;) } // le téléphone d&apos;Erick ; GeckoView est lourd"
+        errorLine2="                            ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="62"
+            column="29"/>
+    </issue>
+
+    <issue
+        id="DataExtractionRules"
+        message="The attribute `android:allowBackup` is deprecated from Android 12 and higher and may be removed in future versions. Consider adding the attribute `android:dataExtractionRules` specifying an `@xml` resource which configures cloud backups and device transfers on Android 12 and higher."
+        errorLine1="    &lt;application android:label=&quot;@string/app_nom&quot; android:theme=&quot;@style/Theme.Jaivu&quot; android:name=&quot;.JaiViewApp&quot; android:allowBackup=&quot;false&quot; android:icon=&quot;@mipmap/ic_launcher&quot;"
+        errorLine2="                                                                                                                                    ~~~~~">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="20"
+            column="133"/>
+    </issue>
+
+    <issue
+        id="Recycle"
+        message="This `Cursor` should be freed up after use with `#close()`"
+        errorLine1="        readableDatabase.rawQuery(&quot;SELECT id, donnee, quand FROM entrees WHERE genre=? ORDER BY quand DESC LIMIT ?&quot;, arrayOf(genre, max.toString())).use { c ->"
+        errorLine2="                         ~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/Coffre.kt"
+            line="76"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="Recycle"
+        message="This `Cursor` should be freed up after use with `#close()`"
+        errorLine1="        readableDatabase.rawQuery(&quot;SELECT 1 FROM entrees WHERE genre=? AND cle=?&quot;, arrayOf(genre, IdSite.empreinte(&quot;$genre:$cleClaire&quot;))).use { it.moveToFirst() }"
+        errorLine2="                         ~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/Coffre.kt"
+            line="83"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="This folder configuration (`v26`) is unnecessary; `minSdkVersion` is 26. Merge all the resources in this folder into `mipmap-anydpi`.">
+        <location
+            file="src/main/res/mipmap-anydpi-v26"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `Moteur` which has field `appEtat` pointing to `Context`); this is a memory leak"
+        errorLine1="/**"
+        errorLine2="^">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/Moteur.kt"
+            line="13"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields; this is a memory leak"
+        errorLine1="    /** Pour EtatNav (NV1) depuis les délégués de la session. */"
+        errorLine2="    ^">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/Moteur.kt"
+            line="27"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="MergeRootFrame"
+        message="This `&lt;FrameLayout>` can be replaced with a `&lt;merge>` tag"
+        errorLine1="&lt;FrameLayout xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;"
+        errorLine2="^">
+        <location
+            file="src/main/res/layout/activity_navigateur.xml"
+            line="6"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@color/jv_fond` with a theme that also paints a background (inferred theme is `@style/Theme.Jaivu`)"
+        errorLine1="    android:layout_width=&quot;match_parent&quot; android:layout_height=&quot;match_parent&quot; android:background=&quot;@color/jv_fond&quot;>"
+        errorLine2="                                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/activity_reglages.xml"
+            line="4"
+            column="78"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.drawable.jv_nav_ic_aller` appears to be unused"
+        errorLine1="&lt;vector xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot; android:width=&quot;24dp&quot; android:height=&quot;24dp&quot; android:viewportWidth=&quot;24&quot; android:viewportHeight=&quot;24&quot;>"
+        errorLine2="^">
+        <location
+            file="src/main/res/drawable/jv_nav_ic_aller.xml"
+            line="3"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_nav_menu` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_nav_menu&quot;>Open…&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="5"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_panneau` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_panneau&quot;>Panel&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="33"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_panneau_aide` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_panneau_aide&quot;>Everything is encrypted and stays on this phone.&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="34"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_nav_aller` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_nav_aller&quot;>Go&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="57"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_navigation_surveillee` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_navigation_surveillee&quot;>Monitored browsing&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="69"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        if (s.isEmpty()) { p.edit().putString(CLE, AUCUNE).apply(); return &quot;&quot; }"
+        errorLine2="                           ~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/Accueil.kt"
+            line="32"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        p.edit().putString(CLE, a).apply()"
+        errorLine2="        ~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/Accueil.kt"
+            line="34"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().remove(CLE).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/Accueil.kt"
+            line="40"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `String.toUri` instead?"
+        errorLine1="        return try { Uri.parse(a).host?.takeIf { it.contains(&apos;.&apos;) }?.let { a } } catch (_: Exception) { null }"
+        errorLine2="                     ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/Accueil.kt"
+            line="47"
+            column="22"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="                p.edit().putString(&quot;boot&quot;, boot).putLong(&quot;seq&quot;, seq).apply()"
+        errorLine2="                ~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/EtatNav.kt"
+            line="57"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `String.toUri` instead?"
+        errorLine1="        val u = try { android.net.Uri.parse(s.url) } catch (_: Exception) { return null }"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/Moteur.kt"
+            line="234"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension property `View.isVisible` instead?"
+        errorLine1="        findViewById&lt;View>(R.id.details).setOnClickListener { bandeau.visibility = if (bandeau.visibility == View.VISIBLE) View.GONE else View.VISIBLE }"
+        errorLine2="                                                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/NavigateurActivity.kt"
+            line="158"
+            column="88"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension property `View.isVisible` instead?"
+        errorLine1="        findViewById&lt;View>(R.id.details).setOnClickListener { bandeau.visibility = if (bandeau.visibility == View.VISIBLE) View.GONE else View.VISIBLE }"
+        errorLine2="                                                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/NavigateurActivity.kt"
+            line="158"
+            column="88"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension property `View.isVisible` instead?"
+        errorLine1="                    sourceDefile.visibility == View.VISIBLE -> basculerSource(false)"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/NavigateurActivity.kt"
+            line="175"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `String.toUri` instead?"
+        errorLine1="        return try { Uri.parse(a).host?.takeIf { it.contains(&apos;.&apos;) }?.let { a } } catch (_: Exception) { null }"
+        errorLine2="                     ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/NavigateurActivity.kt"
+            line="276"
+            column="22"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="            if (a != null) prefs().edit().putString(&quot;mode_&quot; + IdSite.de(this, Nettoyeur.domaineDe(a)), nouveau.code).apply()"
+        errorLine2="                           ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/NavigateurActivity.kt"
+            line="299"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension property `View.isVisible` instead?"
+        errorLine1="        pm.menu.add(0, 1, 0, if (sourceDefile.visibility == View.VISIBLE) getString(R.string.jv_nav_page) else getString(R.string.jv_nav_source))"
+        errorLine2="                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/NavigateurActivity.kt"
+            line="600"
+            column="34"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `String.toUri` instead?"
+        errorLine1="        val vue = Intent(Intent.ACTION_VIEW, Uri.parse(m.courante ?: &quot;https://example.org&quot;)).addCategory(Intent.CATEGORY_BROWSABLE)"
+        errorLine2="                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/NavigateurActivity.kt"
+            line="601"
+            column="46"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `String.toUri` instead?"
+        errorLine1="                    startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(a)).setPackage(ri.activityInfo.packageName).addCategory(Intent.CATEGORY_BROWSABLE))"
+        errorLine2="                                                             ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/NavigateurActivity.kt"
+            line="613"
+            column="62"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="                prefs().edit().putBoolean(&quot;barre_bas&quot;, !bas).apply(); appliquerBarre(); remplirPanneau()"
+        errorLine2="                ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/nav/jaiview/NavigateurActivity.kt"
+            line="769"
+            column="17"/>
+    </issue>
+
+</issues>

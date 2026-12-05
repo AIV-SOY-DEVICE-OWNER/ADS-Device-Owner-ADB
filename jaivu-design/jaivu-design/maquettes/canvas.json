@@ -1,0 +1,1234 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-15T16:24:50Z"
+ },
+ "title": "JAIVU — Les 4 écrans d'accueil",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [
+  {
+   "id": "base",
+   "name": "Accueil, panneau, réglages"
+  },
+  {
+   "id": "tableaux",
+   "name": "Journal et tableaux"
+  },
+  {
+   "id": "permissions",
+   "name": "Permissions, Dossier sécurisé"
+  },
+  {
+   "id": "aiv-flux",
+   "name": "AIV : flux, preuves et traqueurs"
+  },
+  {
+   "id": "alertes",
+   "name": "Quand ça va mal"
+  },
+  {
+   "id": "jaivu-chat",
+   "name": "Jaivu : conversation et voix"
+  },
+  {
+   "id": "jaivu-anomalies",
+   "name": "Jaivu : anomalies et forfait"
+  },
+  {
+   "id": "ouverture",
+   "name": "Première ouverture"
+  }
+ ],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 940,
+   "title": "AIV · sombre"
+  },
+  "ADS-sombre.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 1080,
+   "title": "ADS · sombre"
+  },
+  "Jaivu-sombre.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Jaivu · sombre"
+  },
+  "Navigateur-sombre.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Navigateur · sombre"
+  },
+  "AIV-clair.dc.html": {
+   "x": 0,
+   "y": 1460,
+   "w": 390,
+   "h": 940,
+   "title": "AIV · clair"
+  },
+  "ADS-clair.dc.html": {
+   "x": 470,
+   "y": 1460,
+   "w": 390,
+   "h": 1080,
+   "title": "ADS · clair"
+  },
+  "Jaivu-clair.dc.html": {
+   "x": 940,
+   "y": 1460,
+   "w": 390,
+   "h": 844,
+   "title": "Jaivu · clair"
+  },
+  "Navigateur-clair.dc.html": {
+   "x": 1410,
+   "y": 1460,
+   "w": 390,
+   "h": 844,
+   "title": "Navigateur · clair"
+  },
+  "Panneau-AIV-sombre.dc.html": {
+   "x": 1960,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Panneau AIV · sombre"
+  },
+  "Panneau-ADS-sombre.dc.html": {
+   "x": 2430,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Panneau ADS · sombre"
+  },
+  "Panneau-Jaivu-sombre.dc.html": {
+   "x": 2900,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Panneau Jaivu · sombre"
+  },
+  "Panneau-Navigateur-sombre.dc.html": {
+   "x": 3370,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Panneau Navigateur · sombre"
+  },
+  "Panneau-AIV-clair.dc.html": {
+   "x": 1960,
+   "y": 1460,
+   "w": 390,
+   "h": 844,
+   "title": "Panneau AIV · clair"
+  },
+  "Panneau-ADS-clair.dc.html": {
+   "x": 2430,
+   "y": 1460,
+   "w": 390,
+   "h": 844,
+   "title": "Panneau ADS · clair"
+  },
+  "Panneau-Jaivu-clair.dc.html": {
+   "x": 2900,
+   "y": 1460,
+   "w": 390,
+   "h": 844,
+   "title": "Panneau Jaivu · clair"
+  },
+  "Panneau-Navigateur-clair.dc.html": {
+   "x": 3370,
+   "y": 1460,
+   "w": 390,
+   "h": 844,
+   "title": "Panneau Navigateur · clair"
+  },
+  "Reglages-AIV-sombre.dc.html": {
+   "x": 3920,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Réglages AIV · sombre"
+  },
+  "Reglages-ADS-sombre.dc.html": {
+   "x": 4390,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Réglages ADS · sombre"
+  },
+  "Reglages-Jaivu-sombre.dc.html": {
+   "x": 4860,
+   "y": 0,
+   "w": 390,
+   "h": 1040,
+   "title": "Réglages Jaivu · sombre"
+  },
+  "Reglages-Navigateur-sombre.dc.html": {
+   "x": 5330,
+   "y": 0,
+   "w": 390,
+   "h": 1060,
+   "title": "Réglages Navigateur · sombre"
+  },
+  "Reglages-AIV-clair.dc.html": {
+   "x": 3920,
+   "y": 1460,
+   "w": 390,
+   "h": 844,
+   "title": "Réglages AIV · clair"
+  },
+  "Reglages-ADS-clair.dc.html": {
+   "x": 4390,
+   "y": 1460,
+   "w": 390,
+   "h": 844,
+   "title": "Réglages ADS · clair"
+  },
+  "Reglages-Jaivu-clair.dc.html": {
+   "x": 4860,
+   "y": 1460,
+   "w": 390,
+   "h": 1040,
+   "title": "Réglages Jaivu · clair"
+  },
+  "Reglages-Navigateur-clair.dc.html": {
+   "x": 5330,
+   "y": 1460,
+   "w": 390,
+   "h": 1060,
+   "title": "Réglages Navigateur · clair"
+  },
+  "Journal-AIV-sombre.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Journal AIV · sombre",
+   "page": "tableaux"
+  },
+  "Journal-AIV-elargi-sombre.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Journal AIV, colonne élargie · sombre",
+   "page": "tableaux"
+  },
+  "Journal-AIV-clair.dc.html": {
+   "x": 0,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "Journal AIV · clair",
+   "page": "tableaux"
+  },
+  "Journal-AIV-elargi-clair.dc.html": {
+   "x": 470,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "Journal AIV, colonne élargie · clair",
+   "page": "tableaux"
+  },
+  "Journal-AIV-vide-sombre.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Tableau vide · sombre",
+   "page": "tableaux"
+  },
+  "Journal-AIV-chargement-sombre.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Tableau en lecture · sombre",
+   "page": "tableaux"
+  },
+  "Journal-AIV-erreur-sombre.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Lecture impossible · sombre",
+   "page": "tableaux"
+  },
+  "Detail-evenement-sombre.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Détail d'un événement · sombre",
+   "page": "tableaux"
+  },
+  "Filtre-journal-sombre.dc.html": {
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Filtrer le journal · sombre",
+   "page": "tableaux"
+  },
+  "Journal-AIV-vide-clair.dc.html": {
+   "x": 940,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "Tableau vide · clair",
+   "page": "tableaux"
+  },
+  "Journal-AIV-chargement-clair.dc.html": {
+   "x": 1410,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "Tableau en lecture · clair",
+   "page": "tableaux"
+  },
+  "Journal-AIV-erreur-clair.dc.html": {
+   "x": 1880,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "Lecture impossible · clair",
+   "page": "tableaux"
+  },
+  "Detail-evenement-clair.dc.html": {
+   "x": 2350,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "Détail d'un événement · clair",
+   "page": "tableaux"
+  },
+  "Filtre-journal-clair.dc.html": {
+   "x": 2820,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "Filtrer le journal · clair",
+   "page": "tableaux"
+  },
+  "Alerte-AIV-sombre.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 1000,
+   "title": "AIV, tunnel absent · sombre",
+   "page": "alertes"
+  },
+  "Alerte-ADS-sombre.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 1080,
+   "title": "ADS, une app ne répond plus · sombre",
+   "page": "alertes"
+  },
+  "Alerte-Jaivu-sombre.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Jaivu, hors ligne · sombre",
+   "page": "alertes"
+  },
+  "Alerte-Navigateur-sombre.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Navigateur, page hostile · sombre",
+   "page": "alertes"
+  },
+  "Confirmation-sombre.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Confirmation avant de couper · sombre",
+   "page": "alertes"
+  },
+  "Notifications-sombre.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 700,
+   "title": "Notifications et mise à jour · sombre",
+   "page": "alertes"
+  },
+  "Alerte-AIV-clair.dc.html": {
+   "x": 0,
+   "y": 1400,
+   "w": 390,
+   "h": 1000,
+   "title": "AIV, tunnel absent · clair",
+   "page": "alertes"
+  },
+  "Alerte-ADS-clair.dc.html": {
+   "x": 470,
+   "y": 1400,
+   "w": 390,
+   "h": 1080,
+   "title": "ADS, une app ne répond plus · clair",
+   "page": "alertes"
+  },
+  "Alerte-Jaivu-clair.dc.html": {
+   "x": 940,
+   "y": 1400,
+   "w": 390,
+   "h": 844,
+   "title": "Jaivu, hors ligne · clair",
+   "page": "alertes"
+  },
+  "Alerte-Navigateur-clair.dc.html": {
+   "x": 1410,
+   "y": 1400,
+   "w": 390,
+   "h": 844,
+   "title": "Navigateur, page hostile · clair",
+   "page": "alertes"
+  },
+  "Confirmation-clair.dc.html": {
+   "x": 1880,
+   "y": 1400,
+   "w": 390,
+   "h": 844,
+   "title": "Confirmation avant de couper · clair",
+   "page": "alertes"
+  },
+  "Notifications-clair.dc.html": {
+   "x": 2350,
+   "y": 1400,
+   "w": 390,
+   "h": 700,
+   "title": "Notifications et mise à jour · clair",
+   "page": "alertes"
+  },
+  "Ouverture-etapes-sombre.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Les étapes · sombre",
+   "page": "ouverture"
+  },
+  "Ouverture-QR-sombre.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "QR de mise en service · sombre",
+   "page": "ouverture"
+  },
+  "Ouverture-jeton-sombre.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Jeton d'achat · sombre",
+   "page": "ouverture"
+  },
+  "Ouverture-permissions-sombre.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Les permissions · sombre",
+   "page": "ouverture"
+  },
+  "Ouverture-etapes-clair.dc.html": {
+   "x": 0,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "Les étapes · clair",
+   "page": "ouverture"
+  },
+  "Ouverture-QR-clair.dc.html": {
+   "x": 470,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "QR de mise en service · clair",
+   "page": "ouverture"
+  },
+  "Ouverture-jeton-clair.dc.html": {
+   "x": 940,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "Jeton d'achat · clair",
+   "page": "ouverture"
+  },
+  "Ouverture-permissions-clair.dc.html": {
+   "x": 1410,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "Les permissions · clair",
+   "page": "ouverture"
+  },
+  "Permissions-accueil-sombre.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 960,
+   "title": "Permissions, l'entrée · sombre",
+   "page": "permissions"
+  },
+  "Permissions-recherche-sombre.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Chercher une application · sombre",
+   "page": "permissions"
+  },
+  "Dossier-fiche-sombre.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 1040,
+   "title": "Fiche du Dossier sécurisé · sombre",
+   "page": "permissions"
+  },
+  "Dossier-capacites-sombre.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 1200,
+   "title": "En mots simples · sombre",
+   "page": "permissions"
+  },
+  "Dossier-tableau-sombre.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Les 84 permissions · sombre",
+   "page": "permissions"
+  },
+  "Dossier-detail-sombre.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Détail d'une permission · sombre",
+   "page": "permissions"
+  },
+  "Permissions-maintien-sombre.dc.html": {
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 900,
+   "title": "Maintien automatique · sombre",
+   "page": "permissions"
+  },
+  "Permissions-accueil-clair.dc.html": {
+   "x": 0,
+   "y": 1500,
+   "w": 390,
+   "h": 960,
+   "title": "Permissions, l'entrée · clair",
+   "page": "permissions"
+  },
+  "Permissions-recherche-clair.dc.html": {
+   "x": 470,
+   "y": 1500,
+   "w": 390,
+   "h": 844,
+   "title": "Chercher une application · clair",
+   "page": "permissions"
+  },
+  "Dossier-fiche-clair.dc.html": {
+   "x": 940,
+   "y": 1500,
+   "w": 390,
+   "h": 1040,
+   "title": "Fiche du Dossier sécurisé · clair",
+   "page": "permissions"
+  },
+  "Dossier-capacites-clair.dc.html": {
+   "x": 1410,
+   "y": 1500,
+   "w": 390,
+   "h": 1200,
+   "title": "En mots simples · clair",
+   "page": "permissions"
+  },
+  "Dossier-tableau-clair.dc.html": {
+   "x": 1880,
+   "y": 1500,
+   "w": 390,
+   "h": 844,
+   "title": "Les 84 permissions · clair",
+   "page": "permissions"
+  },
+  "Dossier-detail-clair.dc.html": {
+   "x": 2350,
+   "y": 1500,
+   "w": 390,
+   "h": 844,
+   "title": "Détail d'une permission · clair",
+   "page": "permissions"
+  },
+  "Permissions-maintien-clair.dc.html": {
+   "x": 2820,
+   "y": 1500,
+   "w": 390,
+   "h": 900,
+   "title": "Maintien automatique · clair",
+   "page": "permissions"
+  },
+  "Jaivu-anomalies-sombre.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 960,
+   "title": "Onglet Anomalies · sombre",
+   "page": "jaivu-anomalies"
+  },
+  "Jaivu-anomalie-conversation-sombre.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 1200,
+   "title": "Conversation ouverte par Jaivu · sombre",
+   "page": "jaivu-anomalies"
+  },
+  "Jaivu-forfait-sombre.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 1260,
+   "title": "Forfait d'IA · sombre",
+   "page": "jaivu-anomalies"
+  },
+  "Jaivu-anomalies-clair.dc.html": {
+   "x": 0,
+   "y": 1560,
+   "w": 390,
+   "h": 960,
+   "title": "Onglet Anomalies · clair",
+   "page": "jaivu-anomalies"
+  },
+  "Jaivu-anomalie-conversation-clair.dc.html": {
+   "x": 470,
+   "y": 1560,
+   "w": 390,
+   "h": 1200,
+   "title": "Conversation ouverte par Jaivu · clair",
+   "page": "jaivu-anomalies"
+  },
+  "Jaivu-forfait-clair.dc.html": {
+   "x": 940,
+   "y": 1560,
+   "w": 390,
+   "h": 1260,
+   "title": "Forfait d'IA · clair",
+   "page": "jaivu-anomalies"
+  },
+  "Jaivu-chat-sombre.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Conversation · sombre",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-dictee-sombre.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Dictée en cours · sombre",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-voix-ecoute-sombre.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Mode voix, Jaivu écoute · sombre",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-voix-parle-sombre.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Mode voix, Jaivu parle · sombre",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-chat-clair.dc.html": {
+   "x": 0,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "Conversation · clair",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-dictee-clair.dc.html": {
+   "x": 470,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "Dictée en cours · clair",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-voix-ecoute-clair.dc.html": {
+   "x": 940,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "Mode voix, Jaivu écoute · clair",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-voix-parle-clair.dc.html": {
+   "x": 1410,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "Mode voix, Jaivu parle · clair",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-joindre-sombre.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Joindre une photo ou un fichier · sombre",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-joindre-clair.dc.html": {
+   "x": 1880,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "Joindre une photo ou un fichier · clair",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-avis-sombre.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Ton avis sur une réponse · sombre",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-avis-clair.dc.html": {
+   "x": 2350,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "Ton avis sur une réponse · clair",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-reflexion-replie-sombre.dc.html": {
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Réflexion en cours · sombre",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-reflexion-replie-clair.dc.html": {
+   "x": 2820,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "Réflexion en cours · clair",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-reflexion-deplie-sombre.dc.html": {
+   "x": 3290,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Réflexion, détail déplié · sombre",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-reflexion-deplie-clair.dc.html": {
+   "x": 3290,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "Réflexion, détail déplié · clair",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-reflexion-fin-sombre.dc.html": {
+   "x": 3760,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Réflexion terminée · sombre",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-reflexion-fin-clair.dc.html": {
+   "x": 3760,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "Réflexion terminée · clair",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-reflexion-anneau-sombre.dc.html": {
+   "x": 4230,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "L'anneau, image par image · sombre",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-reflexion-anneau-clair.dc.html": {
+   "x": 4230,
+   "y": 1160,
+   "w": 390,
+   "h": 844,
+   "title": "L'anneau, image par image · clair",
+   "page": "jaivu-chat"
+  },
+  "Jaivu-anomalie-clics-sombre.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 1260,
+   "title": "Clics que tu n'as pas faits · sombre",
+   "page": "jaivu-anomalies"
+  },
+  "Jaivu-anomalie-clics-clair.dc.html": {
+   "x": 1410,
+   "y": 1560,
+   "w": 390,
+   "h": 1260,
+   "title": "Clics que tu n'as pas faits · clair",
+   "page": "jaivu-anomalies"
+  },
+  "AIV-flux-sombre.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 1700,
+   "title": "Flux · sombre",
+   "page": "aiv-flux"
+  },
+  "AIV-flux-historique-sombre.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 1120,
+   "title": "Historique d'un flux · sombre",
+   "page": "aiv-flux"
+  },
+  "AIV-flux-preuve-sombre.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 3200,
+   "title": "Preuve du flux · sombre",
+   "page": "aiv-flux"
+  },
+  "AIV-flux-json-sombre.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 1320,
+   "title": "Données brutes (JSON) · sombre",
+   "page": "aiv-flux"
+  },
+  "AIV-traqueurs-sombre.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 900,
+   "title": "Traqueurs · Exodus · sombre",
+   "page": "aiv-flux"
+  },
+  "AIV-applications-sombre.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 2000,
+   "title": "Applications : catégories et niveaux · sombre",
+   "page": "aiv-flux"
+  },
+  "AIV-reglages-android-sombre.dc.html": {
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Avant Réglages Android · sombre",
+   "page": "aiv-flux"
+  },
+  "AIV-flux-clair.dc.html": {
+   "x": 0,
+   "y": 3600,
+   "w": 390,
+   "h": 1700,
+   "title": "Flux · clair",
+   "page": "aiv-flux"
+  },
+  "AIV-flux-historique-clair.dc.html": {
+   "x": 470,
+   "y": 3600,
+   "w": 390,
+   "h": 1120,
+   "title": "Historique d'un flux · clair",
+   "page": "aiv-flux"
+  },
+  "AIV-flux-preuve-clair.dc.html": {
+   "x": 940,
+   "y": 3600,
+   "w": 390,
+   "h": 3200,
+   "title": "Preuve du flux · clair",
+   "page": "aiv-flux"
+  },
+  "AIV-flux-json-clair.dc.html": {
+   "x": 1410,
+   "y": 3600,
+   "w": 390,
+   "h": 1320,
+   "title": "Données brutes (JSON) · clair",
+   "page": "aiv-flux"
+  },
+  "AIV-traqueurs-clair.dc.html": {
+   "x": 1880,
+   "y": 3600,
+   "w": 390,
+   "h": 900,
+   "title": "Traqueurs · Exodus · clair",
+   "page": "aiv-flux"
+  },
+  "AIV-applications-clair.dc.html": {
+   "x": 2350,
+   "y": 3600,
+   "w": 390,
+   "h": 2000,
+   "title": "Applications : catégories et niveaux · clair",
+   "page": "aiv-flux"
+  },
+  "AIV-reglages-android-clair.dc.html": {
+   "x": 2820,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "Avant Réglages Android · clair",
+   "page": "aiv-flux"
+  },
+  "AIV-app-grade-sombre.dc.html": {
+   "x": 3290,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Pourquoi ce niveau · sombre",
+   "page": "aiv-flux"
+  },
+  "AIV-app-grade-clair.dc.html": {
+   "x": 3290,
+   "y": 3600,
+   "w": 390,
+   "h": 844,
+   "title": "Pourquoi ce niveau · clair",
+   "page": "aiv-flux"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "ADS-sombre.dc.html",
+  "Jaivu-sombre.dc.html",
+  "Navigateur-sombre.dc.html",
+  "AIV-clair.dc.html",
+  "ADS-clair.dc.html",
+  "Jaivu-clair.dc.html",
+  "Navigateur-clair.dc.html",
+  "Panneau-AIV-sombre.dc.html",
+  "Panneau-ADS-sombre.dc.html",
+  "Panneau-Jaivu-sombre.dc.html",
+  "Panneau-Navigateur-sombre.dc.html",
+  "Panneau-AIV-clair.dc.html",
+  "Panneau-ADS-clair.dc.html",
+  "Panneau-Jaivu-clair.dc.html",
+  "Panneau-Navigateur-clair.dc.html",
+  "Reglages-AIV-sombre.dc.html",
+  "Reglages-ADS-sombre.dc.html",
+  "Reglages-Jaivu-sombre.dc.html",
+  "Reglages-Navigateur-sombre.dc.html",
+  "Reglages-AIV-clair.dc.html",
+  "Reglages-ADS-clair.dc.html",
+  "Reglages-Jaivu-clair.dc.html",
+  "Reglages-Navigateur-clair.dc.html",
+  "Journal-AIV-sombre.dc.html",
+  "Journal-AIV-elargi-sombre.dc.html",
+  "Journal-AIV-clair.dc.html",
+  "Journal-AIV-elargi-clair.dc.html",
+  "Journal-AIV-vide-sombre.dc.html",
+  "Journal-AIV-chargement-sombre.dc.html",
+  "Journal-AIV-erreur-sombre.dc.html",
+  "Detail-evenement-sombre.dc.html",
+  "Filtre-journal-sombre.dc.html",
+  "Journal-AIV-vide-clair.dc.html",
+  "Journal-AIV-chargement-clair.dc.html",
+  "Journal-AIV-erreur-clair.dc.html",
+  "Detail-evenement-clair.dc.html",
+  "Filtre-journal-clair.dc.html",
+  "Permissions-accueil-sombre.dc.html",
+  "Permissions-recherche-sombre.dc.html",
+  "Dossier-fiche-sombre.dc.html",
+  "Dossier-capacites-sombre.dc.html",
+  "Dossier-tableau-sombre.dc.html",
+  "Dossier-detail-sombre.dc.html",
+  "Permissions-maintien-sombre.dc.html",
+  "Permissions-accueil-clair.dc.html",
+  "Permissions-recherche-clair.dc.html",
+  "Dossier-fiche-clair.dc.html",
+  "Dossier-capacites-clair.dc.html",
+  "Dossier-tableau-clair.dc.html",
+  "Dossier-detail-clair.dc.html",
+  "Permissions-maintien-clair.dc.html",
+  "Alerte-AIV-sombre.dc.html",
+  "Alerte-ADS-sombre.dc.html",
+  "Alerte-Jaivu-sombre.dc.html",
+  "Alerte-Navigateur-sombre.dc.html",
+  "Confirmation-sombre.dc.html",
+  "Notifications-sombre.dc.html",
+  "Alerte-AIV-clair.dc.html",
+  "Alerte-ADS-clair.dc.html",
+  "Alerte-Jaivu-clair.dc.html",
+  "Alerte-Navigateur-clair.dc.html",
+  "Confirmation-clair.dc.html",
+  "Notifications-clair.dc.html",
+  "Jaivu-chat-sombre.dc.html",
+  "Jaivu-dictee-sombre.dc.html",
+  "Jaivu-voix-ecoute-sombre.dc.html",
+  "Jaivu-voix-parle-sombre.dc.html",
+  "Jaivu-chat-clair.dc.html",
+  "Jaivu-dictee-clair.dc.html",
+  "Jaivu-voix-ecoute-clair.dc.html",
+  "Jaivu-voix-parle-clair.dc.html",
+  "Jaivu-joindre-sombre.dc.html",
+  "Jaivu-joindre-clair.dc.html",
+  "Jaivu-avis-sombre.dc.html",
+  "Jaivu-avis-clair.dc.html",
+  "Jaivu-reflexion-replie-sombre.dc.html",
+  "Jaivu-reflexion-replie-clair.dc.html",
+  "Jaivu-reflexion-deplie-sombre.dc.html",
+  "Jaivu-reflexion-deplie-clair.dc.html",
+  "Jaivu-reflexion-fin-sombre.dc.html",
+  "Jaivu-reflexion-fin-clair.dc.html",
+  "Jaivu-reflexion-anneau-sombre.dc.html",
+  "Jaivu-reflexion-anneau-clair.dc.html",
+  "Jaivu-anomalies-sombre.dc.html",
+  "Jaivu-anomalie-conversation-sombre.dc.html",
+  "Jaivu-forfait-sombre.dc.html",
+  "Jaivu-anomalie-clics-sombre.dc.html",
+  "Jaivu-anomalies-clair.dc.html",
+  "Jaivu-anomalie-conversation-clair.dc.html",
+  "Jaivu-forfait-clair.dc.html",
+  "Jaivu-anomalie-clics-clair.dc.html",
+  "Ouverture-etapes-sombre.dc.html",
+  "Ouverture-QR-sombre.dc.html",
+  "Ouverture-jeton-sombre.dc.html",
+  "Ouverture-permissions-sombre.dc.html",
+  "Ouverture-etapes-clair.dc.html",
+  "Ouverture-QR-clair.dc.html",
+  "Ouverture-jeton-clair.dc.html",
+  "Ouverture-permissions-clair.dc.html",
+  "AIV-flux-sombre.dc.html",
+  "AIV-flux-historique-sombre.dc.html",
+  "AIV-flux-preuve-sombre.dc.html",
+  "AIV-flux-json-sombre.dc.html",
+  "AIV-traqueurs-sombre.dc.html",
+  "AIV-applications-sombre.dc.html",
+  "AIV-reglages-android-sombre.dc.html",
+  "AIV-flux-clair.dc.html",
+  "AIV-flux-historique-clair.dc.html",
+  "AIV-flux-preuve-clair.dc.html",
+  "AIV-flux-json-clair.dc.html",
+  "AIV-traqueurs-clair.dc.html",
+  "AIV-applications-clair.dc.html",
+  "AIV-reglages-android-clair.dc.html",
+  "AIV-app-grade-sombre.dc.html",
+  "AIV-app-grade-clair.dc.html"
+ ],
+ "notes": {
+  "titre-sombre": {
+   "x": 0,
+   "y": -240,
+   "text": "Accueil · sombre",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "titre-clair": {
+   "x": 0,
+   "y": 1220,
+   "text": "Accueil · clair",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "titre-panneau-sombre": {
+   "x": 1960,
+   "y": -240,
+   "text": "Panneau latéral · sombre",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "titre-panneau-clair": {
+   "x": 1960,
+   "y": 1220,
+   "text": "Panneau latéral · clair",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "titre-reglages-sombre": {
+   "x": 3920,
+   "y": -240,
+   "text": "Réglages · sombre",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "titre-reglages-clair": {
+   "x": 3920,
+   "y": 1220,
+   "text": "Réglages · clair",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "titre-tableaux-sombre": {
+   "x": 0,
+   "y": -240,
+   "text": "Journal et tableaux · sombre",
+   "kind": "title1",
+   "maxW": 3210,
+   "page": "tableaux"
+  },
+  "titre-tableaux-clair": {
+   "x": 0,
+   "y": 920,
+   "text": "Journal et tableaux · clair",
+   "kind": "title1",
+   "maxW": 3210,
+   "page": "tableaux"
+  },
+  "titre-alertes-sombre": {
+   "x": 0,
+   "y": -240,
+   "text": "Quand ça va mal · sombre",
+   "kind": "title1",
+   "maxW": 2740,
+   "page": "alertes"
+  },
+  "titre-alertes-clair": {
+   "x": 0,
+   "y": 1160,
+   "text": "Quand ça va mal · clair",
+   "kind": "title1",
+   "maxW": 2740,
+   "page": "alertes"
+  },
+  "titre-ouverture-sombre": {
+   "x": 0,
+   "y": -240,
+   "text": "Première ouverture · sombre",
+   "kind": "title1",
+   "maxW": 1800,
+   "page": "ouverture"
+  },
+  "titre-ouverture-clair": {
+   "x": 0,
+   "y": 920,
+   "text": "Première ouverture · clair",
+   "kind": "title1",
+   "maxW": 1800,
+   "page": "ouverture"
+  },
+  "titre-permissions-sombre": {
+   "x": 0,
+   "y": -240,
+   "text": "Permissions et Dossier sécurisé · sombre",
+   "kind": "title1",
+   "maxW": 3210,
+   "page": "permissions"
+  },
+  "titre-permissions-clair": {
+   "x": 0,
+   "y": 1260,
+   "text": "Permissions et Dossier sécurisé · clair",
+   "kind": "title1",
+   "maxW": 3210,
+   "page": "permissions"
+  },
+  "titre-jano-sombre": {
+   "x": 0,
+   "y": -240,
+   "text": "Jaivu : anomalies et forfait · sombre",
+   "kind": "title1",
+   "maxW": 1800,
+   "page": "jaivu-anomalies"
+  },
+  "titre-jano-clair": {
+   "x": 0,
+   "y": 1320,
+   "text": "Jaivu : anomalies et forfait · clair",
+   "kind": "title1",
+   "maxW": 1800,
+   "page": "jaivu-anomalies"
+  },
+  "titre-jchat-sombre": {
+   "x": 0,
+   "y": -240,
+   "text": "Jaivu : conversation et voix · sombre",
+   "kind": "title1",
+   "maxW": 4620,
+   "page": "jaivu-chat"
+  },
+  "titre-jchat-clair": {
+   "x": 0,
+   "y": 920,
+   "text": "Jaivu : conversation et voix · clair",
+   "kind": "title1",
+   "maxW": 4620,
+   "page": "jaivu-chat"
+  },
+  "titre-aivflux-sombre": {
+   "x": 0,
+   "y": -240,
+   "text": "AIV : flux, preuves et traqueurs · sombre",
+   "kind": "title1",
+   "maxW": 3210,
+   "page": "aiv-flux"
+  },
+  "titre-aivflux-clair": {
+   "x": 0,
+   "y": 3360,
+   "text": "AIV : flux, preuves et traqueurs · clair",
+   "kind": "title1",
+   "maxW": 3210,
+   "page": "aiv-flux"
+  }
+ },
+ "designSystems": [
+  {
+   "title": "JAIVU",
+   "namespace": "jaivu",
+   "artifact": "https://claude.ai/artifact/3tdoTCTD2sgj76BPe73gyH",
+   "version": "1794764067-fd47",
+   "copiedAt": "2026-11-15T17:34:35Z"
+  }
+ ]
+}

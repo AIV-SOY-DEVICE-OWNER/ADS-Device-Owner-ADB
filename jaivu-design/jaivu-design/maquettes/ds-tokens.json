@@ -1,0 +1,407 @@
+{
+ "name": "JAIVU",
+ "version": 1,
+ "color": {
+  "themes": [
+   {
+    "id": "sombre",
+    "name": "Sombre"
+   },
+   {
+    "id": "clair",
+    "name": "Clair"
+   }
+  ],
+  "tokens": [
+   {
+    "name": "fond",
+    "value": {
+     "sombre": "#0B1220",
+     "clair": "#F2F6FB"
+    },
+    "usage": "Fond de chaque écran, dans les 4 apps et sur le site."
+   },
+   {
+    "name": "fond-profond",
+    "value": {
+     "sombre": "#070C16",
+     "clair": "#E6EDF6"
+    },
+    "usage": "Barre du haut, bandeaux neutres, zone de journal. Un cran plus creux que fond."
+   },
+   {
+    "name": "surface",
+    "value": {
+     "sombre": "#131C2E",
+     "clair": "#FFFFFF"
+    },
+    "usage": "Fond des cartes, des champs et des bulles de l'assistant."
+   },
+   {
+    "name": "bordure",
+    "value": {
+     "sombre": "#22304A",
+     "clair": "#CFD9E6"
+    },
+    "usage": "Contour décoratif des cartes et séparateurs, 1px. Ne porte aucun sens : ne jamais s'y fier pour un état."
+   },
+   {
+    "name": "bordure-controle",
+    "value": {
+     "sombre": "#5F7397",
+     "clair": "#6F8098"
+    },
+    "usage": "Contour des champs, du bouton secondaire et du sélecteur. Tient 3:1 sur fond et sur surface."
+   },
+   {
+    "name": "texte",
+    "value": {
+     "sombre": "#E7EDF7",
+     "clair": "#0F1B2D"
+    },
+    "usage": "Texte principal, sur fond, fond-profond, surface et bulle-utilisateur."
+   },
+   {
+    "name": "texte-secondaire",
+    "value": {
+     "sombre": "#9AA9C2",
+     "clair": "#4D5D75"
+    },
+    "usage": "Libellés, aides, heures, sur fond, fond-profond et surface."
+   },
+   {
+    "name": "action",
+    "value": {
+     "sombre": "#FB923C",
+     "clair": "#FB923C"
+    },
+    "usage": "Fond du bouton principal : l'orange de l'anneau. Une seule action orange par écran. Jamais en texte."
+   },
+   {
+    "name": "sur-action",
+    "value": {
+     "sombre": "#0B1220",
+     "clair": "#0B1220"
+    },
+    "usage": "Texte et pictogramme posés sur action. Jamais de blanc sur l'orange."
+   },
+   {
+    "name": "action-texte",
+    "value": {
+     "sombre": "#FB923C",
+     "clair": "#B8440B"
+    },
+    "usage": "L'orange quand il sert de texte ou de lien, sur fond et surface."
+   },
+   {
+    "name": "info",
+    "value": {
+     "sombre": "#22D3EE",
+     "clair": "#0B6E87"
+    },
+    "usage": "Titres de section, liens, texte du bouton secondaire, sur fond, fond-profond et surface."
+   },
+   {
+    "name": "focus",
+    "value": {
+     "sombre": "{info}",
+     "clair": "{info}"
+    },
+    "usage": "Anneau de focus clavier : trait plein de 2px, décalé de 2px."
+   },
+   {
+    "name": "ok",
+    "value": {
+     "sombre": "#34D399",
+     "clair": "#04724F"
+    },
+    "usage": "État normal : « Rien à signaler », « Collecte active », « Jaivu connecté ». Texte sur fond, surface et ok-fond. Toujours avec un mot et une forme."
+   },
+   {
+    "name": "ok-fond",
+    "value": {
+     "sombre": "#0E2A25",
+     "clair": "#DDF2E8"
+    },
+    "usage": "Fond du bandeau de verdict ok."
+   },
+   {
+    "name": "attention",
+    "value": {
+     "sombre": "#FBBF24",
+     "clair": "#9A5B00"
+    },
+    "usage": "État à surveiller : « À surveiller », tunnel absent. Texte sur fond, surface et attention-fond. Proche de action en mode sombre : toujours avec un mot et une forme."
+   },
+   {
+    "name": "attention-fond",
+    "value": {
+     "sombre": "#2B240F",
+     "clair": "#FAEFD6"
+    },
+    "usage": "Fond du bandeau de verdict attention."
+   },
+   {
+    "name": "grave",
+    "value": {
+     "sombre": "#F87171",
+     "clair": "#B4232C"
+    },
+    "usage": "État grave : « Page douteuse », refus, erreur, bouton destructif. Texte sur fond, surface et grave-fond. Vert et rouge ne se distinguent pas par la teinte seule : toujours avec un mot et une forme."
+   },
+   {
+    "name": "grave-fond",
+    "value": {
+     "sombre": "#32181D",
+     "clair": "#FAE3E3"
+    },
+    "usage": "Fond du bandeau de verdict grave."
+   },
+   {
+    "name": "hostile",
+    "value": {
+     "sombre": "#B91C1C",
+     "clair": "#B91C1C"
+    },
+    "usage": "Fond plein réservé au verdict « Page hostile ». Le seul aplat rouge du système."
+   },
+   {
+    "name": "sur-hostile",
+    "value": {
+     "sombre": "#FFFFFF",
+     "clair": "#FFFFFF"
+    },
+    "usage": "Texte et pictogramme posés sur hostile."
+   },
+   {
+    "name": "bulle-utilisateur",
+    "value": {
+     "sombre": "#1C2C47",
+     "clair": "#E3ECF7"
+    },
+    "usage": "Fond de la bulle de l'utilisateur dans la conversation."
+   },
+   {
+    "name": "selection",
+    "value": {
+     "sombre": "#335487",
+     "clair": "#C4DBF5"
+    },
+    "usage": "Fond de l'élément choisi dans un menu ou une liste, posé sur surface : plus pâle que le panneau en mode sombre, plus bleu en mode clair. Porte du texte en texte et un pictogramme en info."
+   },
+   {
+    "name": "voile",
+    "value": {
+     "sombre": "#070C1699",
+     "clair": "#070C1699"
+    },
+    "usage": "Voile posé sur l'écran derrière le panneau latéral, une fenêtre ou une feuille. Identique dans les deux modes."
+   },
+   {
+    "name": "icone-fond",
+    "value": {
+     "sombre": "#0B1220",
+     "clair": "#0B1220"
+    },
+    "usage": "Fond des 4 icônes d'app. Identique dans les deux modes."
+   },
+   {
+    "name": "icone-anneau",
+    "value": {
+     "sombre": "#FB923C",
+     "clair": "#FB923C"
+    },
+    "usage": "Anneau néon des 4 icônes. Identique dans les deux modes."
+   },
+   {
+    "name": "icone-glyphe",
+    "value": {
+     "sombre": "#E7EDF7",
+     "clair": "#E7EDF7"
+    },
+    "usage": "Dessin central des icônes. Identique dans les deux modes."
+   },
+   {
+    "name": "icone-accent",
+    "value": {
+     "sombre": "#22D3EE",
+     "clair": "#22D3EE"
+    },
+    "usage": "Unique accent cyan de chaque icône. Identique dans les deux modes."
+   }
+  ]
+ },
+ "type": {
+  "fonts": [],
+  "families": {
+   "sans": "system-ui, Roboto, sans-serif",
+   "mono": "ui-monospace, \"Roboto Mono\", monospace"
+  },
+  "groups": [
+   {
+    "name": "Titres",
+    "family": "sans",
+    "styles": [
+     {
+      "name": "affichage",
+      "fontSize": "28px",
+      "lineHeight": "34px",
+      "fontWeight": 700,
+      "sample": "ADS",
+      "usage": "Nom de l'app en tête de l'écran d'accueil."
+     },
+     {
+      "name": "titre-ecran",
+      "fontSize": "22px",
+      "lineHeight": "28px",
+      "fontWeight": 700,
+      "sample": "État profond du téléphone",
+      "usage": "Titre d'un écran."
+     },
+     {
+      "name": "etat",
+      "fontSize": "17px",
+      "lineHeight": "24px",
+      "fontWeight": 700,
+      "sample": "Collecte active, tunnel établi.",
+      "usage": "La phrase d'état principale d'un écran."
+     },
+     {
+      "name": "titre-section",
+      "fontSize": "13px",
+      "lineHeight": "18px",
+      "fontWeight": 700,
+      "letterSpacing": "0.08em",
+      "sample": "RAPPORTS AU CLOUD",
+      "usage": "Titre d'une carte ou d'une section, en capitales, couleur info."
+     }
+    ]
+   },
+   {
+    "name": "Texte",
+    "family": "sans",
+    "styles": [
+     {
+      "name": "corps",
+      "fontSize": "16px",
+      "lineHeight": "24px",
+      "fontWeight": 400,
+      "sample": "Parle ou écris : Jaivu s'occupe du reste.",
+      "usage": "Texte courant, bulles de conversation."
+     },
+     {
+      "name": "libelle",
+      "fontSize": "13px",
+      "lineHeight": "18px",
+      "fontWeight": 400,
+      "sample": "Dernier accusé reçu",
+      "usage": "Libellé d'une valeur, aide sous un champ, couleur texte-secondaire."
+     },
+     {
+      "name": "bouton",
+      "fontSize": "15px",
+      "lineHeight": "20px",
+      "fontWeight": 600,
+      "sample": "Établir le tunnel",
+      "usage": "Texte de tous les boutons."
+     }
+    ]
+   },
+   {
+    "name": "Technique",
+    "family": "mono",
+    "styles": [
+     {
+      "name": "valeur",
+      "fontSize": "14px",
+      "lineHeight": "20px",
+      "fontWeight": 400,
+      "sample": "2026-11-15 10:55:02.417",
+      "usage": "Toute valeur technique : heure, identifiant, empreinte, jeton, adresse."
+     },
+     {
+      "name": "journal",
+      "fontSize": "12px",
+      "lineHeight": "18px",
+      "fontWeight": 400,
+      "sample": "10:55:02.417  com.jaivu.aiv  tunnel établi",
+      "usage": "Lignes de journal."
+     }
+    ]
+   }
+  ]
+ },
+ "spacing": {
+  "tokens": [
+   {
+    "name": "espace-1",
+    "value": "4px",
+    "usage": "Écart entre un pictogramme et son texte dans une pastille."
+   },
+   {
+    "name": "espace-2",
+    "value": "8px",
+    "usage": "Écart entre un pictogramme et un texte, entre deux boutons voisins."
+   },
+   {
+    "name": "espace-3",
+    "value": "12px",
+    "usage": "Écart entre les lignes d'une carte, entre deux cartes."
+   },
+   {
+    "name": "espace-4",
+    "value": "16px",
+    "usage": "Marge intérieure des cartes et des bandeaux."
+   },
+   {
+    "name": "espace-5",
+    "value": "20px",
+    "usage": "Marge gauche et droite de chaque écran."
+   },
+   {
+    "name": "espace-6",
+    "value": "24px",
+    "usage": "Écart entre deux sections d'un écran."
+   },
+   {
+    "name": "espace-8",
+    "value": "32px",
+    "usage": "Respiration au-dessus d'un titre d'écran, entre grands blocs du site."
+   },
+   {
+    "name": "hauteur-controle",
+    "value": "48px",
+    "usage": "Hauteur minimale de tout ce qui se touche : boutons, champs, lignes cliquables."
+   },
+   {
+    "name": "hauteur-barre",
+    "value": "56px",
+    "usage": "Hauteur de la barre du haut."
+   }
+  ]
+ },
+ "radius": {
+  "tokens": [
+   {
+    "name": "rayon-carte",
+    "value": "12px",
+    "usage": "Cartes et bandeaux."
+   },
+   {
+    "name": "rayon-controle",
+    "value": "12px",
+    "usage": "Boutons, champs, sélecteur."
+   },
+   {
+    "name": "rayon-bulle",
+    "value": "14px",
+    "usage": "Bulles de conversation."
+   },
+   {
+    "name": "rayon-pastille",
+    "value": "999px",
+    "usage": "Pastilles d'état."
+   }
+  ]
+ }
+}

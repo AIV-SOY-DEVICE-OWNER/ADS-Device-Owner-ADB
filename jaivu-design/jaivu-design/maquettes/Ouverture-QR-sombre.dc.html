@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Première ouverture — QR de mise en service, mode sombre</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#22D3EE}a:hover{color:#E7EDF7}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; display: flex; flex-direction: column; overflow: hidden; background: #0B1220; color: #E7EDF7; font-family: system-ui, Roboto, sans-serif">
+<header style="display: flex; align-items: center; gap: 12px; min-height: 57px; box-sizing: border-box; padding: 0 16px 0 4px; background: #070C16; border-bottom: 1px solid #22304A; flex: none">
+<button type="button" aria-label="Retour" style="width: 48px; height: 48px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 12px; background: transparent; color: #E7EDF7; flex: none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M15 5l-7 7 7 7"></path></svg></button>
+<div style="display: flex; flex-direction: column; flex-grow: 1; min-width: 0">
+<span style="font-size: 17px; line-height: 24px; font-weight: 700; color: #E7EDF7">Mise en service</span>
+<span style="font-size: 13px; line-height: 18px; color: #9AA9C2">ADS</span>
+</div>
+<span style="display: inline-flex; align-items: center; gap: 8px; min-height: 28px; box-sizing: border-box; padding: 0 12px; border-radius: 999px; border: 1px solid #22304A; background: #131C2E; color: #E7EDF7; font-size: 13px; line-height: 18px; white-space: nowrap; flex: none">Étape 1 sur 4</span>
+</header>
+<main style="flex-grow: 1; min-height: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; padding: 16px 20px 24px">
+<section style="display: flex; flex-direction: column; gap: 12px; padding: 16px; background: #131C2E; border: 1px solid #22304A; border-radius: 12px">
+<div role="img" aria-label="Emplacement du QR de mise en service" style="width: 280px; height: 280px; align-self: center; box-sizing: border-box; display: grid; place-items: center; border: 1px dashed #5F7397; border-radius: 12px; background: #0B1220; color: #9AA9C2; font-size: 13px; line-height: 18px; text-align: center">QR de mise en service</div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 12px; padding: 16px; background: #131C2E; border: 1px solid #22304A; border-radius: 12px">
+<h2 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #22D3EE">Avant de scanner</h2>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: #E7EDF7">[Texte « Avant de scanner » de l'app actuelle]</p>
+</section>
+<section style="display: flex; flex-direction: column; gap: 12px; padding: 16px; background: #131C2E; border: 1px solid #22304A; border-radius: 12px">
+<h2 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #22D3EE">Détails techniques</h2>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px"><span style="font-size: 13px; line-height: 18px; color: #9AA9C2">Composant d'administration</span><span style="font-family: ui-monospace, 'Roboto Mono', monospace; font-size: 14px; line-height: 20px; color: #E7EDF7; text-align: right">[…]</span></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px"><span style="font-size: 13px; line-height: 18px; color: #9AA9C2">Empreinte de signature</span><span style="font-family: ui-monospace, 'Roboto Mono', monospace; font-size: 14px; line-height: 20px; color: #E7EDF7; text-align: right">[…]</span></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px"><span style="font-size: 13px; line-height: 18px; color: #9AA9C2">Adresse de l'APK</span><span style="font-family: ui-monospace, 'Roboto Mono', monospace; font-size: 14px; line-height: 20px; color: #E7EDF7; text-align: right">[…]</span></div>
+<button type="button" style="min-height: 48px; box-sizing: border-box; padding: 0 20px; border-radius: 12px; font-family: inherit; font-size: 15px; line-height: 20px; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid #5F7397; background: transparent; color: #22D3EE">Copier le contenu du QR</button>
+</section>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

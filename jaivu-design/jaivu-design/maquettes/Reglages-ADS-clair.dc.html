@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>ADS — réglages, mode clair</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#0B6E87}a:hover{color:#0F1B2D}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; display: flex; flex-direction: column; overflow: hidden; background: #F2F6FB; color: #0F1B2D; font-family: system-ui, Roboto, sans-serif">
+<header style="display: flex; align-items: center; gap: 12px; min-height: 57px; box-sizing: border-box; padding: 0 16px 0 4px; background: #E6EDF6; border-bottom: 1px solid #CFD9E6; flex: none">
+<button type="button" aria-label="Retour" style="width: 48px; height: 48px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 12px; background: transparent; color: #0F1B2D; flex: none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M15 5l-7 7 7 7"></path></svg></button>
+<div style="display: flex; flex-direction: column; flex-grow: 1; min-width: 0">
+<span style="font-size: 17px; line-height: 24px; font-weight: 700; color: #0F1B2D">Réglages</span>
+<span style="font-size: 13px; line-height: 18px; color: #4D5D75">ADS</span>
+</div>
+<span style="display: inline-flex; align-items: center; gap: 8px; min-height: 28px; box-sizing: border-box; padding: 0 12px; border-radius: 999px; border: 1px solid #CFD9E6; background: #FFFFFF; color: #0F1B2D; font-size: 13px; line-height: 18px; white-space: nowrap; flex: none"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true" style="flex: none"><circle cx="5" cy="5" r="5" fill="#04724F"></circle></svg>Connecté</span>
+</header>
+<main style="flex-grow: 1; min-height: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; padding: 16px 20px 24px">
+<section style="display: flex; flex-direction: column; gap: 12px; padding: 16px; background: #FFFFFF; border: 1px solid #CFD9E6; border-radius: 12px">
+<h2 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #0B6E87">Apparence</h2>
+<div role="group" aria-label="Apparence" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; padding: 4px; background: #E6EDF6; border: 1px solid #6F8098; border-radius: 12px">
+<button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 8px; border: 0; border-radius: 8px; background: transparent; color: #4D5D75; font-family: inherit; font-size: 15px; line-height: 20px; font-weight: 600">Sombre</button>
+<button type="button" aria-pressed="true" style="min-height: 44px; padding: 0 8px; border: 0; border-radius: 8px; background: #0F1B2D; color: #F2F6FB; font-family: inherit; font-size: 15px; line-height: 20px; font-weight: 600">Clair</button>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 18px; color: #4D5D75">L'icône garde ses couleurs dans les deux modes.</p>
+</section>
+<section style="display: flex; flex-direction: column; gap: 12px; padding: 16px; background: #FFFFFF; border: 1px solid #CFD9E6; border-radius: 12px">
+<h2 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #0B6E87">Niveau de détail</h2>
+<div role="group" aria-label="Niveau de détail" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; padding: 4px; background: #E6EDF6; border: 1px solid #6F8098; border-radius: 12px">
+<button type="button" aria-pressed="true" style="min-height: 44px; padding: 0 8px; border: 0; border-radius: 8px; background: #0F1B2D; color: #F2F6FB; font-family: inherit; font-size: 15px; line-height: 20px; font-weight: 600">Utilisateur</button>
+<button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 8px; border: 0; border-radius: 8px; background: transparent; color: #4D5D75; font-family: inherit; font-size: 15px; line-height: 20px; font-weight: 600">TI</button>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 18px; color: #4D5D75">La vue TI montre les termes techniques.</p>
+</section>
+<section style="display: flex; flex-direction: column; gap: 12px; padding: 16px; background: #FFFFFF; border: 1px solid #CFD9E6; border-radius: 12px">
+<h2 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #0B6E87">Personnaliser</h2>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 13px; line-height: 18px; color: #4D5D75">Taille du texte</span>
+<div role="group" aria-label="Taille du texte" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 4px; background: #E6EDF6; border: 1px solid #6F8098; border-radius: 12px">
+<button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 8px; border: 0; border-radius: 8px; background: transparent; color: #4D5D75; font-family: inherit; font-size: 15px; line-height: 20px; font-weight: 600">Petit</button>
+<button type="button" aria-pressed="true" style="min-height: 44px; padding: 0 8px; border: 0; border-radius: 8px; background: #0F1B2D; color: #F2F6FB; font-family: inherit; font-size: 15px; line-height: 20px; font-weight: 600">Normal</button>
+<button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 8px; border: 0; border-radius: 8px; background: transparent; color: #4D5D75; font-family: inherit; font-size: 15px; line-height: 20px; font-weight: 600">Grand</button>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 13px; line-height: 18px; color: #4D5D75">Couleur d'action</span>
+<div role="group" aria-label="Couleur d'action" style="display: flex; gap: 16px; padding: 4px">
+<button type="button" aria-label="Orange" aria-pressed="true" style="width: 44px; height: 44px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 999px; flex: none; background: #FB923C; color: #0B1220; outline: 2px solid #0F1B2D; outline-offset: 2px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5 9-10"></path></svg></button>
+<button type="button" aria-label="Lavande" aria-pressed="false" style="width: 44px; height: 44px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 999px; flex: none; background: #A78BFA"></button>
+<button type="button" aria-label="Neutre" aria-pressed="false" style="width: 44px; height: 44px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 999px; flex: none; background: #0F1B2D"></button>
+</div>
+</div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 12px; padding: 16px; background: #FFFFFF; border: 1px solid #CFD9E6; border-radius: 12px">
+<h2 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #0B6E87">À propos</h2>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px"><span style="font-size: 13px; line-height: 18px; color: #4D5D75">App</span><span style="font-family: ui-monospace, 'Roboto Mono', monospace; font-size: 14px; line-height: 20px; color: #0F1B2D; text-align: right">ADS</span></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px"><span style="font-size: 13px; line-height: 18px; color: #4D5D75">Version</span><span style="font-family: ui-monospace, 'Roboto Mono', monospace; font-size: 14px; line-height: 20px; color: #0F1B2D; text-align: right">[n° de version]</span></div>
+</section>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
