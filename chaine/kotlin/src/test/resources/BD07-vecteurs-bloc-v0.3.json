@@ -1,0 +1,40 @@
+{
+ "_note": "Vecteurs D'ESSAI de l'annexe P3 v0.3 (bloc + entrée). Clés tirées de graines publiques : elles ne protègent rien. Le Kotlin doit redonner bloc_hex et entree à l'octet près.",
+ "graines": {
+  "signature-telephone": "906004a30141f938198e14b6d9ce692066754bb712270e007b7f5bceabd7e7d9",
+  "cle-puce-aes": "ffcd40314acff1d5f247a8d2a6b3ced4478cb195e15052dba29fa7a115b4f887",
+  "reprise": "41b83d061bbfa6c54ae46313801fb6dee58e65821dda1225998fe321cb2ca445",
+  "secours": "b4c88db577b2bb29c144be576171bb8920858764733d477dc91c9de372c7b3e4",
+  "ephemere-reprise": "e54c122ce3ff97e53f3534fafc841836869edc98cdf70b2f3476cb4e78319b8c",
+  "ephemere-secours": "52bdf152fff10669f6ac298a2ef7ce015927856869812d2c5c77d6efb2299fde"
+ },
+ "alea": "SHA-256(b'aiv-vecteur-essai-alea-' + n)[:k], n = 1, 2, … dans l'ordre : clé de bloc (32), nonce puce, nonce reprise, nonce secours, nonce du bloc (12)",
+ "entete": {
+  "v": 1,
+  "tel": "adc1cc7e76f91f5daa9a4b44e64fcaaf",
+  "seq_bloc": 0,
+  "prem_seq": 0,
+  "dern_seq": 4,
+  "nb": 5,
+  "boot_id": "abababababababababababababababab",
+  "mono_debut": 1000,
+  "mono_fin": 1004,
+  "utc_indicatif": 1800000000,
+  "prec": "0000000000000000000000000000000000000000000000000000000000000000"
+ },
+ "evenements": [
+  "{\"hote\":\"exemple.org\",\"mono\":1000,\"paquet\":\"com.exemple.app\",\"seq\":0,\"type\":\"flux_ouvert\"}",
+  "{\"hote\":\"exemple.org\",\"mono\":1001,\"paquet\":\"com.exemple.app\",\"seq\":1,\"type\":\"flux_ouvert\"}",
+  "{\"hote\":\"exemple.org\",\"mono\":1002,\"paquet\":\"com.exemple.app\",\"seq\":2,\"type\":\"flux_ouvert\"}",
+  "{\"hote\":\"exemple.org\",\"mono\":1003,\"paquet\":\"com.exemple.app\",\"seq\":3,\"type\":\"flux_ouvert\"}",
+  "{\"hote\":\"exemple.org\",\"mono\":1004,\"paquet\":\"com.exemple.app\",\"seq\":4,\"type\":\"flux_ouvert\"}"
+ ],
+ "conclusions": [
+  "{\"detail_h\":\"ac35082f1812a07b525d20b45367a8e6\",\"moteur\":\"aiv-moteur-1.0\",\"niveau\":3,\"regle\":7,\"seq\":2}"
+ ],
+ "rac_ev": "a7134040b98fb03471dd9b2919a51e1b869fdb30dc724d17721e83281eacec50",
+ "bloc_sha256": "31346a94857e3dfc40ba938993ee43fdb4dfcdd5f09564d6f8b96c607c0b15be",
+ "bloc_taille": 1216,
+ "bloc_hex": "6169762d626c6f632d76310a003d7b227365715f626c6f63223a302c2274656c223a226164633163633765373666393166356461613961346234346536346663616166222c2276223a317d0301003c079cf9cf3c2748b25e294e30a85b2eb9b1f43806a4f2e5d9842d5938eb97ef9daa51c43c0a2e91e52f9b8b59c52f5959f35ef0fe2e95d47e499227f602005ce3c85f250c8a9ba9d99d42bf5230a528ba106da7d398ffe905263d1046ee5c654654ff40802e864c07965055e26addcc12e2c555ae75a7139151b97e0e31e6cfdfbcd66dffb6c280ac97211a777b36d48c47577d5865d6bc19a205c703005c3d7c0455fcecbeb0c08114f4b7a12f32fe58e8d13a9d19807a4801e92ae0f14016581ec509bd2d7e6aa0b430de6a0efede11340ae1f4d574057280c8f34805b0ee46273ec942f756316ee5ff0f436933060cf456dd0462342eaaa93f029ea52db87363c88873c43327450187886af93d6eb3671f53851925e90ba9a760cc24ee9a04ea039844b53432e8e33975a98b8a91ef3d39f7de596f2972ac6c650cc2128555403929467ca0dadf39a023c80441ab61b2c59f8fe80ce525932b9e48d9f3aee941f98b7c49cf5bacb8d7ed196367cf42837e635e2ad77fef0ba6c2f9d2fb8ef39862b6d90fadfb9c4998ee058348bdb4d10b1184b4c8e482547db5069fcc9bae997e841f619f8a7683fc0b23601d6754751dc94e8e5de9493a59578949eb4605900fef0f023f766f3308f10877328e1a210efbf1ea7e8b3d7754e483422aff842d31501c9184f32fec7d3684612bee435359c8d08e73cfc384f1492245b41c08d53436c657dea2e8ffc3d056a2b5f4dfc65cf5e6f0fea1de48bcaa9430c2fd40a34801ce79e7052dc4c7c3d63f410e71e9c4f3f266c1457043c975d8625e1d12e39b81d997e2fa4117be3f62e99905809472f1a12b744254897102b37b9be84a68ccfe1152ab0b224cf185d436d07294327d38401f94d79d241b9d8c8950fd377a1e92a085c27ec83d9e556fcc31c460ba3f8e1c2064d2ce78e5a66263a79b25e1f0fdbdce1569853116510cb636d62fabdae9a9f3900861755872ae53043b100958a642f30c0ede09ad6b65c5238df0195aa7fd0269d8d86d94fb769dfad844b0d1ba5eb278b4fba49dbefdb6802487ce19ee0b318186c7f8dcedaca8533934833c4a33e5808f126446226f0e43e367183ea31a1e378d331ac624a5d45a2065b40551f75896ab816deb40858134ae78ffddb497d3ee733caac0921977de565d5c38ee4e529ca11e58fc7eea34018d91e2633559b000e9cf0608a84923340565fe56be170f4f3765bc9d14ab6d04afc7567dd9062fb06f738e329c422a5999850c1d43d1abf26072d2f8470aaa9a5ecd75c85588ed4c18f347d46ec8b8deeda0b40a0072cfedc7ec7e26a2f9d372318fe87d6d4ef0e5e1aa9161a4dc02528ecf20046c1035e52e6a8f7262e8835dcc7c122c6151cb16097b671ae87c52b0928bd9609c0f6268f215c4de627238bf17fd1eeb62759560329443dbd0aa129d6ab0dd6015fc11a1f74a5ec7c16472da5534e6cc920e4eea55de88682e95ed8d4d2b71b1958ef883fdd1900fc1d90eab67d99870b0537c47f814864e6e7ef3d1556b1814c0e4a8d8d4cef030a7485bc8c007998d5997bc99c0152d039e7fffaa6109c3241363db81c7e3c8d649c71464c63318",
+ "entree": "aiv-chaine-v1\n{\"h\":\"31346a94857e3dfc40ba938993ee43fdb4dfcdd5f09564d6f8b96c607c0b15be\",\"nb\":5,\"prec_h\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"rac_ev\":\"a7134040b98fb03471dd9b2919a51e1b869fdb30dc724d17721e83281eacec50\",\"seq_bloc\":0,\"sorte\":\"bloc\",\"taille\":1216,\"tel\":\"adc1cc7e76f91f5daa9a4b44e64fcaaf\",\"utc\":1800000010,\"v\":1}\ntJPzBxAo9OJf3apywrJsq7cnvZuFiYfc/sW/sMLx0t2VLHZ14dGfukuKT6lp9ggIyDAshzPAjqaFhLwzM3vCAw=="
+}

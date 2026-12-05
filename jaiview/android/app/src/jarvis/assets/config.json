@@ -1,0 +1,46 @@
+{
+  "schema": "jarvis-config/2",
+  "note": "Version d'Erick (com.jarvis.*), pour les tests. Noms seulement : aucune clé, aucune adresse. 0.18.0 : modele_assistant retiré (valeur fausse) : le modèle affiché est celui que la porte a retenu.",
+  "poste_defaut": "jarvis",
+  "postes": [
+    {
+      "id": "jarvis",
+      "nom": "Jarvis"
+    },
+    {
+      "id": "chief-code",
+      "nom": "Chef code"
+    },
+    {
+      "id": "codeur-back-end",
+      "nom": "Codeur back-end"
+    },
+    {
+      "id": "codeur-front-end",
+      "nom": "Codeur front-end"
+    },
+    {
+      "id": "chief-analyst",
+      "nom": "Chef analyse"
+    },
+    {
+      "id": "analyste-pattern",
+      "nom": "Analyste pattern"
+    },
+    {
+      "id": "analyste-deep",
+      "nom": "Analyste deep"
+    }
+  ],
+  "apps": {
+    "aiv": [
+      "com.jarvis.aiv"
+    ],
+    "ads": [
+      "com.jarvis.ads"
+    ],
+    "navigateur": [
+      "com.jarvis.nav.jaiview"
+    ], "terminal": ["com.jarvis.terminal.jaiview"]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "_note": "Série jarvis seulement. Adresse publique du guichet de la porte (pas un secret) : les envois sont signés par la clé du Keystore et la porte revérifie tout.",
+  "guichet": "",
+  "proprietaire": "erick",
+  "delai_s": 20,
+  "releves_max": 3,
+  "session_s": 43080,
+  "connecteur": "",
+  "_note_connecteur": "Adresse publique du connecteur MCP (serveurs externes délégués). Pas un secret.",
+  "_note_20261125": "Aucune adresse de guichet pour l'instant (décision d'Erick, plus de fournisseur collé). Vide = l'app affiche « adresse du guichet absente » et ne contacte personne. Mettre ici l'adresse https du guichet sur l'hébergement choisi par Erick, puis reconstruire et signer.",
+  "transport": "local",
+  "_note_transport": "« local » = la porte dans l'app (par défaut, sans réseau) ; « guichet » = l'ancien guichet HTTP (adresse ci-dessus). Erick peut changer dans Compte > Porte locale."
+}

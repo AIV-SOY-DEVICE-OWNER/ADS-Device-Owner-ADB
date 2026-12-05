@@ -1,0 +1,23 @@
+{
+  "schema": "jarvis-config/2",
+  "note": "Version commerciale (com.jaivu.*). Sans les fonctions d'Erick (postes, terminal, modèles). Noms seulement.",
+  "modele_assistant": "",
+  "poste_defaut": "jaivu",
+  "postes": [
+    {
+      "id": "jaivu",
+      "nom": "Jaivu"
+    }
+  ],
+  "apps": {
+    "aiv": [
+      "com.jaivu.aiv"
+    ],
+    "ads": [
+      "com.jaivu.ads"
+    ],
+    "navigateur": [
+      "com.jaivu.nav.jaiview"
+    ]
+  }
+}

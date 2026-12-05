@@ -1,0 +1,16 @@
+{
+  "_note": "Série jarvis (0.17.0). Sources de réponse EXTERNES de la Conversation (Réglages > Assistant > Source). Chaque membre doit être « externe » dans la table signée, sinon il n'est pas proposé. Canal = un projet porte (Erick + le membre) ; la réponse est le message du membre signé par SA clé. intervalle_s puis intervalle_lent_s (après « pas encore ») : espacement des lectures (chaque lecture est un acte au journal). attente_s : délai avant « … ne répond pas encore » ; veille_max_s : on guette encore la réponse jusque-là. relais (0.17.1) : un membre externe comme MODÈLE d'un poste — déclaration d'Erick dans la conversation, réponses marquées [poste] (voir RelaisPoste.kt). fichier_attente : point d'accroche (ajout seul) pour un futur réveil par ADS.",
+  "schema": "jarvis-sources-externes/1",
+  "sources": [
+    {"membre": "claude-termux", "nom": "Jarvis-code", "titre_conversation": "Conversation · Jarvis-code"},
+    {"membre": "claude-terminal", "nom": "Jarvis", "titre_conversation": "Conversation · Terminal Jarvis"},
+    {"membre": "claude-backend", "nom": "Claude Backend", "titre_conversation": "Conversation · Claude Backend"},
+    {"membre": "claude-frontend", "nom": "Claude Frontend", "titre_conversation": "Conversation · Claude Frontend"}
+  ],
+  "attente_s": 90,
+  "intervalle_s": 4,
+  "intervalle_lent_s": 60,
+  "veille_max_s": 3600,
+  "fichier_attente": "etat-local/attente-externes.jsonl",
+  "relais": {"prefixe_declaration": "réglage-modèle ", "marque_debut": "[", "marque_fin": "] "}
+}

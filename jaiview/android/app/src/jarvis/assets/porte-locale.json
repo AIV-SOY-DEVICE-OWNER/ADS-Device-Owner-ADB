@@ -1,0 +1,35 @@
+{
+  "schema": "jarvis-porte-locale/1",
+  "_note": "Série jarvis. La porte tourne DANS l'app (aucun réseau). Noms de fichiers et alias seulement : aucune valeur de la porte ici (elles sont dans la série signée par Erick).",
+  "dossier_porte": "porte-locale",
+  "dossier_actes": "porte-actes",
+  "nom_actes": "actes.jsonl",
+  "dossier_import": "import",
+  "nom_registre_import": "import/registre.jsonl",
+  "fichier_depot": "depot.json",
+  "alias_cle_porte": "jarvis_porte_ed25519",
+  "valeurs_reglages": "reglages-porte.valeurs.json",
+  "modele_nom_table": "tables/table-serie-%d.json",
+  "fichier_boot_id": "/proc/sys/kernel/random/boot_id",
+  "_note_signature": "0.17.2 : taille maximale d'un message que le Keystore (KeyMint) signe en Ed25519 (au-delà : INVALID_INPUT_LENGTH, plantage du 25 nov. 15:23). La porte coupe ses pages (messages, relève) pour rester sous cette borne ; sinon réponse courte « reponse_trop_grande ».",
+  "signature_max_octets": 16384,
+  "_note_lecture_tranches": "0.17.3 : une lecture (projet, liste, fichier) refusée « reponse_trop_grande » est redemandée par tranches signées (champ « tranche » = octet de début) puis recollée et vérifiée (SHA-256). actions = celles qu'on relit ainsi ; tranches_max = tranches par lecture ; total_max_octets = taille recollée au plus ; reprises_max = recommencements si l'état change en route.",
+  "lecture_tranches": {
+    "actions": [
+      "lire",
+      "lire_fichier"
+    ],
+    "tranches_max": 512,
+    "total_max_octets": 4194304,
+    "reprises_max": 3
+  },
+  "_note_cles_externes": "0.17.1 : membre externe → alias Keystore de sa clé neuve (non exportable). La clé publique entre dans la série signée (clesExternes) et remplace celle de la table pour ce membre. Clé de claude-ai perdue avec l'ancien connecteur : décision d'Erick du 25 nov. 3.1 (57), décisions d'Erick du 1er déc. : « chatgpt » (AIV Audience) et « claude-termux » (sa clé de Termux est remplacée par celle-ci : il passe par le site comme claude-ai). Les clés publiques sont écrites dans porte/cles-externes.json pour préparer la table. Décision d'Erick du 1er déc. (vers 22 h 20 UTC) : « claude-terminal » = Claude Code dans Terminal Jarvis (com.jarvis.terminal.jaiview), qui prend le poste de Jarvis ; il passe par le site avec son connecteur, comme claude-ai. Plan d'Erick du 3 déc. 2026 (3 Terminaux) : « claude-backend » = Claude Code de Claude Backend (com.jarvis.terminal.backend) et « claude-frontend » = Claude Code de Claude Frontend (com.jarvis.terminal.frontend) ; chacun son connecteur (membre + accès GitHub choisis par Erick dans Réglages › Connecteurs). « claude-terminal » garde son nom de membre (clé, table, journal) ; il s'affiche « Jarvis ».",
+  "cles_externes": {
+    "chatgpt": "jarvis_externe_chatgpt_ed25519",
+    "claude-ai": "jarvis_externe_claude_ai_ed25519",
+    "claude-termux": "jarvis_externe_claude_termux_ed25519",
+    "claude-backend": "jarvis_externe_claude_backend_ed25519",
+    "claude-frontend": "jarvis_externe_claude_frontend_ed25519",
+    "claude-terminal": "jarvis_externe_claude_terminal_ed25519"
+  }
+}

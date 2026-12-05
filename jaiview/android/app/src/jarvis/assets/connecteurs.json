@@ -1,0 +1,25 @@
+{
+  "_note": "Série jarvis (0.17.2 ; 0.18.0 : base_url retirée d'ici, lue dans hebergement.properties à la construction). Connecteurs claude.ai « adresse signée » (Erick, 25 nov.) : un nom + le pouce → un identifiant aléatoire montré UNE fois (adresse = base + identifiant) ; la LIGNE signée par la clé de propriétaire ne porte que l'empreinte SHA-256 de l'identifiant. Remise au connecteur Termux par la porte, dans le projet « titre_projet » (Erick + membre). Mêmes valeurs que /root/aiv-v2/connecteur-public/config.json (bloc connecteurs) : l'épreuve du connecteur les compare.",
+  "schema": "jarvis-connecteurs/1",
+  "titre_projet": "Connecteurs · claude.ai",
+  "membre": "claude-termux",
+  "marqueur": "[connecteur/1]",
+  "prefixe_signature": "jarvis-connecteur-v1\n",
+  "genre": "connecteur",
+  "etat_actif": "actif",
+  "etat_revoque": "revoque",
+  "portee": "projets",
+  "id_octets": 32,
+  "nom_max": 40,
+  "presse_papiers_s": 60,
+  "empreinte_affichee": 12,
+  "_note_github": "AG16 : dépôts qu'une ligne de connecteur peut nommer dans son champ « github » (organisation dans mcp-jarvis.json). Même liste que app_github.depots du fichier maître.",
+  "github_compte_principal": "AIV-SOY",
+  "github_depots": [
+    "AIV-SOY/Jarvis",
+    "AIV-SOY/AIV-Audience",
+    "AIV-SOY-DEVICE-OWNER/ADS-Device-Owner-ADB",
+    "AIV-SOY-DEVICE-OWNER/Jarvis-priv-"
+  ],
+  "persona_max": 1000
+}

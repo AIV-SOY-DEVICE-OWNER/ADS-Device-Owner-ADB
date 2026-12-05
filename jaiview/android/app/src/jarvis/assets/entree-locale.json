@@ -1,0 +1,16 @@
+{
+  "_note": "Série jarvis (0.17.0). Entrée locale de la porte : écoute SEULEMENT sur la boucle locale (127.x), ne fait que transporter les enveloppes signées vers la porte de l'app (qui vérifie tout). Le port doit être le même que dans /root/aiv-v2/mcp-jarvis/config.json. corps_max_octets doit être au moins le tailleMax de la série signée.",
+  "schema": "jarvis-entree-locale/1",
+  "hote": "127.0.0.1",
+  "port": 47321,
+  "routes": {"entree": "/entree", "sortie": "/sortie"},
+  "corps_max_octets": 65536,
+  "entetes_max_octets": 8192,
+  "delai_lecture_ms": 15000,
+  "connexions_max": 4,
+  "reponses_max": 64,
+  "reponses_duree_s": 300,
+  "releves_vues_max": 4096,
+  "acteur": "entree-locale",
+  "actions": {"ouvrir": "entree.ouvrir", "fermer": "entree.fermer", "refus": "entree.refus"}
+}

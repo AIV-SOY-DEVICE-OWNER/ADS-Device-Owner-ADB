@@ -1,0 +1,30 @@
+{
+  "_note": "Série jarvis (0.17.2). Demande d'Erick du 25 nov. : « jarvis devrait envoyer un suivi à vous 2 lors de réponse dans un projet ». Quand Erick écrit dans un projet dont un membre suivi est membre, Jarvis ajoute (ajout seul, par la porte) UNE entrée par membre concerné dans le projet « titre_projet » (Erick + lecteurs) : {pour, projet, n, auteur, utc} SANS le contenu. Une entrée est une DONNÉE, jamais un ordre. claude-termux : aussi une ligne « en_attente » dans fichier_attente (futur réveil par ADS). Mêmes valeurs dans /root/aiv-v2/mcp-jarvis/config.json (bloc suivi).",
+  "schema": "jarvis-suivi/1",
+  "titre_projet": "Suivi · membres externes",
+  "lecteurs": [
+    "claude-termux"
+  ],
+  "membres_suivis": [
+    "claude-termux",
+    "claude-ai"
+  ],
+  "marqueur": "[suivi/1]",
+  "attente_pour": [
+    "claude-termux"
+  ],
+  "fichier_attente": "etat-local/attente-externes.jsonl",
+  "titres_exclus": [
+    "Connecteurs · claude.ai"
+  ],
+  "_note_reveil": "JV5 (lot 0, 2 déc. 2026) : quand un projet bouge (message, étape, étape cochée, fichier), quel que soit l'auteur, Jarvis pose une notification discrète « suivi » avec SEULEMENT le projet, le n°, l'auteur et les membres à avertir (jamais le texte). notifier_membres = les membres qu'on peut avertir ; l'auteur ne l'est jamais. ADS la capte et réveille chacun (AD7). Plus aucun projet n'est créé : titre_projet, lecteurs, membres_suivis, attente_pour et fichier_attente ne servent plus qu'à exclure et cacher l'ancien projet de suivi.",
+  "notifier_membres": [
+    "claude-termux",
+    "claude-terminal",
+    "claude-ai",
+    "claude-backend",
+    "claude-frontend"
+  ],
+  "_note_passerelle": "Décision d'Erick (2 déc.) : qui réveiller est décidé par API Gateway selon des règles configurables, pas dans l'APK. regles_passerelle = vrai : Jarvis envoie la trame « declencheur » sur la ligne et attend « reveil » 5 s ; sinon (faux, ligne coupée, pas de réponse) repli = tous les notifier_membres du projet sauf l'auteur. Faux tant que le site ne connaît pas ces trames. Allumé le 2 déc. 2026 : apigateway-mcp déployé avec les deux trames (règle par défaut = tous les membres sauf l'auteur).",
+  "regles_passerelle": true
+}

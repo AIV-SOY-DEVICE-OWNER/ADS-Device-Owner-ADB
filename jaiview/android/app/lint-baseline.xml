@@ -1,0 +1,2414 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<issues format="6" by="lint 8.13.0" type="baseline" client="gradle" dependencies="false" name="AGP (8.13.0)" variant="all" version="8.13.0">
+
+    <issue
+        id="CutPasteId"
+        message="The id `R.id.projet_but` has already been looked up in this method; possible cut &amp; paste error?"
+        errorLine1="                val but = Depot.nettoyer(d.findViewById&lt;EditText>(R.id.projet_but).text.toString(), ProjetFragment.TEXTE_MAX) ?: &quot;&quot;"
+        errorLine2="                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/MainActivity.kt"
+            line="602"
+            column="42"/>
+        <location
+            file="src/main/java/com/jarvis/jaiview/MainActivity.kt"
+            line="593"
+            column="13"
+            message="First usage here"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 33 (current min is 26): `java.io.InputStream#readNBytes`"
+        errorLine1="        f.inputStream().use { s -> return s.readNBytes(max + 1) }"
+        errorLine2="                                            ~~~~~~~~~~">
+        <location
+            file="../porte-locale/kotlin/src/main/kotlin/com/jaivu/porte/Interfaces.kt"
+            line="204"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 33 (current min is 26): `creer`"
+        errorLine1="            if (!k.containsAlias(alias)) creer()"
+        errorLine2="                                         ~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/PorteJarvis.kt"
+            line="206"
+            column="42"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 33 (current min is 26): `java.io.InputStream#readNBytes`"
+        errorLine1="            c.contentResolver.openInputStream(uri)?.use { it.readNBytes(ProjetsPorte.PARTIE_MAX * ProjetsPorte.PARTIES_MAX * 4 + 1) }"
+        errorLine2="                                                             ~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="942"
+            column="62"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 31 (current min is 26): `android.speech.SpeechRecognizer#createOnDeviceSpeechRecognizer`"
+        errorLine1="            ?: SpeechRecognizer.createOnDeviceSpeechRecognizer(context)"
+        errorLine2="                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/VoixLocale.kt"
+            line="55"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="OldTargetApi"
+        message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details."
+        errorLine1="        targetSdk = 36"
+        errorLine2="        ~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="52"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="AndroidGradlePluginVersion"
+        message="A newer version of Gradle than 8.13 is available: 8.14.8"
+        errorLine1="distributionUrl=https\://services.gradle.org/distributions/gradle-8.13-bin.zip"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="$HOME/work/Jarvis/Jarvis/jaiview/android/gradle/wrapper/gradle-wrapper.properties"
+            line="6"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.core:core-ktx than 1.17.0 is available: 1.19.1"
+        errorLine1="    implementation(&quot;androidx.core:core-ktx:1.17.0&quot;)"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="140"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.appcompat:appcompat than 1.7.1 is available: 1.8.0"
+        errorLine1="    implementation(&quot;androidx.appcompat:appcompat:1.7.1&quot;)"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="141"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.activity:activity-ktx than 1.11.0 is available: 1.13.0"
+        errorLine1="    implementation(&quot;androidx.activity:activity-ktx:1.11.0&quot;)"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="142"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.fragment:fragment-ktx than 1.8.5 is available: 1.9.1"
+        errorLine1="    implementation(&quot;androidx.fragment:fragment-ktx:1.8.5&quot;)"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="143"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.constraintlayout:constraintlayout than 2.2.1 is available: 2.2.2"
+        errorLine1="    implementation(&quot;androidx.constraintlayout:constraintlayout:2.2.1&quot;)"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="144"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="NewerVersionAvailable"
+        message="A newer version of com.squareup.okhttp3:okhttp than 4.12.0 is available: 5.5.1"
+        errorLine1="    &quot;jarvisImplementation&quot;(&quot;com.squareup.okhttp3:okhttp:4.12.0&quot;)"
+        errorLine2="                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="138"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="                android:tint=&quot;@color/jv_texte&quot; />"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/activity_main.xml"
+            line="39"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="    &lt;ImageView android:layout_width=&quot;24dp&quot; android:layout_height=&quot;24dp&quot; android:importantForAccessibility=&quot;no&quot; android:src=&quot;@drawable/jv_ic_photos&quot; android:tint=&quot;@color/jv_texte&quot; />"
+        errorLine2="                                                                                                                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/feuille_joindre.xml"
+            line="21"
+            column="149"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="    &lt;ImageView android:layout_width=&quot;24dp&quot; android:layout_height=&quot;24dp&quot; android:importantForAccessibility=&quot;no&quot; android:src=&quot;@drawable/jv_ic_appareil&quot; android:tint=&quot;@color/jv_texte&quot; />"
+        errorLine2="                                                                                                                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/feuille_joindre.xml"
+            line="37"
+            column="151"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="    &lt;ImageView android:layout_width=&quot;24dp&quot; android:layout_height=&quot;24dp&quot; android:importantForAccessibility=&quot;no&quot; android:src=&quot;@drawable/jv_ic_document&quot; android:tint=&quot;@color/jv_texte&quot; />"
+        errorLine2="                                                                                                                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/feuille_joindre.xml"
+            line="53"
+            column="151"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="                    android:tint=&quot;@color/jv_texte&quot; />"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_conversation.xml"
+            line="99"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="                    android:tint=&quot;@color/jv_info&quot; />"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_conversation.xml"
+            line="130"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="                    android:tint=&quot;?attr/jvSurAction&quot;"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_conversation.xml"
+            line="141"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="                    android:tint=&quot;@color/jv_info&quot; />"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_conversation.xml"
+            line="152"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="                    android:tint=&quot;@color/jv_texte&quot; />"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_conversation.xml"
+            line="172"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="                    android:tint=&quot;@color/jv_sur_action&quot; />"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_conversation.xml"
+            line="193"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="                android:tint=&quot;@color/jv_texte&quot; />"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_conversation.xml"
+            line="224"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="        &lt;ImageView android:layout_width=&quot;20dp&quot; android:layout_height=&quot;20dp&quot; android:importantForAccessibility=&quot;no&quot; android:src=&quot;@drawable/jv_etat_pas_mesure&quot; android:tint=&quot;@color/jv_texte_secondaire&quot; />"
+        errorLine2="                                                                                                                                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_terminal.xml"
+            line="15"
+            column="159"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="            android:tint=&quot;@color/jv_texte_secondaire&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/jv_message_ia.xml"
+            line="50"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="        &lt;ImageButton android:id=&quot;@+id/action_copier&quot; android:layout_width=&quot;44dp&quot; android:layout_height=&quot;44dp&quot; android:background=&quot;@drawable/jv_bouton_barre&quot; android:contentDescription=&quot;@string/jv_action_copier&quot; android:padding=&quot;12dp&quot; android:scaleType=&quot;fitCenter&quot; android:src=&quot;@drawable/jv_ic_copier&quot; android:tint=&quot;@color/jv_texte_secondaire&quot; />"
+        errorLine2="                                                                                                                                                                                                                                                                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/jv_message_ia.xml"
+            line="87"
+            column="302"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="        &lt;ImageButton android:id=&quot;@+id/action_partager&quot; android:layout_width=&quot;44dp&quot; android:layout_height=&quot;44dp&quot; android:layout_marginStart=&quot;4dp&quot; android:background=&quot;@drawable/jv_bouton_barre&quot; android:contentDescription=&quot;@string/jv_action_partager&quot; android:padding=&quot;12dp&quot; android:scaleType=&quot;fitCenter&quot; android:src=&quot;@drawable/jv_ic_partager&quot; android:tint=&quot;@color/jv_texte_secondaire&quot; />"
+        errorLine2="                                                                                                                                                                                                                                                                                                                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/jv_message_ia.xml"
+            line="88"
+            column="341"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="        &lt;ImageButton android:id=&quot;@+id/action_ecouter&quot; android:layout_width=&quot;44dp&quot; android:layout_height=&quot;44dp&quot; android:layout_marginStart=&quot;4dp&quot; android:background=&quot;@drawable/jv_bouton_barre&quot; android:contentDescription=&quot;@string/jv_action_ecouter&quot; android:padding=&quot;12dp&quot; android:scaleType=&quot;fitCenter&quot; android:src=&quot;@drawable/jv_ic_ecouter&quot; android:tint=&quot;@color/jv_texte_secondaire&quot; />"
+        errorLine2="                                                                                                                                                                                                                                                                                                                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/jv_message_ia.xml"
+            line="89"
+            column="338"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="        &lt;ImageButton android:id=&quot;@+id/action_bonne&quot; android:layout_width=&quot;44dp&quot; android:layout_height=&quot;44dp&quot; android:layout_marginStart=&quot;4dp&quot; android:background=&quot;@drawable/jv_bouton_barre&quot; android:contentDescription=&quot;@string/jv_action_bonne&quot; android:padding=&quot;12dp&quot; android:scaleType=&quot;fitCenter&quot; android:src=&quot;@drawable/jv_ic_pouce_haut&quot; android:tint=&quot;@color/jv_texte_secondaire&quot; />"
+        errorLine2="                                                                                                                                                                                                                                                                                                                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/jv_message_ia.xml"
+            line="90"
+            column="337"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="        &lt;ImageButton android:id=&quot;@+id/action_mauvaise&quot; android:layout_width=&quot;44dp&quot; android:layout_height=&quot;44dp&quot; android:layout_marginStart=&quot;4dp&quot; android:background=&quot;@drawable/jv_bouton_barre&quot; android:contentDescription=&quot;@string/jv_action_mauvaise&quot; android:padding=&quot;12dp&quot; android:scaleType=&quot;fitCenter&quot; android:src=&quot;@drawable/jv_ic_pouce_bas&quot; android:tint=&quot;@color/jv_texte_secondaire&quot; />"
+        errorLine2="                                                                                                                                                                                                                                                                                                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/jv_message_ia.xml"
+            line="91"
+            column="342"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="        &lt;ImageButton android:id=&quot;@+id/action_reessayer&quot; android:layout_width=&quot;44dp&quot; android:layout_height=&quot;44dp&quot; android:layout_marginStart=&quot;4dp&quot; android:background=&quot;@drawable/jv_bouton_barre&quot; android:contentDescription=&quot;@string/jv_action_reessayer&quot; android:padding=&quot;12dp&quot; android:scaleType=&quot;fitCenter&quot; android:src=&quot;@drawable/jv_ic_reessayer&quot; android:tint=&quot;@color/jv_texte_secondaire&quot; />"
+        errorLine2="                                                                                                                                                                                                                                                                                                                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/jv_message_ia.xml"
+            line="92"
+            column="344"/>
+    </issue>
+
+    <issue
+        id="UseAppTint"
+        message="Must use `app:tint` instead of `android:tint`"
+        errorLine1="        android:tint=&quot;@color/jv_texte_secondaire&quot; />"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/ligne_souvenir.xml"
+            line="31"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseCompatLoadingForDrawables"
+        message="Use `AppCompatResources.getDrawable()`"
+        errorLine1="        val d = getDrawable(dessin)!!.mutate().apply { setBounds(0, 0, t, t) }"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/MainActivity.kt"
+            line="323"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="UseCompatLoadingForDrawables"
+        message="Use `AppCompatResources.getDrawable()`"
+        errorLine1="        val point = c.getDrawable(R.drawable.jarvis_voyant_point)?.mutate()"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/etat/Voyant.kt"
+            line="62"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableApis"
+        message="Use `TextViewCompat.setCompoundDrawableTintList()`"
+        errorLine1="            compoundDrawableTintList = null"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/MainActivity.kt"
+            line="325"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableApis"
+        message="Use `TextViewCompat.setCompoundDrawableTintList()`"
+        errorLine1="            l.compoundDrawableTintList = ColorStateList.valueOf(getColor(D.color.jv_info))"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/MainActivity.kt"
+            line="528"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableApis"
+        message="Use `TextViewCompat.setCompoundDrawableTintList()`"
+        errorLine1="            l.compoundDrawableTintList = ColorStateList.valueOf(getColor(D.color.jv_texte))"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/MainActivity.kt"
+            line="532"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableApis"
+        message="Use `TextViewCompat.setCompoundDrawableTintList()`"
+        errorLine1="                    compoundDrawableTintList = teinte(D.color.jv_info)"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="700"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`"
+        errorLine1="                        android:drawableStart=&quot;@drawable/jv_ic_anomalie&quot;"
+        errorLine2="                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/activity_main.xml"
+            line="199"
+            column="25"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`"
+        errorLine1="                        android:drawableStart=&quot;@drawable/jv_ic_bug&quot;"
+        errorLine2="                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/activity_main.xml"
+            line="234"
+            column="25"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`"
+        errorLine1="                    android:drawableStart=&quot;@drawable/jv_ic_projets&quot;"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/activity_main.xml"
+            line="270"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableEndCompat` instead of `android:drawableEnd`"
+        errorLine1="                    android:drawableEnd=&quot;@drawable/jv_ic_chevron_bas&quot;"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/activity_main.xml"
+            line="271"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`"
+        errorLine1="                    android:drawableStart=&quot;@drawable/jv_ic_conversations&quot;"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/activity_main.xml"
+            line="284"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableEndCompat` instead of `android:drawableEnd`"
+        errorLine1="                    android:drawableEnd=&quot;@drawable/jv_ic_chevron_bas&quot;"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/activity_main.xml"
+            line="285"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`"
+        errorLine1="                    android:drawableStart=&quot;@drawable/jv_ic_agent&quot;"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/activity_main.xml"
+            line="298"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableEndCompat` instead of `android:drawableEnd`"
+        errorLine1="                    android:drawableEnd=&quot;@drawable/jv_ic_chevron_bas&quot;"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/activity_main.xml"
+            line="299"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`"
+        errorLine1="                android:drawableStart=&quot;@drawable/jv_ic_voix&quot; />"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/activity_main.xml"
+            line="346"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`"
+        errorLine1="                android:drawableStart=&quot;@drawable/jv_ic_compte&quot;"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/activity_main.xml"
+            line="350"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`"
+        errorLine1="                android:drawableStart=&quot;@drawable/jv_ic_reglages&quot;"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/activity_main.xml"
+            line="355"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableTint` instead of `android:drawableTint`"
+        errorLine1="                android:drawableTint=&quot;@color/jv_texte_secondaire&quot;"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_conversation.xml"
+            line="80"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableTopCompat` instead of `android:drawableTop`"
+        errorLine1="                android:drawableTop=&quot;@drawable/jv_ic_micro_coupe&quot;"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_conversation.xml"
+            line="282"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableTint` instead of `android:drawableTint`"
+        errorLine1="                android:drawableTint=&quot;@color/jv_texte&quot;"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_conversation.xml"
+            line="284"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableTopCompat` instead of `android:drawableTop`"
+        errorLine1="                android:drawableTop=&quot;@drawable/jv_ic_clavier&quot;"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_conversation.xml"
+            line="296"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableTint` instead of `android:drawableTint`"
+        errorLine1="                android:drawableTint=&quot;@color/jv_texte&quot;"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_conversation.xml"
+            line="298"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableTopCompat` instead of `android:drawableTop`"
+        errorLine1="                android:drawableTop=&quot;@drawable/jv_ic_fermer&quot;"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_conversation.xml"
+            line="310"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableTint` instead of `android:drawableTint`"
+        errorLine1="                android:drawableTint=&quot;@color/jv_grave&quot;"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_conversation.xml"
+            line="312"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="UseCompatTextViewDrawableXml"
+        message="Use `app:drawableTint` instead of `android:drawableTint`"
+        errorLine1="        android:drawableTint=&quot;@color/jv_texte_secondaire&quot;"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/jv_message_toi.xml"
+            line="15"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="MissingQuantity"
+        message="For locale &quot;fr&quot; (French) the following quantity should also be defined: `many` (e.g. &quot;1000000 de jours&quot;)"
+        errorLine1="    &lt;plurals name=&quot;jv_chat_images&quot;>"
+        errorLine2="    ^">
+        <location
+            file="src/main/res/values-fr/strings.xml"
+            line="429"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="ImpliedQuantity"
+        message="The quantity `&apos;one&apos;` matches more than one specific number in this locale (0, 1), but the message did not include a formatting argument (such as `%d`). This is usually an internationalization error. See full issue explanation for more."
+        errorLine1="        &lt;item quantity=&quot;one&quot;>1 image jointe (toucher pour retirer)&lt;/item>"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-fr/strings.xml"
+            line="430"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;models&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;jv_mp_liste_aide&quot;>%1$d models allowed by the server. Tap one, then Send.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="193"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;tokens&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;jv_mp_jetons&quot;>%1$s: input %2$d · output %3$d tokens · %4$d calls&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="198"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;characters&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;jv_projet_fichier_detail&quot;>from %1$s · %2$s · %3$d characters&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="308"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;signed&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;jv_compte_appariement_proprio&quot;>owner · table series %1$d signed&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="326"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;accepted&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;jv_porte_acceptee&quot;>Series %1$d accepted: the gate is open.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="399"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;project&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;jv_porte_import_lu&quot;>depot.json read (frozen copy kept): %1$d project(s), %2$d left out %3$s&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="407"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;only&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;jv_entree_notif_texte&quot;>Listening on %1$s:%2$d only (this device). Signed envelopes only.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="418"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;images&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;jv_chat_images_trop&quot;>At most %1$d images per message.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="430"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;proposed&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;jv_porte_nouvelle_serie&quot;>New series %1$d proposed. What changes from series %2$d (which stays kept, never erased):&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="440"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;characters&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;jv_connecteurs_nom_invalide&quot;>Name: one line, at most %1$d characters, no blank at the edges.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="457"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;steps&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;jv_projet_avancement&quot;>%1$d/%2$d steps · %3$d %%&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="484"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;lines&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;jv_manif_diff_resume&quot;>%1$d lines added, %2$d removed&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="501"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;voice&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;jv_regvoix_peu&quot;>Only %1$d voice(s) installed. For more choice, including male voices, install more voices below.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="526"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="DataExtractionRules"
+        message="The attribute `android:allowBackup` is deprecated from Android 12 and higher and may be removed in future versions. Consider adding the attribute `android:dataExtractionRules` specifying an `@xml` resource which configures cloud backups and device transfers on Android 12 and higher."
+        errorLine1="        android:allowBackup=&quot;false&quot;"
+        errorLine2="                             ~~~~~">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="31"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="This folder configuration (`v26`) is unnecessary; `minSdkVersion` is 26. Merge all the resources in this folder into `mipmap-anydpi`.">
+        <location
+            file="src/main/res/mipmap-anydpi-v26"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `EtatLien` which has field `app` pointing to `Context`); this is a memory leak"
+        errorLine1="/**"
+        errorLine2="^">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/EtatLien.kt"
+            line="11"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields; this is a memory leak"
+        errorLine1="    private var app: Context? = null"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/EtatLien.kt"
+            line="21"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `JournalTerminal` which has field `app` pointing to `Context`); this is a memory leak"
+        errorLine1="/**"
+        errorLine2="^">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/EtatLien.kt"
+            line="57"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields; this is a memory leak"
+        errorLine1="    private var app: Context? = null"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/EtatLien.kt"
+            line="63"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `EtatsJarvis` which has field `app` pointing to `Context`); this is a memory leak"
+        errorLine1="/**"
+        errorLine2="^">
+        <location
+            file="src/main/java/com/jarvis/jaiview/etat/EtatsJarvis.kt"
+            line="21"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields; this is a memory leak"
+        errorLine1="    @Volatile private var app: Context? = null"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/etat/EtatsJarvis.kt"
+            line="38"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `PorteJarvis` which has field `ctxApp` pointing to `Context`); this is a memory leak"
+        errorLine1="/**"
+        errorLine2="^">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/PorteJarvis.kt"
+            line="23"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields; this is a memory leak"
+        errorLine1="    @Volatile private var ctxApp: Context? = null"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/PorteJarvis.kt"
+            line="52"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `Session` which has field `ctxApp` pointing to `Context`); this is a memory leak"
+        errorLine1="/**"
+        errorLine2="^">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/Session.kt"
+            line="30"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields; this is a memory leak"
+        errorLine1="    private var ctxApp: Context? = null"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/Session.kt"
+            line="42"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@color/jv_fond_profond` with a theme that also paints a background (inferred theme is `@style/Theme.Jaiview`)"
+        errorLine1="    android:background=&quot;@color/jv_fond_profond&quot;>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/activity_main.xml"
+            line="12"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@drawable/jv_carte` with a theme that also paints a background (inferred theme is `@style/Theme.Jaiview`)"
+        errorLine1="    android:background=&quot;@drawable/jv_carte&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fenetre_porte.xml"
+            line="7"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@drawable/jv_feuille` with a theme that also paints a background (inferred theme is `@style/Theme.Jaiview`)"
+        errorLine1="    android:background=&quot;@drawable/jv_feuille&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/feuille_avis.xml"
+            line="6"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@drawable/jv_feuille` with a theme that also paints a background (inferred theme is `@style/Theme.Jaiview`)"
+        errorLine1="    android:background=&quot;@drawable/jv_feuille&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/feuille_joindre.xml"
+            line="6"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@color/jv_fond` with a theme that also paints a background (inferred theme is `@style/Theme.Jaiview`)"
+        errorLine1="    android:background=&quot;@color/jv_fond&quot;>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_compte.xml"
+            line="6"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@color/jv_fond` with a theme that also paints a background (inferred theme is `@style/Theme.Jaiview`)"
+        errorLine1="    android:background=&quot;@color/jv_fond&quot;>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_conversation.xml"
+            line="8"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@color/jv_fond` with a theme that also paints a background (inferred theme is `@style/Theme.Jaiview`)"
+        errorLine1="    android:background=&quot;@color/jv_fond&quot;>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_reglages.xml"
+            line="9"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@color/jv_fond` with a theme that also paints a background (inferred theme is `@style/Theme.Jaiview`)"
+        errorLine1="    android:background=&quot;@color/jv_fond&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_terminal.xml"
+            line="7"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@drawable/jv_carte` with a theme that also paints a background (inferred theme is `@style/Theme.Jaiview`)"
+        errorLine1="    android:background=&quot;@drawable/jv_carte&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/jv_confirmation_longue.xml"
+            line="7"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.layout.jv_ligne_terminal` appears to be unused"
+        errorLine1="&lt;LinearLayout xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;"
+        errorLine2="^">
+        <location
+            file="src/main/res/layout/jv_ligne_terminal.xml"
+            line="3"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.integer.jv_reflexion_lignes_max` appears to be unused"
+        errorLine1="    &lt;integer name=&quot;jv_reflexion_lignes_max&quot;>14&lt;/integer>"
+        errorLine2="             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/jv_reponse_marqueurs.xml"
+            line="20"
+            column="14"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_pastille_hors_ligne` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_pastille_hors_ligne&quot;>Offline&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="7"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_pas_mesure` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_pas_mesure&quot;>Not measured&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="9"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_groupe_conversations` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_groupe_conversations&quot;>Conversations&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="20"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_action_ecouter_pas_branche` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_action_ecouter_pas_branche&quot;>Read aloud: the voice module is not connected yet.&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="51"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_voix_pas_branche` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_voix_pas_branche&quot;>Voice module not connected yet&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="58"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_voix_pas_branche_detail` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_voix_pas_branche_detail&quot;>The Jarvis voice module will be integrated as is, not rewritten.&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="59"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_joindre_photo_prise` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_joindre_photo_prise&quot;>photo taken&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="73"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_reg_sombre` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_reg_sombre&quot;>Dark&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="103"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_reg_clair` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_reg_clair&quot;>Light&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="104"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_reg_apparence_aide` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_reg_apparence_aide&quot;>The icon keeps its colors in both modes.&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="105"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_dictee_ecoute` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_dictee_ecoute&quot;>Listening… speak, then tap the arrow.&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="165"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_dictee_rien` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_dictee_rien&quot;>I heard nothing. Tap × and try again.&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="168"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_dictee_erreur` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_dictee_erreur&quot;>Dictation failed. Tap × and try again.&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="169"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_cle_presente` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_cle_presente&quot;>in the Keystore (%1$s)&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="173"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_mp_champ` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_mp_champ&quot;>Model name (any)&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="190"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_mp_invalide` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_mp_invalide&quot;>1 to 100 printable characters&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="191"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_mp_auth_reglage` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_mp_auth_reglage&quot;>Model of %1$s: %2$s&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="205"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_mp_auth_etat` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_mp_auth_etat&quot;>Read models and tokens&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="206"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_pastille_en_ligne` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_pastille_en_ligne&quot;>Online&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="226"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_pastille_non_verifie` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_pastille_non_verifie&quot;>Not checked&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="227"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_voix_rien` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_voix_rien&quot;>I heard nothing. Speak when you want, or tap “Turn microphone back on”.&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="244"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_projet_entete` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_projet_entete&quot;>%1$s · %2$s&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="250"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_projet_ferme_bandeau` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_projet_ferme_bandeau&quot;>Project closed: members no longer have access. Nothing is erased.&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="337"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_projet_but_message` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_projet_but_message&quot;>Goal: %1$s&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="385"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_app_presente` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_app_presente&quot;>Installed (presence only)&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="488"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.jv_app_absente` appears to be unused"
+        errorLine1="    &lt;string name=&quot;jv_app_absente&quot;>Missing&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="489"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UselessParent"
+        message="This `LinearLayout` layout or its `FrameLayout` parent is unnecessary; transfer the `background` attribute to the other view"
+        errorLine1="    &lt;LinearLayout"
+        errorLine2="     ~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fenetre_etats.xml"
+            line="9"
+            column="6"/>
+    </issue>
+
+    <issue
+        id="UselessParent"
+        message="This `LinearLayout` layout or its `FrameLayout` parent is unnecessary; transfer the `background` attribute to the other view"
+        errorLine1="    &lt;LinearLayout"
+        errorLine2="     ~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fenetre_projet.xml"
+            line="8"
+            column="6"/>
+    </issue>
+
+    <issue
+        id="UselessParent"
+        message="This `LinearLayout` layout or its `FrameLayout` parent is unnecessary; transfer the `background` attribute to the other view"
+        errorLine1="    &lt;LinearLayout android:layout_width=&quot;match_parent&quot; android:layout_height=&quot;wrap_content&quot; android:background=&quot;@drawable/jv_carte&quot; android:orientation=&quot;vertical&quot; android:padding=&quot;@dimen/jv_espace_5&quot;>"
+        errorLine2="     ~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fenetre_souvenir.xml"
+            line="8"
+            column="6"/>
+    </issue>
+
+    <issue
+        id="UselessParent"
+        message="This `LinearLayout` layout or its `FrameLayout` parent is unnecessary; transfer the `background` attribute to the other view"
+        errorLine1="    &lt;LinearLayout"
+        errorLine2="     ~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/jv_confirmation.xml"
+            line="8"
+            column="6"/>
+    </issue>
+
+    <issue
+        id="TooManyViews"
+        message="`fragment_reglages.xml` has more than 80 views, bad for performance"
+        errorLine1="                &lt;TextView android:id=&quot;@+id/reg_source&quot; style=&quot;@style/jv_valeur&quot; android:layout_width=&quot;0dp&quot; android:layout_height=&quot;wrap_content&quot; android:layout_marginStart=&quot;@dimen/jv_espace_4&quot; android:layout_weight=&quot;1&quot; android:gravity=&quot;end&quot; />"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_reglages.xml"
+            line="148"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `Canvas.withTranslation` instead?"
+        errorLine1="        canvas.save()"
+        errorLine2="        ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ui/AnneauReflexion.kt"
+            line="69"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        val e = ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit()"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/Approbation.kt"
+            line="68"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="    fun choisirVoix(c: Context, nom: String) = c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putString(VOIX, nom.take(200)).apply()"
+        errorLine2="                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/ChoixVoix.kt"
+            line="21"
+            column="48"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putString(DICTEE, service?.flattenToString().orEmpty()).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/ChoixVoix.kt"
+            line="32"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putString(CLE_LISTE, a.toString()).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/Connecteurs.kt"
+            line="72"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="            if (rep.optString(&quot;raison&quot;) in setOf(&quot;projet_inconnu&quot;, &quot;projet_ferme&quot;)) ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().remove(CLE_PROJET).apply()"
+        errorLine2="                                                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/Connecteurs.kt"
+            line="169"
+            column="85"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="                return f.getString(&quot;projet&quot;).also { prefs.edit().putString(CLE_PROJET, it).apply() }"
+        errorLine2="                                                    ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/Connecteurs.kt"
+            line="186"
+            column="53"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        prefs.edit().putString(CLE_PROJET, pid).apply()"
+        errorLine2="        ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/Connecteurs.kt"
+            line="191"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension property `View.isVisible` instead?"
+        errorLine1="            val ouvert = etapes.visibility == View.VISIBLE"
+        errorLine2="                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ConversationFragment.kt"
+            line="257"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension property `View.isVisible` instead?"
+        errorLine1="                    val ouvert = etapes.visibility == View.VISIBLE"
+        errorLine2="                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ConversationFragment.kt"
+            line="414"
+            column="34"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        prefs()?.edit()?.putLong(&quot;lien_elapsed&quot;, android.os.SystemClock.elapsedRealtime())?.putString(&quot;lien_boot&quot;, boot())"
+        errorLine2="        ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/EtatLien.kt"
+            line="33"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        p.edit().putStringSet(CLE_REVOCATIONS, s).apply()"
+        errorLine2="        ~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/etat/EtatsJarvis.kt"
+            line="228"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putString(CLE_BOOT, bootFamille).putString(CLE_MEMOIRE, m.exporter()).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/etat/EtatsJarvis.kt"
+            line="289"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putString(CLE_TRANSPORT, t).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/Guichet.kt"
+            line="52"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `Bitmap.scale` instead?"
+        errorLine1="            val b = if (f &lt; 1f) Bitmap.createScaledBitmap(source, (source.width * f).toInt().coerceAtLeast(1), (source.height * f).toInt().coerceAtLeast(1), true) else source"
+        errorLine2="                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/ImagesChat.kt"
+            line="34"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="    fun voulue(c: Context, v: Boolean) = p(c).edit().putBoolean(&quot;voulue&quot;, v).apply()"
+        errorLine2="                                         ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ligne/Inscription.kt"
+            line="54"
+            column="42"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="    fun noterSeance(c: Context, texte: String?) = p(c).edit().apply { if (texte == null) remove(&quot;seance_guide&quot;) else putString(&quot;seance_guide&quot;, texte) }.apply()"
+        errorLine2="                                                  ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ligne/Inscription.kt"
+            line="57"
+            column="51"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="    fun noterSupport(c: Context, texte: String?) = p(c).edit().apply { if (texte == null) remove(&quot;support_testeur&quot;) else putString(&quot;support_testeur&quot;, texte) }.apply()"
+        errorLine2="                                                   ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ligne/Inscription.kt"
+            line="60"
+            column="52"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="    fun noter(c: Context, inst: String, alg: String, cleSite: ByteArray, chaine: List&lt;String>) = p(c).edit()"
+        errorLine2="                                                                                                 ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ligne/Inscription.kt"
+            line="61"
+            column="98"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension property `View.isVisible` instead?"
+        errorLine1="        outState.putBoolean(CLE_AGENT_OUVERT, findViewById&lt;View>(R.id.liste_agents).visibility == View.VISIBLE)"
+        errorLine2="                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/MainActivity.kt"
+            line="143"
+            column="47"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) { prefsPanneau.edit().putBoolean(&quot;projets&quot;, v).apply() }"
+        errorLine2="                 ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/MainActivity.kt"
+            line="350"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) { prefsPanneau.edit().putBoolean(&quot;conversations&quot;, v).apply() }"
+        errorLine2="                 ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/MainActivity.kt"
+            line="353"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `ViewGroup.isEmpty` instead?"
+        errorLine1="            if (dernier == 0 &amp;&amp; fil.childCount == 0) dire(getString(R.string.jv_projet_vide))"
+        errorLine2="                                ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="524"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        ctx.getSharedPreferences(PREFS_AVANCEMENT, Context.MODE_PRIVATE).edit().putString(id, &quot;$f/$t&quot;).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/ProjetsPorte.kt"
+            line="162"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        ctx.getSharedPreferences(PREFS_MANIF_ETAPES, Context.MODE_PRIVATE).edit()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/ProjetsPorte.kt"
+            line="172"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        ctx.getSharedPreferences(PREFS_MANIF_ETAPES, Context.MODE_PRIVATE).edit().remove(id).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/ProjetsPorte.kt"
+            line="188"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="            if (pierres.any { p -> p !in presents }) prefs.edit().putStringSet(CLE_SUPPRIMES, pierres.filter { p -> p in presents }.toSet()).apply()"
+        errorLine2="                                                     ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/ProjetsPorte.kt"
+            line="247"
+            column="54"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="            ctx.getSharedPreferences(&quot;projets_manifeste&quot;, Context.MODE_PRIVATE).edit().remove(sid).apply()"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/ProjetsPorte.kt"
+            line="258"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        prefs.edit().putString(CLE_LISTE, n.toString()).apply()"
+        errorLine2="        ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/ProjetsPorte.kt"
+            line="267"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) { prefs.edit().putString(CLE_APPARENCE, v.name).apply() }"
+        errorLine2="                 ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/donnees/Reglages.kt"
+            line="32"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) { prefs.edit().putString(CLE_VUE, v.name).apply() }"
+        errorLine2="                 ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/donnees/Reglages.kt"
+            line="36"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) { prefs.edit().putString(CLE_COULEUR, v.name).apply() }"
+        errorLine2="                 ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/donnees/Reglages.kt"
+            line="47"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) { prefs.edit().putString(CLE_TON, v.name).apply() }"
+        errorLine2="                 ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/donnees/Reglages.kt"
+            line="51"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) { prefs.edit().putString(CLE_STYLE, v.name).apply() }"
+        errorLine2="                 ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/donnees/Reglages.kt"
+            line="55"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) { prefs.edit().putString(CLE_LONGUEUR, v.name).apply() }"
+        errorLine2="                 ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/donnees/Reglages.kt"
+            line="59"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) { prefs.edit().putString(CLE_LANGUE, v.name).apply() }"
+        errorLine2="                 ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/donnees/Reglages.kt"
+            line="63"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) { prefs.edit().putString(CLE_A_PROPOS, v.take(INSTRUCTIONS_MAX)).apply() }"
+        errorLine2="                 ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/donnees/Reglages.kt"
+            line="68"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) { prefs.edit().putString(CLE_FACON, v.take(INSTRUCTIONS_MAX)).apply() }"
+        errorLine2="                 ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/donnees/Reglages.kt"
+            line="73"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) { prefs.edit().putBoolean(CLE_MEMOIRE, v).apply() }"
+        errorLine2="                 ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/donnees/Reglages.kt"
+            line="78"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) { prefs.edit().putBoolean(CLE_ANOMALIES, v).apply() }"
+        errorLine2="                 ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/donnees/Reglages.kt"
+            line="83"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) { prefs.edit().putBoolean(CLE_BUGS, v).apply() }"
+        errorLine2="                 ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/donnees/Reglages.kt"
+            line="88"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) { prefs.edit().putString(CLE_ETAT_PORTE, v).putLong(CLE_ETAT_PORTE_QUAND, System.currentTimeMillis()).apply() }"
+        errorLine2="                 ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/donnees/Reglages.kt"
+            line="93"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putString(CLE, a.toString()).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/ServeursMcp.kt"
+            line="49"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        private fun voulue(c: Context, v: Boolean) = c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean(CLE_VOULUE, v).apply()"
+        errorLine2="                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/ServiceEntree.kt"
+            line="87"
+            column="54"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="                        prefs(ctx).edit().putLong(CLE_FIN, fin).apply()"
+        errorLine2="                        ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/Session.kt"
+            line="107"
+            column="25"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        prefs(ctx).edit().remove(CLE_AUT).putLong(CLE_FIN, 0L).apply()"
+        errorLine2="        ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/Session.kt"
+            line="135"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="            if (p.getString(CLE_CHOIX, null) == membre) p.edit().remove(CLE_CHOIX).apply()"
+        errorLine2="                                                        ~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/SourceExterne.kt"
+            line="70"
+            column="57"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        fun oublier(c: Context, membre: String) = c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().remove(&quot;conv_$membre&quot;).apply()"
+        errorLine2="                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/SourceExterne.kt"
+            line="74"
+            column="51"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="                    return f.getString(&quot;projet&quot;).also { prefs.edit().putString(&quot;conv_${src.membre}&quot;, it).apply() }"
+        errorLine2="                                                        ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/SourceExterne.kt"
+            line="85"
+            column="57"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="            prefs.edit().putString(&quot;conv_${src.membre}&quot;, pid).apply()"
+        errorLine2="            ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/SourceExterne.kt"
+            line="90"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="                if (rep.optBoolean(&quot;acceptee&quot;)) { n++; prefs.edit().putBoolean(cleDecl, modele == src.membre).apply() }"
+        errorLine2="                                                       ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/SourceExterne.kt"
+            line="114"
+            column="56"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="            c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().apply { if (membre == null) remove(CLE_CHOIX) else putString(CLE_CHOIX, membre) }.apply()"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/SourceExterne.kt"
+            line="122"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `String.toUri` instead?"
+        errorLine1="                c.contentResolver.call(Uri.parse(&quot;content://$p.lecture_client&quot;), methode, arg, null)?.getString(&quot;json&quot;)"
+        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/donnees/SourceFamille.kt"
+            line="21"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="                        prefs.edit().putInt(&quot;acquitte_&quot; + r.nom, maxN).apply()"
+        errorLine2="                        ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/SourcePorte.kt"
+            line="86"
+            column="25"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `String.toUri` instead?"
+        errorLine1="                c.contentResolver.query(Uri.parse(&quot;content://$p.ecran&quot;), null, null, null, null)?.use { cur ->"
+        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/TerminalDirectFragment.kt"
+            line="57"
+            column="41"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        if (n > p.getInt(projet, 0)) p.edit().putInt(projet, n).apply()"
+        errorLine2="                                     ~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/VeilleProjets.kt"
+            line="34"
+            column="38"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="                        prefs.edit().putLong(&quot;mcp_&quot; + nom, premier).apply()"
+        errorLine2="                        ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/VeilleProjets.kt"
+            line="93"
+            column="25"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="                if (vu &lt; 0) { prefs.edit().putInt(id, dernier).apply(); continue }   // premier passage : pas d&apos;avalanche"
+        errorLine2="                              ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/VeilleProjets.kt"
+            line="108"
+            column="31"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="                prefs.edit().putInt(id, maxOf(dernier, msgs.maxOfOrNull { it.n } ?: 0)).apply()"
+        errorLine2="                ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/coeur/VeilleProjets.kt"
+            line="114"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="ClickableViewAccessibility"
+        message="`onTouch` lambda should call `View#performClick` when a click is detected"
+        errorLine1="            setOnTouchListener { vue, ev ->"
+        errorLine2="                               ^">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ConversationFragment.kt"
+            line="464"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="LabelFor"
+        message="Missing accessibility label: provide either a view with an `android:labelFor` that references this view or provide an `android:hint`"
+        errorLine1="        &lt;EditText"
+        errorLine2="         ~~~~~~~~">
+        <location
+            file="src/main/res/layout/fenetre_projet.xml"
+            line="19"
+            column="10"/>
+    </issue>
+
+    <issue
+        id="LabelFor"
+        message="Missing accessibility label: provide either a view with an `android:labelFor` that references this view or provide an `android:hint`"
+        errorLine1="        &lt;EditText"
+        errorLine2="         ~~~~~~~~">
+        <location
+            file="src/main/res/layout/fenetre_projet.xml"
+            line="46"
+            column="10"/>
+    </issue>
+
+    <issue
+        id="LabelFor"
+        message="Missing accessibility label: provide either a view with an `android:labelFor` that references this view or provide an `android:hint`"
+        errorLine1="        &lt;EditText android:id=&quot;@+id/souvenir_texte&quot; android:layout_width=&quot;match_parent&quot; android:layout_height=&quot;wrap_content&quot; android:layout_marginTop=&quot;@dimen/jv_espace_4&quot; android:background=&quot;@drawable/jv_champ_chat&quot; android:gravity=&quot;top&quot; android:importantForAutofill=&quot;no&quot; android:inputType=&quot;textCapSentences|textMultiLine&quot; android:maxLength=&quot;500&quot; android:minLines=&quot;2&quot; android:padding=&quot;@dimen/jv_espace_3&quot; android:textColor=&quot;@color/jv_texte&quot; android:textSize=&quot;16sp&quot; />"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fenetre_souvenir.xml"
+            line="10"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="ByteOrderMark"
+        message="Found byte-order-mark in the middle of a file"
+        errorLine1="            if (s.startsWith(&quot;﻿&quot;)) throw ErreurJson(&quot;bom&quot;)"
+        errorLine2="                              ~">
+        <location
+            file="../porte-locale/kotlin/src/main/kotlin/com/jaivu/porte/Json.kt"
+            line="132"
+            column="31"/>
+    </issue>
+
+    <issue
+        id="ByteOrderMark"
+        message="Found byte-order-mark in the middle of a file"
+        errorLine1="                .onUnmappableCharacter(CodingErrorAction.REPORT).decode(ByteBuffer.wrap(brut)).toString().removePrefix(&quot;﻿&quot;)"
+        errorLine2="                                                                                                                        ~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="946"
+            column="121"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="                    text = s(if (x.actif) R.string.jv_connecteurs_actif else R.string.jv_connecteurs_revoque, x.nom, x.empreinte.take(court)) +"
+        errorLine2="                           ^">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ConnecteursEcran.kt"
+            line="134"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="            chrono.text = &quot;%d:%02d&quot;.format(s / 60, s % 60)"
+        errorLine2="                           ~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="83"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="            text = &quot;$nomAffiche · $heure · $signe&quot;"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="573"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="                    text = getString(R.string.jv_projet_fichier_detail, f.de, DateFormat.getMediumDateFormat(c).format(Date(f.ts * 1000)), f.taille) +"
+        errorLine2="                           ^">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="704"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="        d.findViewById&lt;TextView>(R.id.confirmation_titre).text = getString(R.string.jv_manif_titre_coche, f.nom) + &quot;\n&quot; +"
+        errorLine2="                                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="821"
+            column="66"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="        d.findViewById&lt;TextView>(R.id.confirmation_titre).text = getString(R.string.jv_manif_titre_coche, f.nom) + &quot;\n&quot; +"
+        errorLine2="                                                                 ^">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="821"
+            column="66"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="        d.findViewById&lt;TextView>(R.id.confirmation_titre).text = getString(R.string.jv_manif_titre_coche, f.nom) + &quot;\n&quot; +"
+        errorLine2="                                                                 ^">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="821"
+            column="66"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="        d.findViewById&lt;TextView>(R.id.confirmation_titre).text = getString(R.string.jv_manif_titre_coche, f.nom) + &quot;\n&quot; +"
+        errorLine2="                                                                 ^">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="821"
+            column="66"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="        d.findViewById&lt;TextView>(R.id.confirmation_titre).text = getString(R.string.jv_manif_titre_coche, f.nom) + &quot;\n&quot; +"
+        errorLine2="                                                                 ^">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="821"
+            column="66"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="        d.findViewById&lt;TextView>(R.id.confirmation_titre).text = getString(R.string.jv_manif_titre_coche, f.nom) + &quot;\n&quot; +"
+        errorLine2="                                                                 ^">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="821"
+            column="66"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="            d.findViewById&lt;TextView>(R.id.confirmation_titre).text = f.nom + &quot;\n&quot; + f.de + &quot; · &quot; +"
+        errorLine2="                                                                     ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="882"
+            column="70"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="            d.findViewById&lt;TextView>(R.id.confirmation_titre).text = f.nom + &quot;\n&quot; + f.de + &quot; · &quot; +"
+        errorLine2="                                                                     ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="882"
+            column="70"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="            d.findViewById&lt;TextView>(R.id.confirmation_titre).text = f.nom + &quot;\n&quot; + f.de + &quot; · &quot; +"
+        errorLine2="                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="882"
+            column="70"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="            d.findViewById&lt;TextView>(R.id.confirmation_titre).text = f.nom + &quot;\n&quot; + f.de + &quot; · &quot; +"
+        errorLine2="                                                                     ^">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="882"
+            column="70"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="            addView(TextView(c).apply { setTextAppearance(D.style.jv_etat); text = f.nom + &quot;\n&quot; + f.de + &quot; · &quot; + getString(if (signe) R.string.jv_projet_signe else R.string.jv_projet_non_signe) })"
+        errorLine2="                                                                                   ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="924"
+            column="84"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="            addView(TextView(c).apply { setTextAppearance(D.style.jv_etat); text = f.nom + &quot;\n&quot; + f.de + &quot; · &quot; + getString(if (signe) R.string.jv_projet_signe else R.string.jv_projet_non_signe) })"
+        errorLine2="                                                                                   ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="924"
+            column="84"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="            addView(TextView(c).apply { setTextAppearance(D.style.jv_etat); text = f.nom + &quot;\n&quot; + f.de + &quot; · &quot; + getString(if (signe) R.string.jv_projet_signe else R.string.jv_projet_non_signe) })"
+        errorLine2="                                                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="924"
+            column="84"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="            addView(TextView(c).apply { setTextAppearance(D.style.jv_etat); text = f.nom + &quot;\n&quot; + f.de + &quot; · &quot; + getString(if (signe) R.string.jv_projet_signe else R.string.jv_projet_non_signe) })"
+        errorLine2="                                                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="924"
+            column="84"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="            text = getString(R.string.jv_projet_membres_note) + &quot;\n&quot; + getString(R.string.jv_projet_membres_aide) +"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="1022"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="            text = getString(R.string.jv_projet_membres_note) + &quot;\n&quot; + getString(R.string.jv_projet_membres_aide) +"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="1022"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="            text = getString(R.string.jv_projet_membres_note) + &quot;\n&quot; + getString(R.string.jv_projet_membres_aide) +"
+        errorLine2="                   ^">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ProjetFragment.kt"
+            line="1022"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="                v.text = (if (oui) &quot;● &quot; else &quot;○ &quot;) + options[i].second"
+        errorLine2="                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ReglagesFragment.kt"
+            line="208"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="        pied.text = (message?.let { it + &quot;\n&quot; } ?: &quot;&quot;) + if (etat == null) getString(R.string.jv_mp_jamais) else"
+        errorLine2="                    ^">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ReglagesFragment.kt"
+            line="494"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="                v.text = (if (m == choisi) &quot;● &quot; else &quot;○ &quot;) + m + (description(desc, m)?.let { &quot;\n&quot; + it } ?: &quot;&quot;)"
+        errorLine2="                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ReglagesFragment.kt"
+            line="548"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="                v.text = (if (m == choisi) &quot;● &quot; else &quot;○ &quot;) + m + (description(desc, m)?.let { &quot;\n&quot; + it } ?: &quot;&quot;)"
+        errorLine2="                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/jarvis/jaiview/ReglagesFragment.kt"
+            line="548"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="RtlSymmetry"
+        message="When you define `paddingStart` you should probably also define `paddingEnd` for right-to-left symmetry"
+        errorLine1="                    android:paddingStart=&quot;@dimen/jv_espace_3&quot;"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/activity_main.xml"
+            line="316"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="RtlSymmetry"
+        message="When you define `paddingStart` you should probably also define `paddingEnd` for right-to-left symmetry"
+        errorLine1="        android:paddingStart=&quot;21dp&quot;"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/jv_message_ia.xml"
+            line="60"
+            column="9"/>
+    </issue>
+
+</issues>

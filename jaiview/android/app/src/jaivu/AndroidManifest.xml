@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Série jaivu : ouvre seulement les apps de sa série (paquets aussi dans assets/config.json). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries>
+        <package android:name="com.jaivu.aiv" />
+        <package android:name="com.jaivu.ads" />
+        <package android:name="com.jaivu.nav.jaiview" />
+    </queries>
+</manifest>

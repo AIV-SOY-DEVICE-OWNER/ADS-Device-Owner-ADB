@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Série jarvis : ouvre seulement les apps de sa série (paquets aussi dans assets/config.json). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Série jarvis : réseau seulement vers le guichet de la porte (HTTPS, envois signés). La série jaivu n'a pas cette permission. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- 3.1 (55) : la ligne vers apigateway se rouvre tout de suite quand le téléphone change de réseau (Wi-Fi ↔ cellulaire). -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- 0.17.0 : entrée locale de la porte (127.0.0.1 seulement), service au premier plan démarré par Erick. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <!-- 0.17.2 : rouvrir l'entrée locale après un redémarrage SI elle était ouverte avant (état gardé). -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <queries>
+        <package android:name="com.jarvis.aiv" />
+        <package android:name="com.jarvis.ads" />
+        <package android:name="com.jarvis.nav.jaiview" />
+        <!-- JV9 : ouvrir le Terminal depuis Jarvis. -->
+        <package android:name="com.jarvis.terminal.jaiview" />
+        <!-- 3 déc. : envoyer à Claude Backend et Claude Frontend l'adresse de leur connecteur. -->
+        <package android:name="com.jarvis.terminal.backend" />
+        <package android:name="com.jarvis.terminal.frontend" />
+    </queries>
+    <application>
+        <!-- Entrée locale de la porte : écoute 127.0.0.1 seulement, ne fait que transporter les enveloppes
+             signées vers la porte de l'app. Démarrée/arrêtée depuis Compte > Porte locale. -->
+        <service
+            android:name=".coeur.ServiceEntree"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Local signed-envelope gate on 127.0.0.1 for on-device tools (no network)" />
+        </service>
+        <!-- 0.17.2 : redémarrage du téléphone / mise à jour de l'app → l'entrée locale se rouvre si Erick l'avait ouverte. -->
+        <receiver
+            android:name=".coeur.RepriseEntree"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+        <!-- AG03 : la ligne de Jarvis vers apigateway.aiv.soy (WebSocket sortant, bonjour signé), tenue au premier plan.
+             specialUse, pas dataSync : Android 15 coupe dataSync après 6 h. -->
+        <service
+            android:name=".ligne.ServiceLigne"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Outbound signed line to the owner's own relay (apigateway.aiv.soy) so that his MCP connectors can reach this app" />
+        </service>
+        <receiver
+            android:name=".ligne.RepriseLigne"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+        <!-- Lien d'activation vérifié (App Links) : https://aiv.soy/activer#code=XXXX-XXXX ; le code est dans le fragment. -->
+        <activity
+            android:name=".ligne.ActiviteActivation"
+            android:exported="true"
+            android:launchMode="singleTask">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" android:host="aiv.soy" android:path="/activer" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

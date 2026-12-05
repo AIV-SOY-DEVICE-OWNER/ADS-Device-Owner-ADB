@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Textes de la série jaivu. -->
+<resources>
+    <string name="app_nom">Jaivu</string>
+    <string name="jv_nom_assistant">Jaivu</string>
+    <string name="jv_chat_avertissement">Jaivu is an AI and can make mistakes.</string>
+    <!-- 3 déc. 2026 : les textes de main qui nomment l'assistant, à son nom chez les clients (série jaivu). -->
+    <string name="jv_voix_pas_branche_detail">The voice module will be integrated as is, not rewritten.</string>
+    <string name="jv_avis_note">Only your question and this answer will be sent, once Jaivu is connected. For now, the feedback stays on the phone.</string>
+    <string name="jv_reg_pied">Jaivu is not connected to anything yet. No key is asked for.</string>
+    <string name="jv_voix_reflechit">Jaivu is thinking…</string>
+    <string name="jv_voix_parle">Jaivu is answering…</string>
+    <string name="jv_voix_detail">Android speech recognition and voice, on the phone: your voice never leaves it. Only the text goes to Jaivu.</string>
+    <string name="jv_voix_pas_relie">Jaivu is not connected: nothing to read.</string>
+    <string name="jv_regvoix_choix">Jaivu\'s voice</string>
+    <string name="jv_regvoix_exemple">Hello, I am Jaivu. This is my voice.</string>
+</resources>

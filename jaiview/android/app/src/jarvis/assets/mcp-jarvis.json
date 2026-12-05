@@ -1,0 +1,106 @@
+{
+  "_note": "Série jarvis (AG03, manifeste v0.6 du projet test MCP). Serveur MCP DANS Jarvis : sert les appels qui arrivent par apigateway.aiv.soy, sans Termux, au nom du membre de la ligne de connecteur (AG04). Mêmes valeurs que /root/aiv-v2/mcp-jarvis/config.json et connecteur-public/config.json (outils_permis) ; l'épreuve EpreuvesMcp les compare.",
+  "schema": "jarvis-mcp/1",
+  "nom_porte": "porte",
+  "version_enveloppe": 1,
+  "prefixe_ordre": "porte-ordre-v1\n",
+  "prefixe_reponse": "porte-reponse-v1\n",
+  "genres": {
+    "projet": "projet",
+    "releve": "releve"
+  },
+  "actions": {
+    "lire": "lire",
+    "ecrire": "ecrire",
+    "etape": "etape",
+    "cocher": "cocher",
+    "fichier": "fichier",
+    "lire_fichier": "lire_fichier"
+  },
+  "texte_max": 16000,
+  "titre_etape_max": 200,
+  "fichier_nom_max": 120,
+  "fichier_partie_max": 8000,
+  "fichier_parties_max": 24,
+  "lecture_pages_max": 40,
+  "protocoles": [
+    "2025-06-18",
+    "2025-03-26",
+    "2024-11-05"
+  ],
+  "serveur": {
+    "nom": "jarvis-porte-locale",
+    "version": "0.4.0"
+  },
+  "cadre": {
+    "motif_maitre": "MAITRE-[A-Za-z0-9._-]{1,100}\\.md"
+  },
+  "decoupe": {
+    "champ": "tranche",
+    "raison": "reponse_trop_grande",
+    "actions": [
+      "lire",
+      "lire_fichier"
+    ],
+    "tranches_max": 512,
+    "reprises_max": 3
+  },
+  "envoi_max_octets": 65536,
+  "reponse_max_octets": 4194304,
+  "suivi": {
+    "titre": "Suivi · membres externes",
+    "proprietaire": "erick",
+    "marqueur": "[suivi/1]",
+    "membres_suivis": [
+      "claude-termux",
+      "claude-ai"
+    ]
+  },
+  "memoire": {
+    "marqueur": "[approbation/1]",
+    "projets": [
+      "2a34866526de0ccc194efe28d3c41360",
+      "473c127d66beaa12de7456bf6296dfbd",
+      "565ff2bcadb297d3aa8079265baefa25",
+      "b2286c7d2e1aa0ab65f5e8ff2a5c4a83",
+      "f5f5f2dc2a9caa7d15e356510db4f4e0",
+      "3ab84a2ac6adc5f91780744c3577aefa"
+    ],
+    "index_max": 4000
+  },
+  "outils_permis": [
+    "lister_projets",
+    "lire_projet",
+    "ecrire_message",
+    "ajouter_etape",
+    "cocher_etape",
+    "deposer_fichier_texte",
+    "relever_suivi",
+    "lire_cadre",
+    "lire_messages",
+    "lire_manifeste_coche",
+    "github_branches",
+    "github_lister",
+    "github_lire",
+    "github_ecrire",
+    "jeton_git",
+    "github_deposer",
+    "github_compiler"
+  ],
+  "prefixe_ecrit": "",
+  "methodes_repli_400": [
+    "server/discover"
+  ],
+  "signature_max_octets": 16384,
+  "_note_signature": "Même borne que porte-locale.json (signature_max_octets) : le Keystore (KeyMint) ne signe pas plus en Ed25519. Un envoi plus gros est refusé lisiblement, sans appeler la clé.",
+  "_note_github": "AG16 (annexe apigateway v0.3 §6 bis et §10) : outils GitHub montrés SEULEMENT à un connecteur dont la ligne signée porte « github ». lecture_max_octets = 1 Mo (limite de l'API contents de GitHub) ; ecriture_max_octets borné sous appel_corps_max_octets (700 000) une fois en base64 ; lignes_liste_max = lignes rendues par github_lister/github_branches. deposer_fichiers_max = 40 et deposer_max_octets = 600 000 (claude.ai, n° 2319) : la trame part du téléphone par la ligne, et un message WebSocket reçu par un Worker ne dépasse pas 1 Mio ; 600 000 octets font environ 800 000 en base64, plus l'enveloppe.",
+  "github": {
+    "organisation": "AIV-SOY",
+    "lecture_max_octets": 1000000,
+    "ecriture_max_octets": 400000,
+    "lignes_liste_max": 500,
+    "deposer_fichiers_max": 40,
+    "deposer_max_octets": 600000,
+    "go_vie_s": 86400
+  }
+}

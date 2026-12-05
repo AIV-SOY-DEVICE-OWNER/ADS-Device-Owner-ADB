@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Textes de la série jarvis. -->
+<resources>
+    <string name="app_nom">JARVIS</string>
+    <string name="jv_nom_assistant">Jarvis</string>
+    <string name="jv_chat_avertissement">Jarvis is an AI and can make mistakes.</string>
+</resources>
