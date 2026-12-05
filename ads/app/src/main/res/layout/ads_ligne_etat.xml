@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.7.0 : une ligne d'état : nom (place restante, 2 lignes puis « … ») et voyant dans la colonne
+     de droite ; dessous, le message en mots. Ligne en défaut : fond teinté (posé par le code). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="4dp"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/jv_espace_3"
+    android:paddingTop="8dp"
+    android:paddingEnd="@dimen/jv_espace_3"
+    android:paddingBottom="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:minHeight="52dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/ligne_nom"
+            style="@style/jv_corps"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="2" />
+
+        <TextView
+            android:id="@+id/ligne_voyant"
+            style="@style/ads_Voyant"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/ligne_message"
+        style="@style/jv_libelle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>

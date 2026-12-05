@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Une ligne de journal : l'heure en chasse fixe, le mot clair d'abord, le code en petit dessous. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/jv_espace_3"
+    android:orientation="vertical">
+
+    <TextView android:id="@+id/journal_mot" style="@style/jv_texte_carte" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/journal_code" style="@style/jv_journal" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/jv_texte_secondaire" />
+</LinearLayout>

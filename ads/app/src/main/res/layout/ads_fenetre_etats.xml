@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    1.7.0 (26 nov. 2026) : la fenêtre des états, la même pour les 4 apps (cadre claude.ai) :
+    icône, nom, voyant ; phrase d'erreur en mots s'il y en a une ; une ligne par état ; les autres
+    apps avec leur voyant ; UN seul bouton plein (la réparation) s'il y en a une ; « Fermer ».
+    Remplie par ui/FenetreEtats.kt. Sert à l'accueil (Device Owner posé), à EtatsActivity et à Réglages.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/fenetre_etats"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/etat_entete"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/jv_icone_ads" />
+
+        <TextView
+            android:id="@+id/etat_nom"
+            style="@style/jv_titre_ecran"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/jv_espace_3"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:text="@string/app_name" />
+
+        <TextView
+            android:id="@+id/etat_voyant"
+            style="@style/ads_Voyant"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/etat_phrase"
+        style="@style/jv_corps"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/jv_espace_3"
+        android:visibility="gone" />
+
+    <TextView
+        style="@style/jv_titre_section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/jv_espace_4"
+        android:layout_marginBottom="@dimen/jv_espace_1"
+        android:text="@string/ads_etats_section" />
+
+    <LinearLayout
+        android:id="@+id/etat_liste"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" />
+
+    <LinearLayout
+        android:id="@+id/etat_bloc_autres"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            style="@style/jv_titre_section"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/jv_espace_4"
+            android:layout_marginBottom="@dimen/jv_espace_1"
+            android:text="@string/jv_groupe_apps" />
+
+        <LinearLayout
+            android:id="@+id/etat_autres"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/etat_reparer"
+        style="@style/jv_BoutonPrincipal"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/jv_hauteur_controle"
+        android:layout_marginTop="@dimen/jv_espace_4"
+        android:textSize="16sp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/etat_fermer"
+        style="@style/jv_BoutonSecondaire"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/jv_hauteur_controle"
+        android:layout_marginTop="@dimen/jv_espace_3"
+        android:text="@string/ads_fermer"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/etat_message_action"
+        style="@style/jv_libelle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/jv_espace_3"
+        android:visibility="gone" />
+</LinearLayout>

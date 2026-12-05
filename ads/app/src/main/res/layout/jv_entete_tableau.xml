@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Un en-tête de colonne du Tableau (5.13), avec sa poignée de largeur à droite. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/jv_col_evenement"
+    android:layout_height="match_parent"
+    android:minHeight="@dimen/jv_hauteur_entete">
+
+    <TextView android:id="@+id/entete_texte" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/jv_entete" android:ellipsize="none" android:fontFamily="sans-serif-medium" android:gravity="center_vertical" android:minHeight="@dimen/jv_hauteur_entete" android:paddingStart="@dimen/jv_espace_3" android:paddingEnd="@dimen/jv_espace_2" android:singleLine="true" android:textColor="@color/jv_texte_secondaire" android:textSize="13sp" />
+
+    <View android:id="@+id/entete_trait" android:layout_width="@dimen/jv_trait_col" android:layout_height="match_parent" android:layout_gravity="end" android:background="@color/jv_info" android:visibility="gone" />
+
+    <FrameLayout android:id="@+id/entete_zone" android:layout_width="@dimen/jv_poignee_col_zone" android:layout_height="match_parent" android:layout_gravity="end">
+        <View android:id="@+id/entete_poignee" android:layout_width="@dimen/jv_poignee_col_l" android:layout_height="@dimen/jv_poignee_col_h" android:layout_gravity="end|center_vertical" android:layout_marginEnd="@dimen/jv_poignee_col_marge" android:background="@drawable/jv_poignee_col" />
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paire d'une Feuille du bas (5.11) : libellé au-dessus de sa valeur, puis 12 dp et un filet. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/jv_espace_3"
+    android:orientation="vertical">
+
+    <TextView android:id="@+id/paire_libelle" style="@style/jv_libelle" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/paire_valeur" style="@style/jv_valeur" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textIsSelectable="true" />
+    <View android:layout_width="match_parent" android:layout_height="@dimen/jv_filet" android:layout_marginTop="@dimen/jv_espace_3" android:background="@color/jv_bordure" />
+</LinearLayout>

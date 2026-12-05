@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.7.0 : fenêtre des états d'ADS (ouverte par le toucher d'un voyant). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/racine_etats"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/jv_fond"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/jv_espace_5"
+            android:paddingTop="@dimen/jv_espace_4"
+            android:paddingEnd="@dimen/jv_espace_5"
+            android:paddingBottom="@dimen/jv_espace_6">
+
+            <include layout="@layout/ads_fenetre_etats" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

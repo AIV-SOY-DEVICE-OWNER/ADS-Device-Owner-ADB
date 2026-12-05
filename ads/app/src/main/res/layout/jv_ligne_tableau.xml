@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Une ligne du Tableau (5.13) : texte coupé net, sur une ligne. Le mot clair d'abord, le code en petit dessous. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:baselineAligned="false"
+    android:clickable="true"
+    android:focusable="true"
+    android:orientation="horizontal">
+
+    <TextView android:id="@+id/cellule_heure" style="@style/jv_valeur" android:layout_width="@dimen/jv_col_heure" android:layout_height="match_parent" android:background="@drawable/jv_cellule" android:ellipsize="none" android:gravity="center_vertical" android:paddingStart="@dimen/jv_espace_3" android:paddingTop="@dimen/jv_espace_3" android:paddingEnd="@dimen/jv_espace_2" android:paddingBottom="@dimen/jv_espace_3" android:singleLine="true" />
+
+    <LinearLayout
+        android:id="@+id/cellule_evenement"
+        android:layout_width="@dimen/jv_col_evenement"
+        android:layout_height="match_parent"
+        android:background="@drawable/jv_cellule"
+        android:gravity="center_vertical"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/jv_espace_3"
+        android:paddingTop="@dimen/jv_espace_3"
+        android:paddingEnd="@dimen/jv_espace_2"
+        android:paddingBottom="@dimen/jv_espace_3">
+
+        <TextView android:id="@+id/cellule_mot" style="@style/jv_texte_carte" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="none" android:singleLine="true" />
+        <TextView android:id="@+id/cellule_code" style="@style/jv_journal" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="none" android:singleLine="true" android:textColor="@color/jv_texte_secondaire" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/cellule_valeur" style="@style/jv_texte_carte" android:layout_width="@dimen/jv_col_valeur" android:layout_height="match_parent" android:background="@drawable/jv_cellule" android:ellipsize="none" android:gravity="center_vertical" android:paddingStart="@dimen/jv_espace_3" android:paddingTop="@dimen/jv_espace_3" android:paddingEnd="@dimen/jv_espace_2" android:paddingBottom="@dimen/jv_espace_3" android:singleLine="true" />
+</LinearLayout>

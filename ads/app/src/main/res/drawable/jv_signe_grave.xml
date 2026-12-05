@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Signe de pastille JAIVU (design 4.3), couleur d etat fixe par jeton. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="10dp" android:height="10dp"
+    android:viewportWidth="10" android:viewportHeight="10">
+    <path android:fillColor="@color/jv_grave" android:pathData="M5 0 10 5 5 10 0 5z" />
+</vector>

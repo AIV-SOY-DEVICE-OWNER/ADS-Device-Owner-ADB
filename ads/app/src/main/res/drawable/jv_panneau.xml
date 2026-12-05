@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Panneau lateral (5.9) : fond surface, filet bordure de 1 dp a droite. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item><shape android:shape="rectangle"><solid android:color="@color/jv_bordure" /></shape></item>
+    <item android:end="1dp"><shape android:shape="rectangle"><solid android:color="@color/jv_surface" /></shape></item>
+</layer-list>

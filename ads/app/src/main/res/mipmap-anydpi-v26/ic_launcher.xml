@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Icône adaptative ADS : fond fixe, anneau orange, bouclier clair, point cyan (design JAIVU, section 6).
+    Aucune image bitmap : uniquement des vecteurs (léger, net à toutes les densités).
+    minSdk 29 > 26, donc l'icône adaptative suffit.
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/jv_icone_fond" />
+    <foreground android:drawable="@drawable/ic_launcher_foreground" />
+    <monochrome android:drawable="@drawable/ic_launcher_monochrome" />
+</adaptive-icon>

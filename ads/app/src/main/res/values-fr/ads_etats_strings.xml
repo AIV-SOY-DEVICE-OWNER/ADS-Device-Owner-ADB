@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.7.0 (26 nov. 2026) : textes de la pastille d'état. Les messages des états eux-mêmes sont dans assets/etats-ads.json (fr/en). -->
+<resources>
+    <string name="ads_voyant_inactif">Inactif</string>
+    <string name="ads_pastille_ok">Opérationnel</string>
+    <string name="ads_pastille_attention">Attention</string>
+    <string name="ads_etats_section">États</string>
+    <string name="ads_etats_catalogue_absent">La liste des états n\'a pas pu être lue : ADS ne peut pas dire que tout va bien.</string>
+    <string name="ads_fermer">Fermer</string>
+    <string name="ads_activation_titre">Activer ADS</string>
+    <string name="ads_activation_texte">ADS ne gère pas encore ce téléphone. La mise en service fait d\'ADS le propriétaire du téléphone ; cette page disparaît alors et ADS s\'ouvre sur ses états.</string>
+    <string name="ads_pied">ADS n\'affiche aucune donnée personnelle : ni numéro, ni nom, ni courriel. Rien ne part du téléphone tant qu\'aucune destination d\'envoi n\'est choisie.</string>
+    <string name="ads_reglages_gardien">Gardien</string>
+    <string name="ads_reparer_gardien">Démarrer le gardien</string>
+    <string name="ads_reparer_aiv">Réveiller AIV</string>
+    <string name="ads_reparer_ouvrir_jarvis">Ouvrir Jarvis</string>
+    <string name="ads_reparer_ouvrir_nav">Ouvrir JaiView</string>
+    <string name="ads_reparer_maintien">Relancer dans Termux</string>
+    <string name="ads_reparation_partie">Demande envoyée. La prochaine vérification dira si c\'est réparé.</string>
+    <string name="ads_reparation_refusee">Android a refusé la demande. Rien n\'a été changé.</string>
+    <string name="ads_etat_canal">États d\'ADS</string>
+    <string name="ads_etat_notif_urgent">ADS : quelque chose est arrêté</string>
+    <string name="ads_etat_notif_revenu">ADS : revenu à la normale</string>
+    <string name="ads_etat_notif_revenu_texte">Plus aucun état urgent.</string>
+    <string name="jv_code_event_refused">Événement refusé par le journal : il est perdu</string>
+    <string name="jv_code_envoi_sans_adresse">Aucune destination d\'envoi choisie : rien ne part, rien n\'est perdu</string>
+    <string name="jv_kind_shell_place">La place des relevés a changé de palier (rien d\'effacé)</string>
+    <string name="jv_kind_etat_change">Un état d\'ADS a changé</string>
+    <string name="jv_kind_etat_recu">Un état d\'une autre app a changé</string>
+    <string name="jv_kind_etat_refuse">Un message d\'une autre app a été refusé</string>
+</resources>

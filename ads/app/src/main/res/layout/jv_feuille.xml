@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Feuille du bas (5.11) : poignée, titre, paires libellé / valeur au complet, bouton en bas. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/feuille"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/jv_feuille"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/jv_espace_5"
+    android:paddingTop="@dimen/jv_espace_3"
+    android:paddingEnd="@dimen/jv_espace_5"
+    android:paddingBottom="@dimen/jv_espace_6">
+
+    <View android:layout_width="@dimen/jv_poignee_largeur" android:layout_height="@dimen/jv_poignee_hauteur" android:layout_gravity="center_horizontal" android:background="@drawable/jv_poignee" />
+    <TextView android:id="@+id/feuille_titre" style="@style/jv_etat" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" />
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:id="@+id/feuille_paires" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    </ScrollView>
+
+    <Button android:id="@+id/feuille_fermer" style="@style/jv_BoutonSecondaire" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jv_espace_4" android:text="@string/jv_fermer" />
+</LinearLayout>
