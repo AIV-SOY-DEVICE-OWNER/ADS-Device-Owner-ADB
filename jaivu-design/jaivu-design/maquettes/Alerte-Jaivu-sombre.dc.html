@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Jaivu — hors ligne, mode sombre</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#22D3EE}a:hover{color:#E7EDF7}
+input::placeholder{color:#9AA9C2;opacity:1}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; display: flex; flex-direction: column; overflow: hidden; background: #0B1220; color: #E7EDF7; font-family: system-ui, Roboto, sans-serif">
+<header style="display: flex; align-items: center; gap: 12px; min-height: 57px; box-sizing: border-box; padding: 0 16px 0 4px; background: #070C16; border-bottom: 1px solid #22304A; flex: none">
+<button type="button" aria-label="Ouvrir le menu" style="width: 48px; height: 48px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 12px; background: transparent; color: #E7EDF7; flex: none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+<img src="/_blob/88ad0090be2d329784c170f2ec923b10" alt="" style="width: 32px; height: 32px; flex: none">
+<div style="display: flex; flex-direction: column; flex-grow: 1; min-width: 0">
+<span style="font-size: 17px; line-height: 24px; font-weight: 700; color: #E7EDF7">Jaivu</span>
+<span style="font-size: 13px; line-height: 18px; color: #9AA9C2">Assistant</span>
+</div>
+<span style="display: inline-flex; align-items: center; gap: 8px; min-height: 28px; box-sizing: border-box; padding: 0 12px; border-radius: 999px; border: 1px solid #22304A; background: #131C2E; color: #E7EDF7; font-size: 13px; line-height: 18px; white-space: nowrap; flex: none"><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="#9AA9C2" stroke-width="2" aria-hidden="true" style="flex: none"><circle cx="5" cy="5" r="4"></circle></svg>Hors ligne</span>
+</header>
+<main style="flex-grow: 1; min-height: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; padding: 16px 20px 24px">
+<div style="display: flex"><span style="display: inline-flex; align-items: center; gap: 8px; min-height: 28px; box-sizing: border-box; padding: 0 12px; border-radius: 999px; border: 1px solid #22304A; background: #131C2E; color: #E7EDF7; font-size: 13px; line-height: 18px; white-space: nowrap; flex: none"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M6 1 11 3v4.2c0 2.9-2.2 4.8-5 5.8-2.8-1-5-2.9-5-5.8V3z"></path></svg>Protégée par ADS</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h1 style="margin: 0; font-size: 22px; line-height: 28px; font-weight: 700; color: #E7EDF7">Bienvenue</h1>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #E7EDF7">Jaivu n'est pas joignable pour l'instant.</p>
+</div>
+<div style="flex-grow: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px">
+<button type="button" aria-label="Appuie pour parler" disabled="true" style="opacity: 0.45; width: 96px; height: 96px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 999px; background: #FB923C; color: #0B1220"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v3"></path></svg></button>
+<button type="button" style="min-height: 48px; box-sizing: border-box; padding: 0 20px; border-radius: 12px; font-family: inherit; font-size: 15px; line-height: 20px; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid #5F7397; background: transparent; color: #22D3EE">Réessayer</button>
+</div>
+<section style="display: flex; flex-direction: column; gap: 12px; padding: 16px; background: #131C2E; border: 1px solid #22304A; border-radius: 12px">
+<h2 style="margin: 0; font-size: 13px; line-height: 18px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #22D3EE">État de Jaivu</h2>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px"><span style="font-size: 13px; line-height: 18px; color: #9AA9C2">Assistant Android</span><span style="font-family: ui-monospace, 'Roboto Mono', monospace; font-size: 14px; line-height: 20px; color: #E7EDF7; text-align: right">actif</span></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px"><span style="font-size: 13px; line-height: 18px; color: #9AA9C2">Badge du téléphone</span><span style="font-family: ui-monospace, 'Roboto Mono', monospace; font-size: 14px; line-height: 20px; color: #E7EDF7; text-align: right">valide</span></div>
+</section>
+</main>
+<footer style="display: flex; align-items: center; gap: 8px; padding: 12px 16px; background: #070C16; border-top: 1px solid #22304A; flex: none">
+<input type="text" aria-label="Message" placeholder="Écris ton message…" style="flex-grow: 1; min-width: 0; height: 48px; box-sizing: border-box; padding: 0 16px; border-radius: 12px; border: 1px solid #5F7397; background: #131C2E; color: #E7EDF7; font-family: inherit; font-size: 16px; line-height: 24px">
+<button type="button" aria-label="Envoyer" style="width: 48px; height: 48px; display: grid; place-items: center; padding: 0; border: 1px solid #5F7397; border-radius: 12px; background: transparent; color: #22D3EE; flex: none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 19V5M6 11l6-6 6 6"></path></svg></button>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
