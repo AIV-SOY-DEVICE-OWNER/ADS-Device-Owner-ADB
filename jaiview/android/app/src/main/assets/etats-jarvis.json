@@ -1,0 +1,172 @@
+{
+  "schema": "jarvis-etats/1",
+  "_note": "JARVIS 0.18.0 (26 nov. 2026) : pastille d'état. Lu STRICTEMENT par etat/Pastille.kt (un écart = catalogue refusé : voyant jaune « non mesuré »). VALEURS ici, NOMS dans le code. Couleurs : vert = prouvé bon, jaune = à regarder, orange = urgent (arrêté), rouge = perte de données. « ads » = code de la table fermée d'ADS (etats-ads.json, recus.jarvis), même couleur obligatoire ; \"\" = pas de code chez ADS (signal non envoyé, listé au rapport). « evenement » = vert tant que rien n'arrive. « retour_vert_s » = retour au vert sans nouvelle occurrence (0 = seulement par une mesure bonne).",
+  "grace_demarrage_secondes": 180,
+  "disque_jaune_libre_mo": 3072,
+  "disque_rouge_libre_mo": 768,
+  "fichiers_jaune_mo": 512,
+  "accuse_attente_secondes": 30,
+  "renvoi_antirebond_secondes": 60,
+  "lien_perime_secondes": 900,
+  "veille_perime_secondes": 1200,
+  "message_partie_max_caracteres": 16000,
+  "message_total_max_caracteres": 1000000,
+  "terminal_archive_octets": 600000,
+  "action_vie": "com.jaivu.ads.action.ALIVE",
+  "actif": {"m": {"fr": "Actif", "en": "Active"}, "f": {"fr": "Active", "en": "Active"}, "mp": {"fr": "Actifs", "en": "Active"}, "fp": {"fr": "Actives", "en": "Active"}},
+  "inactif": {"m": {"fr": "Inactif", "en": "Inactive"}, "f": {"fr": "Inactive", "en": "Inactive"}, "mp": {"fr": "Inactifs", "en": "Inactive"}, "fp": {"fr": "Inactives", "en": "Inactive"}},
+  "lancement": {"fr": "Lancement en cours", "en": "Starting"},
+  "non_mesure": {"fr": "Pas mesuré depuis le lancement.", "en": "Not measured since start."},
+  "raison_inconnue": {"fr": "Refusé. Le détail est au terminal.", "en": "Refused. Details are in the terminal."},
+  "tout_va": {"fr": "Tout est vérifié.", "en": "Everything is checked."},
+  "aucune_etape": {"fr": "aucune étape", "en": "no step"},
+  "reparations": {
+    "ouvrir_compte": {"fr": "Ouvrir Mon compte", "en": "Open My account"},
+    "ouvrir_reglages": {"fr": "Ouvrir les réglages", "en": "Open settings"},
+    "ouvrir_android": {"fr": "Réglages Android de JARVIS", "en": "JARVIS Android settings"},
+    "ouvrir_notifs": {"fr": "Autoriser les notifications", "en": "Allow notifications"},
+    "ouvrir_stockage": {"fr": "Voir le stockage", "en": "See storage"}
+  },
+  "etats": [
+    {"code": "porte", "page": "compte", "nom": {"fr": "Porte de l'app", "en": "App gate"}, "genre": "f", "evenement": false, "retour_vert_s": 0, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Ouverte : elle vérifie et signe chaque échange.", "en": "Open: it checks and signs every exchange.", "ads": "", "reparer": ""},
+      "sans_objet": {"couleur": "vert", "fr": "Pas de porte dans cette série : sans objet.", "en": "No gate in this series: not needed.", "ads": "", "reparer": ""},
+      "fermee": {"couleur": "orange", "fr": "Fermée : plus aucun envoi signé ne passe.", "en": "Closed: no signed message goes through.", "ads": "jarvis.porte_fermee", "reparer": "ouvrir_compte"},
+      "erreur": {"couleur": "orange", "fr": "La porte n'a pas pu démarrer.", "en": "The gate could not start.", "ads": "jarvis.porte_erreur", "reparer": "ouvrir_compte"},
+      "journal_altere": {"couleur": "rouge", "fr": "Le journal signé de la porte est abîmé.", "en": "The gate's signed log is damaged.", "ads": "jarvis.journal_altere", "reparer": "ouvrir_compte"}}},
+    {"code": "lien", "page": "compte", "nom": {"fr": "Échanges avec la porte", "en": "Exchanges with the gate"}, "genre": "mp", "evenement": false, "retour_vert_s": 0, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Le dernier échange a réussi.", "en": "The last exchange worked.", "ads": "", "reparer": ""},
+      "sans_objet": {"couleur": "vert", "fr": "Pas de porte dans cette série : sans objet.", "en": "No gate in this series: not needed.", "ads": "", "reparer": ""},
+      "hors_ligne": {"couleur": "orange", "fr": "Le dernier échange a échoué : plus d'ordres ni de réponses.", "en": "The last exchange failed: no more orders or answers.", "ads": "jarvis.hors_ligne", "reparer": "ouvrir_compte"},
+      "sans_echange": {"couleur": "jaune", "fr": "Aucun échange récent avec le guichet.", "en": "No recent exchange with the counter.", "ads": "jarvis.lien_non_mesure", "reparer": ""}}},
+    {"code": "ecriture", "page": "compte", "nom": {"fr": "Écriture des données", "en": "Data writing"}, "genre": "f", "evenement": true, "retour_vert_s": 0, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Chaque écriture est gardée.", "en": "Every write is kept.", "ads": "", "reparer": ""},
+      "impossible": {"couleur": "rouge", "fr": "Écriture impossible : rien de nouveau n'est gardé.", "en": "Writing impossible: nothing new is kept.", "ads": "jarvis.ecriture_impossible", "reparer": "ouvrir_stockage"}}},
+    {"code": "disque", "page": "reglages", "nom": {"fr": "Place sur le téléphone", "en": "Phone storage"}, "genre": "f", "evenement": false, "retour_vert_s": 0, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Assez de place libre.", "en": "Enough free space.", "ads": "", "reparer": ""},
+      "basse": {"couleur": "jaune", "fr": "Peu de place libre : il faudra en faire.", "en": "Little free space: make some soon.", "ads": "", "reparer": "ouvrir_stockage"},
+      "pleine": {"couleur": "rouge", "fr": "Presque plus de place : les écritures vont échouer.", "en": "Almost no space: writes will fail.", "ads": "", "reparer": "ouvrir_stockage"}}},
+    {"code": "fichiers", "page": "reglages", "nom": {"fr": "Taille des fichiers de JARVIS", "en": "JARVIS file size"}, "genre": "f", "evenement": false, "retour_vert_s": 0, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Taille mesurée, sous le seuil.", "en": "Size measured, under the limit.", "ads": "", "reparer": ""},
+      "grande": {"couleur": "jaune", "fr": "Les journaux grossissent : à archiver hors du téléphone.", "en": "Logs are growing: archive them off the phone.", "ads": "jarvis.journal_taille", "reparer": "ouvrir_stockage"}}},
+    {"code": "signature", "page": "conversation", "nom": {"fr": "Taille des messages signés", "en": "Signed message size"}, "genre": "f", "evenement": true, "retour_vert_s": 3600, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Chaque message tient dans la signature.", "en": "Every message fits the signature.", "ads": "", "reparer": ""},
+      "trop_longue": {"couleur": "orange", "fr": "Un message était trop long pour être signé : il n'est pas parti.", "en": "A message was too long to sign: it was not sent.", "ads": "jarvis.signature_trop_longue", "reparer": ""}}},
+    {"code": "lecture", "page": "projets", "nom": {"fr": "Lecture des projets", "en": "Project reading"}, "genre": "f", "evenement": true, "retour_vert_s": 3600, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Les lectures passent.", "en": "Reads go through.", "ads": "", "reparer": ""},
+      "trop_grande": {"couleur": "orange", "fr": "Une réponse était trop grande pour être relue.", "en": "An answer was too large to read.", "ads": "jarvis.lecture_trop_grande", "reparer": ""}}},
+    {"code": "heure", "page": "compte", "nom": {"fr": "Heure du téléphone", "en": "Phone time"}, "genre": "f", "evenement": true, "retour_vert_s": 3600, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Dans la fenêtre de la porte.", "en": "Inside the gate's window.", "ads": "", "reparer": ""},
+      "hors_fenetre": {"couleur": "jaune", "fr": "Un envoi a été refusé : heure hors de la fenêtre de 2 min.", "en": "A message was refused: time outside the 2 min window.", "ads": "jarvis.heure", "reparer": "ouvrir_android"}}},
+    {"code": "session", "page": "compte", "nom": {"fr": "Session de 12 h", "en": "12 h session"}, "genre": "f", "evenement": true, "retour_vert_s": 3600, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Acceptée par la porte.", "en": "Accepted by the gate.", "ads": "", "reparer": ""},
+      "refusee": {"couleur": "jaune", "fr": "La porte a refusé la session : la prochaine question demandera l'empreinte.", "en": "The gate refused the session: the next question will ask for the fingerprint.", "ads": "jarvis.session", "reparer": "ouvrir_compte"}}},
+    {"code": "entree", "page": "compte", "nom": {"fr": "Entrée locale (Claude dans Termux)", "en": "Local entry (Claude in Termux)"}, "genre": "f", "evenement": false, "retour_vert_s": 0, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Ouverte sur 127.0.0.1.", "en": "Open on 127.0.0.1.", "ads": "", "reparer": ""},
+      "non_demandee": {"couleur": "vert", "fr": "Fermée à ta demande : sans objet.", "en": "Closed as you asked: not needed.", "ads": "", "reparer": ""},
+      "fermee": {"couleur": "orange", "fr": "Fermée alors que tu l'avais ouverte : Claude dans Termux ne parle plus à JARVIS.", "en": "Closed although you opened it: Claude in Termux no longer reaches JARVIS.", "ads": "", "reparer": "ouvrir_compte"},
+      "ecoute": {"couleur": "orange", "fr": "Le port est déjà pris : l'entrée ne peut pas écouter.", "en": "The port is already taken: the entry cannot listen.", "ads": "jarvis.entree_ecoute", "reparer": "ouvrir_compte"},
+      "reprise": {"couleur": "orange", "fr": "Android a refusé de la rouvrir : rouvre-la dans Mon compte.", "en": "Android refused to reopen it: reopen it in My account.", "ads": "jarvis.entree_reprise", "reparer": "ouvrir_compte"}}},
+    {"code": "ligne", "page": "compte", "nom": {"fr": "Ligne vers apigateway (connecteurs de claude.ai)", "en": "Line to apigateway (claude.ai connectors)"}, "genre": "f", "evenement": false, "retour_vert_s": 0, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Ouverte : les connecteurs de claude.ai joignent JARVIS.", "en": "Open: claude.ai connectors reach JARVIS.", "ads": "", "reparer": ""},
+      "non_demandee": {"couleur": "vert", "fr": "Pas inscrite ou fermée à ta demande : sans objet.", "en": "Not registered or closed as you asked: not needed.", "ads": "", "reparer": ""},
+      "connexion": {"couleur": "jaune", "fr": "En train de s'ouvrir.", "en": "Opening.", "ads": "", "reparer": ""},
+      "fermee": {"couleur": "orange", "fr": "Fermée alors que tu l'avais ouverte : les connecteurs de claude.ai ne joignent plus JARVIS. Nouvel essai tout seul.", "en": "Closed although you opened it: claude.ai connectors no longer reach JARVIS. Retrying by itself.", "ads": "", "reparer": ""},
+      "reprise": {"couleur": "orange", "fr": "Android a refusé de la rouvrir : ouvre JARVIS pour la relancer.", "en": "Android refused to reopen it: open JARVIS to restart it.", "ads": "", "reparer": ""},
+      "refus": {"couleur": "orange", "fr": "Le site a refusé la ligne : nouvel essai dans 10 minutes.", "en": "The site refused the line: retrying in 10 minutes.", "ads": "", "reparer": ""},
+      "remplacee": {"couleur": "orange", "fr": "Une autre ligne de cette installation a pris la place.", "en": "Another line of this installation took its place.", "ads": "", "reparer": ""}}},
+    {"code": "entree_requetes", "page": "compte", "nom": {"fr": "Requêtes de l'entrée locale", "en": "Local entry requests"}, "genre": "fp", "evenement": true, "retour_vert_s": 3600, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Servies.", "en": "Served.", "ads": "", "reparer": ""},
+      "refus": {"couleur": "jaune", "fr": "Une requête a été refusée par l'entrée ; l'entrée reste ouverte.", "en": "A request was refused by the entry; the entry stays open.", "ads": "jarvis.entree_refus", "reparer": ""},
+      "evincee": {"couleur": "jaune", "fr": "Une réponse gardée a été remplacée avant d'être relevée (l'état reste dans la porte).", "en": "A kept answer was replaced before pickup (the state stays in the gate).", "ads": "jarvis.reponse_evincee", "reparer": ""}}},
+    {"code": "source", "page": "conversation", "nom": {"fr": "Réponses de la conversation", "en": "Conversation answers"}, "genre": "fp", "evenement": false, "retour_vert_s": 0, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Une source répond.", "en": "A source answers.", "ads": "", "reparer": ""},
+      "sans_source": {"couleur": "orange", "fr": "Aucune source choisie : JARVIS ne répond plus.", "en": "No source chosen: JARVIS no longer answers.", "ads": "jarvis.sans_source", "reparer": "ouvrir_reglages"},
+      "muette": {"couleur": "orange", "fr": "La source ne répond plus (pas de réponse à la dernière question).", "en": "The source no longer answers (no answer to the last question).", "ads": "jarvis.source_muette", "reparer": ""},
+      "modele_refus": {"couleur": "orange", "fr": "Le modèle a refusé (quota ou modèle non permis).", "en": "The model refused (quota or model not allowed).", "ads": "jarvis.modele_refus", "reparer": ""}}},
+    {"code": "signatures", "page": "projets", "nom": {"fr": "Signatures des membres", "en": "Member signatures"}, "genre": "fp", "evenement": true, "retour_vert_s": 3600, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Chaque message est signé par son auteur.", "en": "Every message is signed by its author.", "ads": "", "reparer": ""},
+      "reponse": {"couleur": "orange", "fr": "Une réponse non signée a été écartée.", "en": "An unsigned answer was dropped.", "ads": "jarvis.signature_fausse", "reparer": ""},
+      "projet": {"couleur": "orange", "fr": "Un message de projet n'a pas une signature vérifiée.", "en": "A project message has no verified signature.", "ads": "jarvis.projet_non_signe", "reparer": ""}}},
+    {"code": "depot", "page": "conversation", "nom": {"fr": "Conversations gardées", "en": "Kept conversations"}, "genre": "fp", "evenement": true, "retour_vert_s": 86400, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Tout est gardé.", "en": "Everything is kept.", "ads": "", "reparer": ""},
+      "illisible": {"couleur": "rouge", "fr": "Le fichier des conversations était illisible : mis de côté, rien n'est effacé.", "en": "The conversation file was unreadable: set aside, nothing deleted.", "ads": "jarvis.depot_illisible", "reparer": ""},
+      "non_garde": {"couleur": "rouge", "fr": "Un message n'a pas pu être gardé.", "en": "A message could not be kept.", "ads": "jarvis.message_non_garde", "reparer": "ouvrir_stockage"}}},
+    {"code": "veille", "page": "projets", "nom": {"fr": "Veille des projets", "en": "Project watch"}, "genre": "f", "evenement": false, "retour_vert_s": 0, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Elle lit les projets.", "en": "It reads the projects.", "ads": "", "reparer": ""},
+      "sans_objet": {"couleur": "vert", "fr": "Pas de porte dans cette série : sans objet.", "en": "No gate in this series: not needed.", "ads": "", "reparer": ""},
+      "sans_session": {"couleur": "orange", "fr": "Arrêtée : la session de 12 h est fermée. Les messages des autres n'arrivent plus.", "en": "Stopped: the 12 h session is closed. Others' messages no longer arrive.", "ads": "jarvis.veille_arretee", "reparer": "ouvrir_compte"},
+      "echec": {"couleur": "orange", "fr": "Arrêtée : la dernière lecture a échoué.", "en": "Stopped: the last read failed.", "ads": "jarvis.veille_arretee", "reparer": ""},
+      "tache": {"couleur": "orange", "fr": "La veille ne tourne plus quand JARVIS est fermé.", "en": "The watch no longer runs when JARVIS is closed.", "ads": "jarvis.veille_tache", "reparer": ""}}},
+    {"code": "projet_refus", "page": "projets", "nom": {"fr": "Écritures dans les projets", "en": "Project writes"}, "genre": "fp", "evenement": true, "retour_vert_s": 3600, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Acceptées.", "en": "Accepted.", "ads": "", "reparer": ""},
+      "refusee": {"couleur": "jaune", "fr": "Une écriture a été refusée (pause, fermé ou trop gros) : rien n'est perdu.", "en": "A write was refused (paused, closed or too big): nothing lost.", "ads": "jarvis.projet_refus", "reparer": ""}}},
+    {"code": "suivi", "page": "projets", "nom": {"fr": "Suivi pour claude-termux", "en": "Follow-up for claude-termux"}, "genre": "m", "evenement": true, "retour_vert_s": 0, "motifs": {
+      "ok": {"couleur": "vert", "fr": "claude-termux est prévenu.", "en": "claude-termux is told.", "ads": "", "reparer": ""},
+      "non_depose": {"couleur": "orange", "fr": "Le suivi n'a pas été déposé : claude-termux n'est pas prévenu.", "en": "The follow-up was not filed: claude-termux is not told.", "ads": "jarvis.suivi", "reparer": ""}}},
+    {"code": "notifs", "page": "reglages", "nom": {"fr": "Notifications", "en": "Notifications"}, "genre": "fp", "evenement": false, "retour_vert_s": 0, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Permises, canaux ouverts.", "en": "Allowed, channels open.", "ads": "", "reparer": ""},
+      "refusees": {"couleur": "orange", "fr": "Refusées : réponses et projets n'avertissent plus.", "en": "Refused: answers and projects no longer alert.", "ads": "jarvis.notif_refusee", "reparer": "ouvrir_notifs"},
+      "canal_coupe": {"couleur": "orange", "fr": "Un canal (projets, réponses ou alertes) est coupé.", "en": "A channel (projects, answers or alerts) is off.", "ads": "jarvis.canal_coupe", "reparer": "ouvrir_notifs"}}},
+    {"code": "micro", "page": "reglages", "nom": {"fr": "Micro", "en": "Microphone"}, "genre": "m", "evenement": false, "retour_vert_s": 0, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Permis à JARVIS.", "en": "Allowed for JARVIS.", "ads": "", "reparer": ""},
+      "retire": {"couleur": "jaune", "fr": "Retiré à JARVIS : la voix tombe, le texte marche.", "en": "Removed from JARVIS: voice is off, text works.", "ads": "jarvis.micro_retire", "reparer": "ouvrir_android"}}},
+    {"code": "voix", "page": "reglages", "nom": {"fr": "Dictée", "en": "Dictation"}, "genre": "f", "evenement": true, "retour_vert_s": 3600, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Elle marche.", "en": "It works.", "ads": "", "reparer": ""},
+      "service": {"couleur": "jaune", "fr": "Le service vocal d'Android n'a plus le micro.", "en": "Android's voice service lost the microphone.", "ads": "jarvis.micro_service", "reparer": ""},
+      "indisponible": {"couleur": "jaune", "fr": "Dictée indisponible ou en échec.", "en": "Dictation unavailable or failing.", "ads": "jarvis.dictee", "reparer": ""}}},
+    {"code": "connecteurs", "page": "compte", "nom": {"fr": "Connecteurs claude.ai", "en": "claude.ai connectors"}, "genre": "mp", "evenement": true, "retour_vert_s": 0, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Aucune révocation en attente.", "en": "No pending revocation.", "ads": "", "reparer": ""},
+      "revocation": {"couleur": "orange", "fr": "Une révocation n'a pas été déposée : l'adresse reste ouverte. Refais-la.", "en": "A revocation was not filed: the address stays open. Redo it.", "ads": "jarvis.revocation_echouee", "reparer": "ouvrir_compte"}}},
+    {"code": "terminal", "page": "", "nom": {"fr": "Terminal", "en": "Terminal"}, "genre": "m", "evenement": true, "retour_vert_s": 86400, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Tout est gardé ; les vieux morceaux sont archivés.", "en": "Everything is kept; old parts are archived.", "ads": "", "reparer": ""},
+      "archive_impossible": {"couleur": "rouge", "fr": "Une ligne du terminal n'a pas pu être gardée.", "en": "A terminal line could not be kept.", "ads": "jarvis.terminal_coupe", "reparer": "ouvrir_stockage"}}},
+    {"code": "langue_test", "page": "reglages", "nom": {"fr": "Langue de test", "en": "Test language"}, "genre": "f", "evenement": true, "retour_vert_s": 3600, "motifs": {
+      "ok": {"couleur": "vert", "fr": "Rien à signaler.", "en": "Nothing to report.", "ads": "", "reparer": ""},
+      "refus": {"couleur": "jaune", "fr": "ADS a refusé ou est absent.", "en": "ADS refused or is missing.", "ads": "jarvis.langue_test", "reparer": ""}}},
+    {"code": "ads", "page": "", "nom": {"fr": "Lien avec ADS", "en": "Link with ADS"}, "genre": "m", "evenement": false, "retour_vert_s": 0, "motifs": {
+      "ok": {"couleur": "vert", "fr": "ADS a accusé réception.", "en": "ADS acknowledged.", "ads": "", "reparer": ""},
+      "sans_objet": {"couleur": "vert", "fr": "Pas d'ADS dans cette série : sans objet.", "en": "No ADS in this series: not needed.", "ads": "", "reparer": ""},
+      "sans_accuse": {"couleur": "jaune", "fr": "ADS n'a pas accusé réception.", "en": "ADS did not acknowledge.", "ads": "", "reparer": ""},
+      "absent": {"couleur": "jaune", "fr": "ADS n'est pas installé.", "en": "ADS is not installed.", "ads": "", "reparer": ""}}}
+  ],
+  "raisons": [
+    {"prefixe": "hors_delai", "fr": "Refusé : l'heure du téléphone est hors de la fenêtre.", "en": "Refused: the phone time is outside the window.", "etat": "heure", "motif": "hors_fenetre"},
+    {"prefixe": "verification_impossible", "fr": "Ce téléphone ne sait pas vérifier la signature.", "en": "This phone cannot check the signature.", "etat": "", "motif": ""},
+    {"prefixe": "porte_fermee", "fr": "La porte est fermée.", "en": "The gate is closed.", "etat": "porte", "motif": "fermee"},
+    {"prefixe": "porte_locale_absente", "fr": "La porte n'a pas démarré.", "en": "The gate did not start.", "etat": "porte", "motif": "erreur"},
+    {"prefixe": "cle_proprietaire_absente", "fr": "Ta clé n'existe pas encore sur ce téléphone.", "en": "Your key does not exist yet on this phone.", "etat": "", "motif": ""},
+    {"prefixe": "android_trop_ancien", "fr": "Android trop ancien pour la porte.", "en": "Android too old for the gate.", "etat": "", "motif": ""},
+    {"prefixe": "acte_avant_echoue", "fr": "Écriture impossible (place ou fichier) : rien n'a été fait.", "en": "Writing impossible (space or file): nothing was done.", "etat": "ecriture", "motif": "impossible"},
+    {"prefixe": "depot_echoue", "fr": "Écriture impossible (place ou fichier) : rien n'a été fait.", "en": "Writing impossible (space or file): nothing was done.", "etat": "ecriture", "motif": "impossible"},
+    {"prefixe": "reglages_ecriture_impossible", "fr": "Écriture impossible (place ou fichier) : rien n'a été fait.", "en": "Writing impossible (space or file): nothing was done.", "etat": "ecriture", "motif": "impossible"},
+    {"prefixe": "reponse_trop_grande", "fr": "Réponse trop grande pour être relue.", "en": "Answer too large to read.", "etat": "lecture", "motif": "trop_grande"},
+    {"prefixe": "reponse_trop_grosse", "fr": "Réponse trop grande pour être relue.", "en": "Answer too large to read.", "etat": "lecture", "motif": "trop_grande"},
+    {"prefixe": "tranche_invalide", "fr": "Réponse trop grande pour être relue.", "en": "Answer too large to read.", "etat": "lecture", "motif": "trop_grande"},
+    {"prefixe": "signature_trop_longue", "fr": "Message trop long pour être signé : coupe-le en deux.", "en": "Message too long to sign: split it in two.", "etat": "signature", "motif": "trop_longue"},
+    {"prefixe": "ProviderException", "fr": "Message trop long pour être signé : coupe-le en deux.", "en": "Message too long to sign: split it in two.", "etat": "signature", "motif": "trop_longue"},
+    {"prefixe": "session_refusee", "fr": "La porte a refusé la session.", "en": "The gate refused the session.", "etat": "session", "motif": "refusee"},
+    {"prefixe": "reponse_non_signee_par_la_porte", "fr": "La réponse n'était pas signée par la porte : écartée.", "en": "The answer was not signed by the gate: dropped.", "etat": "", "motif": ""},
+    {"prefixe": "reponse_pour_un_autre_envoi", "fr": "La réponse ne correspondait pas à l'envoi : écartée.", "en": "The answer did not match the message: dropped.", "etat": "", "motif": ""},
+    {"prefixe": "reponse_illisible", "fr": "Réponse illisible.", "en": "Unreadable answer.", "etat": "", "motif": ""},
+    {"prefixe": "pas_de_reponse_de_la_porte", "fr": "La porte n'a pas répondu.", "en": "The gate did not answer.", "etat": "lien", "motif": "hors_ligne"},
+    {"prefixe": "guichet_absent", "fr": "Adresse de la porte absente de la config.", "en": "Gate address missing from the config.", "etat": "", "motif": ""},
+    {"prefixe": "table_non_signee", "fr": "Aucune table signée sur ce téléphone.", "en": "No signed table on this phone.", "etat": "", "motif": ""},
+    {"prefixe": "aucune_table_signee", "fr": "Aucune table signée sur ce téléphone.", "en": "No signed table on this phone.", "etat": "", "motif": ""},
+    {"prefixe": "signature_impossible", "fr": "Signature impossible : empreinte manquée ou clé indisponible.", "en": "Signing impossible: fingerprint missed or key unavailable.", "etat": "", "motif": ""},
+    {"prefixe": "UserNotAuthenticatedException", "fr": "Empreinte demandée : refais le geste.", "en": "Fingerprint needed: try again.", "etat": "", "motif": ""},
+    {"prefixe": "pause", "fr": "Projet en pause : seul son créateur peut agir.", "en": "Project paused: only its creator can act.", "etat": "projet_refus", "motif": "refusee"},
+    {"prefixe": "ferme", "fr": "Projet archivé : on ne peut plus y écrire.", "en": "Project archived: no more writing.", "etat": "projet_refus", "motif": "refusee"},
+    {"prefixe": "trop_gros", "fr": "Trop gros pour la porte.", "en": "Too big for the gate.", "etat": "projet_refus", "motif": "refusee"},
+    {"prefixe": "fichier_illisible", "fr": "Fichier illisible.", "en": "Unreadable file.", "etat": "", "motif": ""},
+    {"prefixe": "image_illisible", "fr": "Image illisible.", "en": "Unreadable image.", "etat": "", "motif": ""},
+    {"prefixe": "connecteurs_absent", "fr": "Réglages des connecteurs absents.", "en": "Connector settings missing.", "etat": "", "motif": ""},
+    {"prefixe": "nom_invalide", "fr": "Nom refusé (lettres, chiffres, 40 au plus).", "en": "Name refused (letters, digits, 40 at most).", "etat": "", "motif": ""},
+    {"prefixe": "membre_sans_cle", "fr": "Choisis un membre dont la clé est dans Jarvis.", "en": "Choose a member whose key is in Jarvis.", "etat": "", "motif": ""},
+    {"prefixe": "github_", "fr": "Accès GitHub refusé (dépôt ou droit inconnu).", "en": "GitHub access refused (unknown repository or right).", "etat": "", "motif": ""},
+    {"prefixe": "IOException", "fr": "Échange impossible (réseau ou fichier).", "en": "Exchange impossible (network or file).", "etat": "", "motif": ""},
+    {"prefixe": "SocketTimeoutException", "fr": "Pas de réponse à temps.", "en": "No answer in time.", "etat": "", "motif": ""},
+    {"prefixe": "quota", "fr": "Quota du modèle atteint.", "en": "Model quota reached.", "etat": "source", "motif": "modele_refus"},
+    {"prefixe": "modele_non_permis", "fr": "Modèle non permis par la série signée.", "en": "Model not allowed by the signed series.", "etat": "source", "motif": "modele_refus"}
+  ]
+}

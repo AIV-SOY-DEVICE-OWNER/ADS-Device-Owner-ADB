@@ -1,0 +1,4 @@
+{
+  "_LISEZMOI": "Descriptions lisibles des modèles, affichées sous leur nom dans le choix du modèle d'un poste. La LISTE des modèles vient de la porte (modeles_permis), jamais d'ici : un modèle absent d'ici s'affiche par son nom seul. Vide pour l'instant : aucun modèle n'est décrit ici.",
+  "modeles": {}
+}

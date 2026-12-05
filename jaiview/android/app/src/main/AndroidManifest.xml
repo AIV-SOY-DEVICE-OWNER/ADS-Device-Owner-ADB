@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        JAIVIEW (com.jarvis.jaiview) — SOCLE.
+        L'app s'ouvre avec le design JAIVU et six ecrans vides mais vrais.
+        Serie jaivu : ne se connecte a rien (pas de permission INTERNET).
+        Serie jarvis (Erick) : INTERNET ajoute dans src/jarvis/AndroidManifest.xml, seulement
+        vers le guichet de la porte (HTTPS, envois signes par la cle du Keystore).
+          * micro pour la dictee (RECORD_AUDIO) ;
+          * aucune WebView ; un seul récepteur exporté (accusé d'ADS, permission FAMILLE, 0.18.0) ;
+          * aucune cle de modele nulle part.
+    -->
+
+    <!-- Dictée et lecture à voix haute : services d'Android, sur le téléphone (dépannage). -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Empreinte ou code du téléphone avant chaque signature par la clé du Keystore. -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <!-- Famille (même signature) : apparence commune ; réponse d'ADS au bouton langue de test. -->
+    <permission android:name="${permissionFamille}" android:protectionLevel="signature" />
+    <uses-permission android:name="${permissionFamille}" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <queries>
+        <intent><action android:name="android.speech.RecognitionService" /></intent>
+        <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
+    </queries>
+
+    <application
+        android:icon="@mipmap/ic_launcher"
+        android:name=".JaiviewApplication"
+        android:allowBackup="false"
+        android:label="@string/app_nom"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Jaiview">
+
+        <!-- Veille des projets : notification à chaque nouveau message d'un autre membre (24 nov.) -->
+        <service
+            android:name=".coeur.VeilleProjets$Tache"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+
+        <!-- 0.18.0 : accusé d'ADS (pastille d'état). Permission de signature FAMILLE + expéditeur réel vérifié dans le code. -->
+        <receiver
+            android:name=".etat.RecepteurAccuse"
+            android:exported="true"
+            android:permission="${permissionFamille}">
+            <intent-filter>
+                <action android:name="com.jaivu.ads.action.ACCUSE" />
+            </intent-filter>
+        </receiver>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Assistant Android : appui long sur Accueil → ouvre JARVIS / Jaivu.
+                 Rend l'app choisissable dans « Application d'assistant numérique ». -->
+            <intent-filter>
+                <action android:name="android.intent.action.ASSIST" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
