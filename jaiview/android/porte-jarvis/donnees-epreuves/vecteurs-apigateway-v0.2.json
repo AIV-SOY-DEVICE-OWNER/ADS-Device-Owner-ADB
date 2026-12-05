@@ -1,0 +1,111 @@
+{
+ "_lisez_moi": "Annexe apigateway v0.2, section 2. octets_signes = préfixe ‖ canonique(objet) (registre.js de la chaîne). Ed25519 est déterministe : Kotlin doit retrouver la MÊME signature. ECDSA P-256 ne l'est pas : Kotlin doit VÉRIFIER la signature donnée (et la sienne doit être vérifiée par le site), pas la reproduire. Clés d'essai seulement.",
+ "prefixe": "aiv-apigateway-v1\n",
+ "vecteurs": [
+  {
+   "nom": "inscription, clé Ed25519",
+   "alg": "ed25519",
+   "graine_de_la_cle": "aiv-apigateway-vecteur-telephone-ed25519",
+   "cle_pub_b64": "iagam6xvrGRO+K7Tb56/YYguRtbWaeiPWVBHv3yH9z0=",
+   "objet": {
+    "v": 1,
+    "sorte": "inscription",
+    "code": "7K3M-Q9PX",
+    "alg": "ed25519",
+    "cle_pub": "iagam6xvrGRO+K7Tb56/YYguRtbWaeiPWVBHv3yH9z0=",
+    "appli": "jarvis",
+    "serie": "jarvis",
+    "defi": "HS+wLBugatUYN6uoFSEb4g==",
+    "boot_id": "3f2a9c1e-5b7d-4e8a-9c0f-1d2e3f4a5b6c",
+    "elapsed_ms": 86400123,
+    "utc": 1796100000
+   },
+   "octets_signes_b64": "YWl2LWFwaWdhdGV3YXktdjEKeyJhbGciOiJlZDI1NTE5IiwiYXBwbGkiOiJqYXJ2aXMiLCJib290X2lkIjoiM2YyYTljMWUtNWI3ZC00ZThhLTljMGYtMWQyZTNmNGE1YjZjIiwiY2xlX3B1YiI6ImlhZ2FtNnh2ckdSTytLN1RiNTYvWVlndVJ0YldhZWlQV1ZCSHYzeUg5ejA9IiwiY29kZSI6IjdLM00tUTlQWCIsImRlZmkiOiJIUyt3TEJ1Z2F0VVlONnVvRlNFYjRnPT0iLCJlbGFwc2VkX21zIjo4NjQwMDEyMywic2VyaWUiOiJqYXJ2aXMiLCJzb3J0ZSI6Imluc2NyaXB0aW9uIiwidXRjIjoxNzk2MTAwMDAwLCJ2IjoxfQ==",
+   "octets_signes_sha256": "2fbbd7517e307be56b4df9194071b7a0ddd1ca9022193f8e0747692a795dce55",
+   "signature_b64": "3lqx6UKqedtmslYQtZaDrMLKDal/qPdbtDF+IbeAbd/yh7j5VVW5M6RGOkP4anxXSkP/ODzkz/0xc1kPyD/rCg==",
+   "message_complet": "aiv-apigateway-v1\n{\"alg\":\"ed25519\",\"appli\":\"jarvis\",\"boot_id\":\"3f2a9c1e-5b7d-4e8a-9c0f-1d2e3f4a5b6c\",\"cle_pub\":\"iagam6xvrGRO+K7Tb56/YYguRtbWaeiPWVBHv3yH9z0=\",\"code\":\"7K3M-Q9PX\",\"defi\":\"HS+wLBugatUYN6uoFSEb4g==\",\"elapsed_ms\":86400123,\"serie\":\"jarvis\",\"sorte\":\"inscription\",\"utc\":1796100000,\"v\":1}\n3lqx6UKqedtmslYQtZaDrMLKDal/qPdbtDF+IbeAbd/yh7j5VVW5M6RGOkP4anxXSkP/ODzkz/0xc1kPyD/rCg=="
+  },
+  {
+   "nom": "inscription, clé P-256",
+   "alg": "p256",
+   "graine_de_la_cle": "aiv-apigateway-vecteur-telephone-p256",
+   "cle_pub_b64": "BEmDYwTyymwFBn1cD/FLY9Vw7vFcOZmNwFAgSH87zMG/qplWJ+SHY3hbfygc6md0YuWS7/0R3ZrrytqEfRkbWKg=",
+   "objet": {
+    "v": 1,
+    "sorte": "inscription",
+    "code": "7K3M-Q9PX",
+    "alg": "p256",
+    "cle_pub": "BEmDYwTyymwFBn1cD/FLY9Vw7vFcOZmNwFAgSH87zMG/qplWJ+SHY3hbfygc6md0YuWS7/0R3ZrrytqEfRkbWKg=",
+    "appli": "jarvis",
+    "serie": "jaivu",
+    "defi": "v9uiY1+bp6kCL9SqaZ505g==",
+    "boot_id": "3f2a9c1e-5b7d-4e8a-9c0f-1d2e3f4a5b6c",
+    "elapsed_ms": 86400456,
+    "utc": 1796100001
+   },
+   "octets_signes_b64": "YWl2LWFwaWdhdGV3YXktdjEKeyJhbGciOiJwMjU2IiwiYXBwbGkiOiJqYXJ2aXMiLCJib290X2lkIjoiM2YyYTljMWUtNWI3ZC00ZThhLTljMGYtMWQyZTNmNGE1YjZjIiwiY2xlX3B1YiI6IkJFbURZd1R5eW13RkJuMWNEL0ZMWTlWdzd2RmNPWm1Od0ZBZ1NIODd6TUcvcXBsV0orU0hZM2hiZnlnYzZtZDBZdVdTNy8wUjNacnJ5dHFFZlJrYldLZz0iLCJjb2RlIjoiN0szTS1ROVBYIiwiZGVmaSI6InY5dWlZMSticDZrQ0w5U3FhWjUwNWc9PSIsImVsYXBzZWRfbXMiOjg2NDAwNDU2LCJzZXJpZSI6ImphaXZ1Iiwic29ydGUiOiJpbnNjcmlwdGlvbiIsInV0YyI6MTc5NjEwMDAwMSwidiI6MX0=",
+   "octets_signes_sha256": "03fe026df1b6335845e475914f253bc08b9b3ffeed23d4b5763d1bee9989bcc3",
+   "signature_b64": "C82DR1FSqPF6SpqzcOol2crk+JPS7ciPyOHxhStKNHLXaXlSNKsvCrRnjHuXtcQG9SuqW4DVr9f7XFqPp/qkxg==",
+   "message_complet": "aiv-apigateway-v1\n{\"alg\":\"p256\",\"appli\":\"jarvis\",\"boot_id\":\"3f2a9c1e-5b7d-4e8a-9c0f-1d2e3f4a5b6c\",\"cle_pub\":\"BEmDYwTyymwFBn1cD/FLY9Vw7vFcOZmNwFAgSH87zMG/qplWJ+SHY3hbfygc6md0YuWS7/0R3ZrrytqEfRkbWKg=\",\"code\":\"7K3M-Q9PX\",\"defi\":\"v9uiY1+bp6kCL9SqaZ505g==\",\"elapsed_ms\":86400456,\"serie\":\"jaivu\",\"sorte\":\"inscription\",\"utc\":1796100001,\"v\":1}\nC82DR1FSqPF6SpqzcOol2crk+JPS7ciPyOHxhStKNHLXaXlSNKsvCrRnjHuXtcQG9SuqW4DVr9f7XFqPp/qkxg=="
+  },
+  {
+   "nom": "bonjour, clé Ed25519 (texte non ASCII : « é »)",
+   "alg": "ed25519",
+   "graine_de_la_cle": "aiv-apigateway-vecteur-telephone-ed25519",
+   "cle_pub_b64": "iagam6xvrGRO+K7Tb56/YYguRtbWaeiPWVBHv3yH9z0=",
+   "objet": {
+    "v": 1,
+    "sorte": "bonjour",
+    "inst": "b8161645885291f4384d4d4293898cb8",
+    "defi": "YvNy5dpO7QLsMyAYtEy15Q==",
+    "boot_id": "3f2a9c1e-5b7d-4e8a-9c0f-1d2e3f4a5b6c",
+    "elapsed_ms": 90000789,
+    "utc": 1796103600,
+    "appli": "jarvis",
+    "version": "0.9.0-é"
+   },
+   "octets_signes_b64": "YWl2LWFwaWdhdGV3YXktdjEKeyJhcHBsaSI6ImphcnZpcyIsImJvb3RfaWQiOiIzZjJhOWMxZS01YjdkLTRlOGEtOWMwZi0xZDJlM2Y0YTViNmMiLCJkZWZpIjoiWXZOeTVkcE83UUxzTXlBWXRFeTE1UT09IiwiZWxhcHNlZF9tcyI6OTAwMDA3ODksImluc3QiOiJiODE2MTY0NTg4NTI5MWY0Mzg0ZDRkNDI5Mzg5OGNiOCIsInNvcnRlIjoiYm9uam91ciIsInV0YyI6MTc5NjEwMzYwMCwidiI6MSwidmVyc2lvbiI6IjAuOS4wLcOpIn0=",
+   "octets_signes_sha256": "f9a8cc157ec5d6f9781b80d7fd6bc3b94622a541f883c7436a168cfc572ab64a",
+   "signature_b64": "lcC0amj5p8eQ1k5EicdfR160xzkxagv+MpLb80W8F4gD4718D0UC8ZEthB6sEUViVjiCM3aXWH55C6pRdjuNBQ==",
+   "message_complet": "aiv-apigateway-v1\n{\"appli\":\"jarvis\",\"boot_id\":\"3f2a9c1e-5b7d-4e8a-9c0f-1d2e3f4a5b6c\",\"defi\":\"YvNy5dpO7QLsMyAYtEy15Q==\",\"elapsed_ms\":90000789,\"inst\":\"b8161645885291f4384d4d4293898cb8\",\"sorte\":\"bonjour\",\"utc\":1796103600,\"v\":1,\"version\":\"0.9.0-é\"}\nlcC0amj5p8eQ1k5EicdfR160xzkxagv+MpLb80W8F4gD4718D0UC8ZEthB6sEUViVjiCM3aXWH55C6pRdjuNBQ=="
+  },
+  {
+   "nom": "bonjour, clé P-256",
+   "alg": "p256",
+   "graine_de_la_cle": "aiv-apigateway-vecteur-telephone-p256",
+   "cle_pub_b64": "BEmDYwTyymwFBn1cD/FLY9Vw7vFcOZmNwFAgSH87zMG/qplWJ+SHY3hbfygc6md0YuWS7/0R3ZrrytqEfRkbWKg=",
+   "objet": {
+    "v": 1,
+    "sorte": "bonjour",
+    "inst": "b8161645885291f4384d4d4293898cb8",
+    "defi": "6iZGF6yzPiVzdPpeyz8StA==",
+    "boot_id": "3f2a9c1e-5b7d-4e8a-9c0f-1d2e3f4a5b6c",
+    "elapsed_ms": 90001000,
+    "utc": 1796103601,
+    "appli": "jarvis",
+    "version": "0.9.0"
+   },
+   "octets_signes_b64": "YWl2LWFwaWdhdGV3YXktdjEKeyJhcHBsaSI6ImphcnZpcyIsImJvb3RfaWQiOiIzZjJhOWMxZS01YjdkLTRlOGEtOWMwZi0xZDJlM2Y0YTViNmMiLCJkZWZpIjoiNmlaR0Y2eXpQaVZ6ZFBwZXl6OFN0QT09IiwiZWxhcHNlZF9tcyI6OTAwMDEwMDAsImluc3QiOiJiODE2MTY0NTg4NTI5MWY0Mzg0ZDRkNDI5Mzg5OGNiOCIsInNvcnRlIjoiYm9uam91ciIsInV0YyI6MTc5NjEwMzYwMSwidiI6MSwidmVyc2lvbiI6IjAuOS4wIn0=",
+   "octets_signes_sha256": "cd7a58110cdcb8fd3e82e80300f467468cc860543422b56699cdc869ebe97396",
+   "signature_b64": "lxABoFC8ijOUgSSEGI9knq5Vto+JjZpjdbpwgxAboxEiWPUZzK8u8hzTbDsqJYZ9fVEM0NntkpkaOXnc31BVYw==",
+   "message_complet": "aiv-apigateway-v1\n{\"appli\":\"jarvis\",\"boot_id\":\"3f2a9c1e-5b7d-4e8a-9c0f-1d2e3f4a5b6c\",\"defi\":\"6iZGF6yzPiVzdPpeyz8StA==\",\"elapsed_ms\":90001000,\"inst\":\"b8161645885291f4384d4d4293898cb8\",\"sorte\":\"bonjour\",\"utc\":1796103601,\"v\":1,\"version\":\"0.9.0\"}\nlxABoFC8ijOUgSSEGI9knq5Vto+JjZpjdbpwgxAboxEiWPUZzK8u8hzTbDsqJYZ9fVEM0NntkpkaOXnc31BVYw=="
+  },
+  {
+   "nom": "inscrit, réponse signée par le site",
+   "alg": "ed25519",
+   "graine_de_la_cle": "aiv-apigateway-vecteur-site",
+   "cle_pub_b64": "5QE6Uzr7xD3+b0Ss3JxAuVqd47uEWPdbZCmz64Q6IRU=",
+   "objet": {
+    "v": 1,
+    "sorte": "inscrit",
+    "inst": "b8161645885291f4384d4d4293898cb8",
+    "empreinte_cle": "11c1bd850eba9b3b",
+    "utc": 1796100002
+   },
+   "octets_signes_b64": "YWl2LWFwaWdhdGV3YXktdjEKeyJlbXByZWludGVfY2xlIjoiMTFjMWJkODUwZWJhOWIzYiIsImluc3QiOiJiODE2MTY0NTg4NTI5MWY0Mzg0ZDRkNDI5Mzg5OGNiOCIsInNvcnRlIjoiaW5zY3JpdCIsInV0YyI6MTc5NjEwMDAwMiwidiI6MX0=",
+   "octets_signes_sha256": "cfbc3bf3bec9f9e8f255823fe13abd38603bc8d1b286957fcb711611e2f45347",
+   "signature_b64": "p0v4V9COQ5Qj4HgtStJHph+ILx4dlv++aVGktlXqW9I9ihZqog76gaMFL1ys8mX3r3hVT7qhz63vFYNxaZp9Dg==",
+   "message_complet": "aiv-apigateway-v1\n{\"empreinte_cle\":\"11c1bd850eba9b3b\",\"inst\":\"b8161645885291f4384d4d4293898cb8\",\"sorte\":\"inscrit\",\"utc\":1796100002,\"v\":1}\np0v4V9COQ5Qj4HgtStJHph+ILx4dlv++aVGktlXqW9I9ihZqog76gaMFL1ys8mX3r3hVT7qhz63vFYNxaZp9Dg=="
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "_note": "Vecteur commun connecteur (Python ↔ Kotlin). Clé d'ÉPREUVE « erick » à graine fixe (porte-locale-vecteur:erick), jamais la vraie. Produit par Python ; EpreuvesConnecteur (Kotlin) refait les mêmes octets et la même signature ; epreuves.py du connecteur le vérifie. AG04 (1er déc.) : le 3e cas porte « membre » ; les 2 premiers (sans membre) restent valides.",
+ "cle_epreuve": "erick",
+ "pub": "yJOvnbcP30ODf6RwITmVsO7LBrLEhFdL84jcXUh6jRw=",
+ "id": "-3z-HmRw_BIgmC9dgIXTDjltZad1UDzmCj_72okWxRc",
+ "empreinte": "151a6eda4ad4c6b5561bbc7645a5bf4efb48ecdc9899c1c2826c1397fc4bc99d",
+ "cas": [
+  {
+   "nom": "Jarvis public é",
+   "actif": true,
+   "utc": 1800000000,
+   "ligne": "{\"empreinte\":\"151a6eda4ad4c6b5561bbc7645a5bf4efb48ecdc9899c1c2826c1397fc4bc99d\",\"etat\":\"actif\",\"genre\":\"connecteur\",\"nom\":\"Jarvis public é\",\"portee\":\"projets\",\"utc\":1800000000,\"v\":1}",
+   "message": "[connecteur/1]\n{\"empreinte\":\"151a6eda4ad4c6b5561bbc7645a5bf4efb48ecdc9899c1c2826c1397fc4bc99d\",\"etat\":\"actif\",\"genre\":\"connecteur\",\"nom\":\"Jarvis public é\",\"portee\":\"projets\",\"utc\":1800000000,\"v\":1}\nNAEzUNiYGRl0V8NUtoMUZP81mcFfH6ab5CXEJR5DZr0BXFrF1VBJOl0NohPqLlXsOj6MrxK0AsR3GxW2fMabDg=="
+  },
+  {
+   "nom": "Jarvis public é",
+   "actif": false,
+   "utc": 1800000600,
+   "ligne": "{\"empreinte\":\"151a6eda4ad4c6b5561bbc7645a5bf4efb48ecdc9899c1c2826c1397fc4bc99d\",\"etat\":\"revoque\",\"genre\":\"connecteur\",\"nom\":\"Jarvis public é\",\"portee\":\"projets\",\"utc\":1800000600,\"v\":1}",
+   "message": "[connecteur/1]\n{\"empreinte\":\"151a6eda4ad4c6b5561bbc7645a5bf4efb48ecdc9899c1c2826c1397fc4bc99d\",\"etat\":\"revoque\",\"genre\":\"connecteur\",\"nom\":\"Jarvis public é\",\"portee\":\"projets\",\"utc\":1800000600,\"v\":1}\nQvOXQHSxPIPtqfJ8691z+uYzAtQFirfxlnTilzzYCcJatr4AR2wrtLb3v5q7Bc1p408ROPA30DAGYylWaMe2DA=="
+  },
+  {
+   "nom": "Jarvis public é",
+   "actif": true,
+   "utc": 1800001200,
+   "membre": "claude-ai",
+   "ligne": "{\"empreinte\":\"151a6eda4ad4c6b5561bbc7645a5bf4efb48ecdc9899c1c2826c1397fc4bc99d\",\"etat\":\"actif\",\"genre\":\"connecteur\",\"membre\":\"claude-ai\",\"nom\":\"Jarvis public é\",\"portee\":\"projets\",\"utc\":1800001200,\"v\":1}",
+   "message": "[connecteur/1]\n{\"empreinte\":\"151a6eda4ad4c6b5561bbc7645a5bf4efb48ecdc9899c1c2826c1397fc4bc99d\",\"etat\":\"actif\",\"genre\":\"connecteur\",\"membre\":\"claude-ai\",\"nom\":\"Jarvis public é\",\"portee\":\"projets\",\"utc\":1800001200,\"v\":1}\ni8A9GGAiwE/MvKLPa2/h396WrdEcuR3e3h+oxcnlfuPBVwgVFnBinVFzpdE12ZIzv0Fd8/jhyOCm+PEyh8wGAA=="
+  }
+ ],
+ "base_url": "https://connecteur.invalid/mcp/",
+ "url": "https://connecteur.invalid/mcp/-3z-HmRw_BIgmC9dgIXTDjltZad1UDzmCj_72okWxRc"
+}

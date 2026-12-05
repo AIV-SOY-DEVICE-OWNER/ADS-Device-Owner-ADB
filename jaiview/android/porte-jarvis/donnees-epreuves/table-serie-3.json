@@ -1,0 +1,113 @@
+{
+  "contournements": {
+    "jarvis": [
+      "codeur-back-end",
+      "codeur-front-end",
+      "analyste-pattern",
+      "analyste-deep"
+    ]
+  },
+  "identites": {
+    "analyste-deep": {
+      "cle": "Wa54A+50yaNvazRSyLmjYamSuj6uusJ/hGpVY0RytNI=",
+      "type": "poste"
+    },
+    "analyste-pattern": {
+      "cle": "FlOoR5hf3rQmBFNMXzgksqsV4KMqi9sg/h1vV+Bf6mw=",
+      "type": "poste"
+    },
+    "chief-analyst": {
+      "cle": "OyXonuu6poPJHXoEv0V+h963Oy0mWzn3LqSC9qioNrc=",
+      "type": "poste"
+    },
+    "chief-code": {
+      "cle": "gqJdevZUT0tpN6zYWONtLBLFIyrhna/8pS4mFX9nYps=",
+      "type": "poste"
+    },
+    "claude-ai": {
+      "cle": "BRiaAD9DJUvbh6BL2RhdBhB36lgV4tah/qgy6Org86g=",
+      "type": "externe"
+    },
+    "claude-termux": {
+      "cle": "Us/bp24haZlVDiEvMWGN7swa1LtUtoa/2dKjIjdItvw=",
+      "type": "externe"
+    },
+    "codeur-back-end": {
+      "cle": "wG56ubgAu/z6RYOBKDh63X7ipsjRyQBv6UtFnnonCQg=",
+      "type": "poste"
+    },
+    "codeur-front-end": {
+      "cle": "Wrh1RzatfWFmTiV3PaKniUOl8Osrb/djWsD0fw9LGKQ=",
+      "type": "poste"
+    },
+    "erick": {
+      "cle": "Mdi/5o6m+pcu3krqC/x61DKuCOR6uSdHJCGQ/FnuK6A=",
+      "type": "proprietaire"
+    },
+    "jarvis": {
+      "cle": "Edj60cKqH8ZkD3tlrKj0KsiLJeIDby37wLjSKiVKyc0=",
+      "type": "poste"
+    },
+    "navigateur": {
+      "cle": "mv4Q083ededB/jKmFVrA0+1GCBSa30FKehLjhuRL+BU=",
+      "type": "poste"
+    }
+  },
+  "messages": {
+    "analyste-deep": [
+      "analyste-pattern",
+      "chief-analyst",
+      "jarvis"
+    ],
+    "analyste-pattern": [
+      "analyste-deep",
+      "chief-analyst",
+      "jarvis"
+    ],
+    "chief-analyst": [
+      "chief-code",
+      "jarvis"
+    ],
+    "chief-code": [
+      "chief-analyst",
+      "jarvis"
+    ],
+    "codeur-back-end": [
+      "codeur-front-end",
+      "chief-code",
+      "jarvis"
+    ],
+    "codeur-front-end": [
+      "codeur-back-end",
+      "chief-code",
+      "jarvis"
+    ]
+  },
+  "porte": "tJ2MRlti6PyHA/EwbjcwZGqeIq+eEA5LAzdE038diyg=",
+  "routes": {
+    "chief-analyst": [
+      "analyste-pattern",
+      "analyste-deep"
+    ],
+    "chief-code": [
+      "codeur-back-end",
+      "codeur-front-end"
+    ],
+    "erick": [
+      "jarvis",
+      "chief-code",
+      "chief-analyst",
+      "codeur-back-end",
+      "codeur-front-end",
+      "analyste-pattern",
+      "analyste-deep",
+      "navigateur"
+    ],
+    "jarvis": [
+      "chief-code",
+      "chief-analyst"
+    ]
+  },
+  "serie": 3,
+  "v": 1
+}

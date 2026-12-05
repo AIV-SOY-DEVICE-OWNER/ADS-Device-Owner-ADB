@@ -1,0 +1,28 @@
+{
+ "_note": "0.17.2 : vecteur commun suivi (Kotlin SuiviExterne ↔ pont Python lire_entree_suivi). Généré une fois ; ne pas modifier à la main.",
+ "cas": [
+  {
+   "pour": "claude-termux",
+   "projet": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "n": 7,
+   "auteur": "erick",
+   "utc": 1800000000,
+   "texte": "[suivi/1]\n{\"auteur\":\"erick\",\"n\":7,\"pour\":\"claude-termux\",\"projet\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"utc\":1800000000,\"v\":1}"
+  },
+  {
+   "pour": "claude-ai",
+   "projet": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "n": 7,
+   "auteur": "erick",
+   "utc": 1800000000,
+   "texte": "[suivi/1]\n{\"auteur\":\"erick\",\"n\":7,\"pour\":\"claude-ai\",\"projet\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"utc\":1800000000,\"v\":1}"
+  }
+ ],
+ "pas_des_entrees": [
+  "[suivi/1]\n{\"v\":1}",
+  "[suivi/2]\n{}",
+  "[suivi/1]\n{\"auteur\":\"erick\",\"n\":7,\"pour\":\"claude-ai\",\"projet\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"utc\":1,\"v\":1}\nen trop",
+  "[suivi/1]\n{\"auteur\": \"erick\", \"n\": 7, \"pour\": \"claude-ai\", \"projet\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", \"utc\": 1, \"v\": 1}",
+  "[suivi/1]\n{\"auteur\":\"erick\",\"n\":0,\"pour\":\"x\",\"projet\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"utc\":1,\"v\":1}"
+ ]
+}
