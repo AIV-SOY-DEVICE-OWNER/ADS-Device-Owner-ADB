@@ -1,0 +1,113 @@
+== contrôle de pureté du noyau ==
+OK : aucun import android.* dans le noyau
+== compilation ==
+OK : compilation réussie
+== exécution ==
+=== AIV ? ?preuves du noyau pur (aucun Android, aucun JUnit) ===
+
+
+== JSON ? lecture, ?criture, refus ==
+  r?ussies : 34
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Horloge ? formatage, analyse, non-comparabilit? ==
+  r?ussies : 31
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Journal ? codec, catalogue, vie priv?e ==
+  r?ussies : 221
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Vie priv?e ? noms, valeurs, faux positifs ==
+  r?ussies : 89
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Configuration ? sch?ma, h?tes, bornes, versions ==
+  r?ussies : 54
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Porte ? corps, accus?, r?gle d'effacement ==
+  r?ussies : 44
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Ancre ? forme attendue par l'analyseur, relecture, d?rive ==
+  r?ussies : 33
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== File ? bornage, recul, arr?t, quarantaine ==
+  r?ussies : 38
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Digest ? format, normalisation, domaines, aucun repli ==
+  r?ussies : 27
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Fabrique ? horloge unique, seq monotone, gravit?, refus ==
+  r?ussies : 32
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Trio ? noms d'actions, paquets, parit? avec la configuration ==
+  r?ussies : 37
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Corr?lation ? lots, engagement, reprise, unknown, alertes ==
+  r?ussies : 20
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Pastille ? tampon 1 000?5 000, secours, reprise ==
+  r?ussies : 14
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Exodus ? d?cision de mise ? jour ==
+  r?ussies : 4
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Classement ? plus haut niveau des permissions d?clar?es ==
+  r?ussies : 9
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Interrupteurs ? coup?s par d?faut, inconnus refus?s ==
+  r?ussies : 5
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+=== bilan global ===
+  groupes ex?cut?s   : 16
+  v?rifications OK   : 692
+  ?preuves ignor?es  : 0
+  groupes en ?chec   : 0
+
+=== ?PREUVES TERMIN?ES : tout est vert ===
+
+=== VÉRIFICATION TERMINÉE : tout est vert. ===

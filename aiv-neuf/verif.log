@@ -1,0 +1,93 @@
+== contrôle de pureté du noyau ==
+OK : aucun import android.* dans le noyau
+== compilation ==
+OK : compilation réussie
+== exécution ==
+=== AIV ? ?preuves du noyau pur (aucun Android, aucun JUnit) ===
+
+
+== JSON ? lecture, ?criture, refus ==
+  r?ussies : 34
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Horloge ? formatage, analyse, non-comparabilit? ==
+  r?ussies : 31
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Journal ? codec, catalogue, vie priv?e ==
+  r?ussies : 221
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Vie priv?e ? noms, valeurs, faux positifs ==
+  r?ussies : 89
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Configuration ? sch?ma, h?tes, bornes, versions ==
+  r?ussies : 34
+  ?chou?es : 3
+  ignor?es : 0
+
+  KO  configuration attendue accept?e ? TRIO_SANS_AIV@trio
+  KO  configuration de r?f?rence accept?e ? attendu non null, observ? null
+  KO  fichier livr? accept? ? TRIO_SANS_AIV@trio
+  (groupe ? Configuration ? en ?chec, on passe au suivant)
+
+== Porte ? corps, accus?, r?gle d'effacement ==
+  r?ussies : 44
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Ancre ? forme attendue par l'analyseur, relecture, d?rive ==
+  r?ussies : 33
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== File ? bornage, recul, arr?t, quarantaine ==
+  r?ussies : 38
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Digest ? format, normalisation, domaines, aucun repli ==
+  r?ussies : 27
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Fabrique ? horloge unique, seq monotone, gravit?, refus ==
+  r?ussies : 32
+  ?chou?es : 0
+  ignor?es : 0
+  OK
+
+== Trio ? noms d'actions, paquets, parit? avec la configuration ==
+  r?ussies : 30
+  ?chou?es : 3
+  ignor?es : 0
+
+  KO  paquet AIV ? attendu `com.jaivu.aiv`, observ? `com.jarvis.aiv`
+  KO  paquet Jarvis ? attendu `com.jaivu.jarvis`, observ? `com.jarvis.jaiview`
+  KO  configuration livr?e lisible ? TRIO_SANS_AIV@trio
+  (groupe ? Trio ? en ?chec, on passe au suivant)
+
+=== bilan global ===
+  groupes ex?cut?s   : 11
+  v?rifications OK   : 613
+  ?preuves ignor?es  : 0
+  groupes en ?chec   : 2
+    - Configuration ? sch?ma, h?tes, bornes, versions (3 ?cart(s))
+    - Trio ? noms d'actions, paquets, parit? avec la configuration (3 ?cart(s))
+
+=== ?PREUVES EN ?CHEC : voir les lignes KO ci-dessus ===
+
+=== VÉRIFICATION EN ÉCHEC : voir les lignes KO ci-dessus. ===

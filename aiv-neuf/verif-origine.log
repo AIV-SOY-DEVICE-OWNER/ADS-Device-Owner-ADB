@@ -1,0 +1,16 @@
+== contrôle de pureté du noyau ==
+OK : aucun import android.* dans le noyau
+== compilation ==
+ÉCHEC de compilation :
+app/src/main/java/com/jaivu/aiv/coeur/CodecJournal.kt:442:38: error: argument type mismatch: actual type is 'Int', but 'Long' was expected.
+        val jours = joursDepuisCivil(annee, mois, jour)
+                                     ^^^^^
+app/src/main/java/com/jaivu/aiv/coeur/CodecJournal.kt:442:45: error: argument type mismatch: actual type is 'Int', but 'Long' was expected.
+        val jours = joursDepuisCivil(annee, mois, jour)
+                                            ^^^^
+app/src/main/java/com/jaivu/aiv/coeur/CodecJournal.kt:442:51: error: argument type mismatch: actual type is 'Int', but 'Long' was expected.
+        val jours = joursDepuisCivil(annee, mois, jour)
+                                                  ^^^^
+app/src/main/java/com/jaivu/aiv/coeur/GardeViePrivee.kt:121:42: error: unresolved reference 'getCombiningClass'.
+                if (java.text.Normalizer.getCombiningClass(c) == 0) sortie.append(c)
+                                         ^^^^^^^^^^^^^^^^^

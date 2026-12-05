@@ -1,0 +1,4199 @@
+AppOps Service state:
+  Settings:
+    top_state_settle_time=+5s0ms
+    fg_service_state_settle_time=+5s0ms
+    bg_state_settle_time=+1s0ms
+
+  Profile owners:
+    User #0: u0a384
+
+
+  AppOps policy location tags:
+    #0: 10261=com.google.android.gms[awareness_provider, activity_recognition_provider, network_location_provider, gnss_location_provider, network_location_calibration, current_semantic_location, fused_location_provider, wearable_flp_shim, geofencer_provider]
+    #1: 1000=android[LocationService, GnssService]
+
+  AppOps policy activity recognition tags:
+    #0: 10261=com.google.android.gms[awareness_provider, activity_recognition_provider, current_semantic_location, fused_location_provider, geofencer_provider]
+
+
+AppOps Uid Op State
+  Uid 0:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid 1000:
+    state=pers
+    capability=LCMNFUATI
+    appWidgetVisible=false
+      CAMERA: mode=foreground
+    Package com.samsung.android.smartface:
+      CAMERA (allow): 
+        null=[
+          Access: [pers-s] 2026-11-23 10:25:10.689 (-13h59m36s831ms) duration=+575ms
+        ]
+    Package com.android.settings:
+      CAMERA (allow): 
+        null=[
+          Access: [pers-s] 2026-11-16 19:14:42.691 (-7d5h10m4s829ms) duration=+7s157ms
+        ]
+  Uid 1001:
+    state=pers
+    capability=LCMNFUATI
+    appWidgetVisible=false
+      CAMERA: mode=foreground
+    Package com.samsung.android.app.telephonyui:
+      CAMERA (allow): 
+        null=[
+          Access: [pers-s] 2026-06-10 14:05:44.158 (-166d11h19m3s362ms) duration=+25s975ms
+        ]
+  Uid 1002:
+    state=pers
+    capability=LCMNFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid 1027:
+    state=pers
+    capability=LCMNFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid 1041:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid 1068:
+    state=pers
+    capability=LCMNFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid 1073:
+    state=pers
+    capability=LCMNFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid 5004:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid 5006:
+    state=bg
+    capability=--------I
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid 5009:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid 5013:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid 5017:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid 5022:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid 5023:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid 5025:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid 5026:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid 5250:
+    state=fg
+    capability=---NFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid 5278:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid 5279:
+    state=bg
+    capability=-------TI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid 5554:
+    state=bg
+    capability=-------TI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid 6011:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a0:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a1:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a2:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a3:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a4:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a5:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a6:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a7:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a8:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a9:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a11:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a12:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a13:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a14:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a15:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a16:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a17:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a18:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a19:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a20:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a21:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a22:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a23:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a24:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a25:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a26:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a27:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a28:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a29:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a30:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a31:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a32:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a33:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a34:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a35:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a36:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a37:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a38:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a39:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a40:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a41:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a42:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a43:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a44:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a45:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a46:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a47:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a48:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a49:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a50:
+    state=bg
+    pendingState=cch
+    capability=-------TI
+    pendingCapability=---------
+    appWidgetVisible=false
+    pendingStateCommitTime=+854ms
+      CAMERA: mode=ignore
+  Uid u0a51:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a52:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a53:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a54:
+    state=bg
+    capability=--------I
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+    Package com.samsung.android.spay:
+      CAMERA (allow): 
+        null=[
+          Access: [top-s] 2026-10-26 02:06:46.093 (-28d23h18m1s427ms) duration=+6s23ms
+        ]
+  Uid u0a55:
+    state=pers
+    capability=LCMNFUATI
+    appWidgetVisible=false
+      CAMERA: mode=foreground
+  Uid u0a56:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a57:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a58:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a59:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a60:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a61:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a62:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a63:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a64:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a65:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a66:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a67:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a68:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a69:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a70:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a71:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a72:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a73:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a74:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a75:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a76:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a77:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a78:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a79:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a80:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a81:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a82:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a83:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a84:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a85:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a86:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a87:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a88:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a89:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a90:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a91:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a92:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a93:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a94:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a95:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a96:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a97:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a98:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a99:
+    state=bg
+    capability=-------TI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a100:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a101:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a102:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a103:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a104:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a105:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a106:
+    state=bg
+    capability=-------TI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a107:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a108:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a109:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a110:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a111:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a112:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a113:
+    state=bg
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a114:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a115:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a116:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a117:
+    state=fg
+    capability=---NFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a118:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a119:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=foreground
+    Package com.sec.android.app.camera:
+      CAMERA (allow): 
+        null=[
+          Access: [top-s] 2026-11-22 14:15:06.490 (-1d10h9m41s30ms) duration=+1m3s218ms
+          Access: [cch-s] 2026-11-07 12:15:18.688 (-16d12h9m28s832ms)
+        ]
+  Uid u0a120:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a121:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a122:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a123:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a124:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a125:
+    state=bg
+    capability=-------TI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a126:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a127:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a128:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+    Package com.samsung.android.samsungpass:
+      CAMERA (allow): 
+        null=[
+          Access: [top-s] 2026-08-27 14:27:25.381 (-88d10h57m22s139ms) duration=+1s514ms
+        ]
+  Uid u0a129:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a130:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a131:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a132:
+    state=fg
+    capability=---NFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a133:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a134:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a135:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a136:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a137:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a138:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a139:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a140:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a141:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a142:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a143:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a144:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a145:
+    state=fg
+    capability=LCMNFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a146:
+    state=cch
+    capability=--------I
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a147:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a148:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a149:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a150:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a151:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a152:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a153:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a154:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a155:
+    state=fg
+    capability=---NFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a156:
+    state=bg
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a157:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a158:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a159:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a160:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a161:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a162:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a163:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a164:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a165:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a166:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a167:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a168:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a169:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a170:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a171:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a172:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a173:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a174:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a175:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a176:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a177:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a178:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a179:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a180:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a181:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a182:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a183:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a184:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a185:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a186:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a187:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a188:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a189:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a190:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a191:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a192:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a193:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a194:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a195:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a196:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a197:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a198:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a199:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a200:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a201:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a202:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a203:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a204:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a205:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a206:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a207:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a208:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a209:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a210:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a211:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a212:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a213:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a214:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a215:
+    state=bg
+    capability=-------TI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+    Package com.samsung.android.honeyboard:
+      CAMERA (allow): 
+        null=[
+          Access: [fg-s] 2026-06-12 21:32:26.676 (-164d3h52m20s844ms) duration=+6s940ms
+        ]
+  Uid u0a216:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a217:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a218:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a219:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a220:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a221:
+    state=gone
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a222:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a223:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a224:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a225:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+    Package com.samsung.android.app.smartcapture:
+      CAMERA (allow): 
+        null=[
+          Access: [fgsvc-s] 2026-06-28 13:41:52.170 (-148d11h42m55s350ms) duration=+6s281ms
+        ]
+  Uid u0a226:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+    Package com.sec.android.app.sbrowser:
+      CAMERA (allow): 
+        null=[
+          Access: [top-s] 2026-11-07 12:15:31.852 (-16d12h9m15s668ms)
+        ]
+  Uid u0a227:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a228:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+    Package com.sec.android.easyMover:
+      CAMERA (allow): 
+        null=[
+          Access: [top-s] 2026-06-18 04:09:01.116 (-158d21h15m46s404ms) duration=+30s77ms
+          Access: [cch-s] 2026-06-11 05:05:02.801 (-165d20h19m44s719ms) duration=+230ms
+        ]
+  Uid u0a229:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a230:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a231:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a232:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=foreground
+  Uid u0a233:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a234:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a235:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a236:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a237:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a238:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a239:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a240:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a241:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a242:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a243:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a244:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a245:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+    Package com.samsung.android.visionintelligence:
+      CAMERA (allow): 
+        null=[
+          Access: [top-s] 2026-10-27 14:29:04.766 (-27d10h55m42s754ms) duration=+1s447ms
+        ]
+  Uid u0a246:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a247:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a248:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a249:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a250:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a251:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a252:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a253:
+    state=fg
+    capability=LCMNFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a254:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a255:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a256:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a257:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a258:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a259:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a260:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a261:
+    state=fg
+    capability=---NFUATI
+    appWidgetVisible=false
+      CAMERA: mode=foreground
+    Package com.google.android.gms:
+      CAMERA (allow): 
+        com.google.android.gms.wallet=[
+          Access: [top-s] 2026-07-09 15:27:14.519 (-137d9h57m33s1ms) duration=+14s887ms
+        ]
+        com.google.android.gms.ocr=[
+          Access: [top-s] 2026-07-02 21:39:28.280 (-144d3h45m19s240ms) duration=+6s739ms
+          Access: [fg-s] 2026-07-02 18:16:17.487 (-144d7h8m30s33ms) duration=+1s77ms
+        ]
+        com.google.android.gms.mlkit.barcode.ui=[
+          Access: [top-s] 2026-09-28 22:32:47.372 (-56d2h52m0s148ms) duration=+3s319ms
+          Access: [fg-s] 2026-09-28 22:32:50.691 (-56d2h51m56s829ms) duration=+273ms
+        ]
+  Uid u0a262:
+    state=fg
+    capability=---NFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+    Package com.google.android.apps.messaging:
+      CAMERA (allow): 
+        null=[
+          Access: [top-s] 2026-10-23 12:30:14.422 (-31d12h54m33s98ms) duration=+2s696ms
+        ]
+  Uid u0a263:
+    state=cch
+    capability=-------TI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+    Package com.google.android.googlequicksearchbox:
+      CAMERA (allow): 
+        assistant.mobile_assistant=[
+          Access: [top-s] 2026-10-24 16:13:39.898 (-30d9h11m7s622ms) duration=+25s71ms
+        ]
+        null=[
+          Access: [top-s] 2026-10-24 15:29:32.739 (-30d9h55m14s781ms) duration=+58s840ms
+        ]
+        lens.lvf=[
+          Access: [top-s] 2026-11-07 23:20:04.114 (-16d1h4m43s406ms) duration=+524ms
+          Access: [fgsvc-s] 2026-06-11 04:55:13.100 (-165d20h29m34s420ms) duration=+183ms
+          Access: [fg-s] 2026-10-24 15:49:14.319 (-30d9h35m33s201ms) duration=+174ms
+        ]
+  Uid u0a264:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a265:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a266:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a267:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a268:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+    Package com.android.chrome:
+      CAMERA (allow): 
+        null=[
+          Access: [top-s] 2026-09-18 01:19:55.940 (-67d0h4m51s580ms) duration=+3s102ms
+        ]
+  Uid u0a269:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a270:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a271:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a272:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a273:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a274:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a275:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a276:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a277:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a278:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a279:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a280:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a281:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a282:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a283:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+    Package com.google.android.apps.maps:
+      CAMERA (allow): 
+        null=[
+          Access: [top-s] 2026-06-28 19:17:49.484 (-148d6h6m58s36ms) duration=+2s59ms
+        ]
+  Uid u0a284:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a285:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a286:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a287:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a288:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a289:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a290:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a291:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a292:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a293:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a294:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a295:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a296:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a297:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a298:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a299:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a300:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a301:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a302:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a303:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a304:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a305:
+    state=pers
+    capability=LCMNFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a306:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a307:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a308:
+    state=fg
+    capability=LCMNFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a309:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a310:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a311:
+    state=fg
+    capability=---NFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a312:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a313:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a314:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a315:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a316:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a317:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a318:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a319:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a320:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a321:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a322:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a323:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a324:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a325:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a326:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a327:
+    state=fgsvc
+    capability=-CMNFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a328:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a329:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a330:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a331:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a332:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a333:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a334:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a335:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a336:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a337:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a338:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a339:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a340:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a341:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a342:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a343:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a344:
+    state=fg
+    capability=---NFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a345:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a346:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a347:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a348:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a349:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a350:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a351:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a352:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a353:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a354:
+    state=fgsvc
+    capability=---NFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a355:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a356:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a357:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a358:
+    state=bg
+    capability=-------TI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a359:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a360:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a361:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a362:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a363:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a364:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a365:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a366:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a367:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a368:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a369:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=foreground
+  Uid u0a370:
+    state=bg
+    capability=--------I
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a371:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a372:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a373:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a374:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a377:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a378:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a379:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a380:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a381:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a382:
+    state=top
+    capability=LCMNFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a383:
+    state=fgsvc
+    capability=LCMNFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a384:
+    state=fgsvc
+    capability=---NFUATI
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a385:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a386:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a402:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10000:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10001:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10002:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10003:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10004:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10005:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10006:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10007:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10008:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10009:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10010:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10011:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10012:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10013:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10014:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10015:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10016:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10017:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10018:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10019:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10020:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10021:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10022:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10023:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10024:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10025:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10026:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10027:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10028:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10029:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10030:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10031:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10032:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10033:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10034:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10035:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10036:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10037:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10038:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10039:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10040:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10041:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10042:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10043:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10044:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10045:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10046:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10047:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10048:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10049:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10050:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10051:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10052:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10053:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10054:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10055:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10056:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10057:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10058:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10059:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10060:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10061:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10062:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10063:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10064:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10065:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10066:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10067:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10068:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10069:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10070:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10071:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10072:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10073:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10074:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10075:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10076:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10077:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10078:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10079:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10080:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10081:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10082:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10083:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10084:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10085:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10086:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10087:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10088:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10089:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10090:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10091:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10092:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10093:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10094:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10095:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10096:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10097:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10098:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10099:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10100:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10101:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10102:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10103:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10104:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10105:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10106:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10107:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10108:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10109:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10110:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10111:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10112:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10113:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10114:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10115:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10116:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10117:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10118:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10119:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10120:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10121:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10122:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10123:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10124:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10125:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10126:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10127:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10128:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10129:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10130:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10131:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10132:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10133:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10134:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10135:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10136:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10137:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10138:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10139:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10140:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10141:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10142:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10143:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10144:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10145:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10146:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10147:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10148:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10149:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10150:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10151:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10152:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10153:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10154:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10155:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10156:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10157:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10158:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10159:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10160:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10161:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10162:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10163:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10164:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10165:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10166:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10167:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10168:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10169:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10170:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10171:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10172:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10173:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10174:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10175:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10176:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10177:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10178:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10179:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10180:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10181:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10182:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10183:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10184:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10185:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10186:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10187:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10188:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10189:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10190:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10191:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10192:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10193:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10194:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10195:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10196:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10197:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10198:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10199:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10200:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10201:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10202:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10203:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10204:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10205:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10206:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10207:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10208:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10209:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10210:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10211:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10212:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10213:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10214:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10215:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10216:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10217:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10218:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10219:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10220:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10221:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10222:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10223:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10224:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10225:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10226:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10227:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10228:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10229:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10230:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10231:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10232:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10233:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10234:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10235:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10236:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10237:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10238:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10239:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10240:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10241:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10242:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10243:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10244:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10245:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10246:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10247:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10248:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10249:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10250:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10251:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10252:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10253:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10254:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10255:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10256:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10257:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10258:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10259:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10260:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10261:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10262:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10263:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10264:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10265:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10266:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10267:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10268:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10269:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10270:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10271:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10272:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10273:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10274:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10275:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10276:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10277:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10278:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10279:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10280:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10281:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10282:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10283:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10284:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10285:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10286:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10287:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10288:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10289:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10290:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10291:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10292:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10293:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10294:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10295:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10296:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10297:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10298:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10299:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10300:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10301:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10302:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10303:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10304:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10305:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10306:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10307:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10308:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10309:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10310:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10311:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10312:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10313:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10314:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10315:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10316:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10317:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10318:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10319:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10320:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10321:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10322:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10323:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10324:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10325:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10326:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10327:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10328:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10329:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10330:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10331:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10332:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10333:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10334:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10335:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10336:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10337:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10338:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10339:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10340:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10341:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10342:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10343:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10344:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10345:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10346:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10347:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10348:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10349:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10350:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10351:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10352:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10353:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10354:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10355:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10356:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10357:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10358:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10359:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10360:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10361:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10362:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10363:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10364:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10365:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10366:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10367:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10368:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10369:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10370:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10371:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10372:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10373:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10374:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10375:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10376:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10377:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10378:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10379:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10380:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10381:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10382:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10383:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10384:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10385:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10386:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+  Uid u0a10402:
+    state=cch
+    capability=---------
+    appWidgetVisible=false
+      CAMERA: mode=ignore
+
+History:  mode=HISTORICAL_MODE_ENABLED_ACTIVE
+SHORT_INTERVAL(Aggregation Bucket)=1 Minute, LONG_INTERVAL(Aggregation Bucket)=15 Minutes
+Database size(bytes): SHORT_INTERVAL=1949696, LONG_INTERVAL=2461696
+Database Total records: SHORT_INTERVAL=25293, LONG_INTERVAL=41143
+----Location, Microphone, and Camera App Ops (Last 1 Hour)----
+
+UID|PACKAGE_NAME|DEVICE_ID|OP_NAME|ATTRIBUTION_TAG|ACCESS_TIME|ACCESS_COUNTS|REJECT_COUNTS|DURATION|UID_STATE|OP_FLAGS|ATTRIBUTION_CHAIN_ID|ATTRIBUTION_FLAGS
+10055|com.android.systemui|default:0|COARSE_LOCATION|null|2026-11-24 00:24:14.510|0|2|0|pers|s|-1|0
+10055|com.android.systemui|default:0|FINE_LOCATION|null|2026-11-24 00:24:14.509|0|2|0|pers|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-24 00:23:18.564|4|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-24 00:23:18.556|4|0|0|fg|s|-1|0
+1000|android|default:0|FINE_LOCATION|SensorContextProvider|2026-11-24 00:17:35.281|1|0|0|pers|s|-1|0
+1000|android|default:0|FINE_LOCATION|SLocationService|2026-11-24 00:17:35.280|1|0|0|pers|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.findmydevice|2026-11-24 00:17:35.272|1|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-24 00:15:10.139|2|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-24 00:15:10.132|2|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-24 00:15:04.117|1|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-24 00:15:04.103|1|0|0|fg|s|-1|0
+10055|com.android.systemui|default:0|COARSE_LOCATION|null|2026-11-24 00:14:14.467|0|4|0|pers|s|-1|0
+10055|com.android.systemui|default:0|FINE_LOCATION|null|2026-11-24 00:14:14.465|0|4|0|pers|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-24 00:14:12.832|2|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-24 00:14:12.824|2|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-24 00:13:51.750|2|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-24 00:13:51.733|2|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-24 00:13:00.556|1|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-24 00:13:00.538|1|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-24 00:12:09.353|4|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-24 00:12:09.347|4|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-24 00:12:03.345|1|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-24 00:12:03.340|1|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-24 00:11:36.246|2|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-24 00:11:36.242|2|0|0|fg|s|-1|0
+1000|android|default:0|FINE_LOCATION|SensorContextProvider|2026-11-24 00:07:35.348|2|0|0|pers|s|-1|0
+1000|android|default:0|FINE_LOCATION|SLocationService|2026-11-24 00:07:35.346|2|0|0|pers|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.findmydevice|2026-11-24 00:07:35.343|1|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-24 00:05:07.710|8|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-24 00:05:07.703|8|0|0|fg|s|-1|0
+10055|com.android.systemui|default:0|COARSE_LOCATION|null|2026-11-24 00:04:14.395|0|4|0|pers|s|-1|0
+10055|com.android.systemui|default:0|FINE_LOCATION|null|2026-11-24 00:04:14.392|0|4|0|pers|s|-1|0
+10369|org.mozilla.firefox|default:0|RECORD_AUDIO|null|2026-11-24 00:03:54.343|0|0|56635|top|s|13788|0
+10369|org.mozilla.firefox|default:0|RECORD_AUDIO|null|2026-11-24 00:03:54.343|1|0|0|top|s|13788|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-24 00:03:22.213|3|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-24 00:03:22.207|3|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-24 00:02:06.861|6|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-24 00:02:06.856|6|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-24 00:02:03.848|1|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-24 00:02:03.841|1|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-24 00:01:57.827|1|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-24 00:01:57.821|1|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-24 00:00:48.506|2|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-24 00:00:48.501|2|0|0|fg|s|-1|0
+10369|org.mozilla.firefox|default:0|RECORD_AUDIO|null|2026-11-24 00:00:47.421|0|0|53561|top|s|13787|0
+10369|org.mozilla.firefox|default:0|RECORD_AUDIO|null|2026-11-24 00:00:47.421|1|0|0|top|s|13787|0
+10369|org.mozilla.firefox|default:0|RECORD_AUDIO|null|2026-11-23 23:59:32.511|0|0|60230|top|s|13786|0
+10369|org.mozilla.firefox|default:0|RECORD_AUDIO|null|2026-11-23 23:59:32.511|1|0|0|top|s|13786|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-23 23:59:03.025|1|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-23 23:59:03.020|1|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-23 23:58:54.001|1|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-23 23:58:53.989|1|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-23 23:57:53.761|2|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-23 23:57:53.754|2|0|0|fg|s|-1|0
+1000|android|default:0|FINE_LOCATION|SensorContextProvider|2026-11-23 23:57:34.381|2|0|0|pers|s|-1|0
+1000|android|default:0|FINE_LOCATION|SLocationService|2026-11-23 23:57:34.380|2|0|0|pers|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-23 23:56:29.429|2|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-23 23:56:29.423|2|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|nearby_connections|2026-11-23 23:55:44.237|2|0|0|fg|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.auth_magictether|2026-11-23 23:55:44.229|2|0|0|fg|s|-1|0
+10369|org.mozilla.firefox|default:0|RECORD_AUDIO|null|2026-11-23 23:54:54.075|0|0|131263|top|s|13785|0
+10369|org.mozilla.firefox|default:0|RECORD_AUDIO|null|2026-11-23 23:54:54.075|1|0|0|top|s|13785|0
+10055|com.android.systemui|default:0|COARSE_LOCATION|null|2026-11-23 23:54:14.333|0|4|0|pers|s|-1|0
+10055|com.android.systemui|default:0|FINE_LOCATION|null|2026-11-23 23:54:14.332|0|4|0|pers|s|-1|0
+1000|android|default:0|FINE_LOCATION|SensorContextProvider|2026-11-23 23:52:16.792|1|0|0|pers|s|-1|0
+1000|android|default:0|FINE_LOCATION|SLocationService|2026-11-23 23:52:16.789|1|0|0|pers|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.findmydevice|2026-11-23 23:52:16.776|1|0|0|fg|s|-1|0
+10369|org.mozilla.firefox|default:0|RECORD_AUDIO|null|2026-11-23 23:47:48.157|0|0|233939|top|s|13784|0
+10369|org.mozilla.firefox|default:0|RECORD_AUDIO|null|2026-11-23 23:47:48.157|1|0|0|top|s|13784|0
+10369|org.mozilla.firefox|default:0|RECORD_AUDIO|null|2026-11-23 23:47:44.268|0|0|2707|top|s|13783|0
+10369|org.mozilla.firefox|default:0|RECORD_AUDIO|null|2026-11-23 23:47:44.268|1|0|0|top|s|13783|0
+10369|org.mozilla.firefox|default:0|RECORD_AUDIO|null|2026-11-23 23:47:39.254|0|0|3593|top|s|13782|0
+10369|org.mozilla.firefox|default:0|RECORD_AUDIO|null|2026-11-23 23:47:39.254|1|0|0|top|s|13782|0
+10055|com.android.systemui|default:0|COARSE_LOCATION|null|2026-11-23 23:44:14.295|0|4|0|pers|s|-1|0
+10055|com.android.systemui|default:0|FINE_LOCATION|null|2026-11-23 23:44:14.294|0|4|0|pers|s|-1|0
+1000|android|default:0|FINE_LOCATION|SensorContextProvider|2026-11-23 23:42:16.753|1|0|0|pers|s|-1|0
+1000|android|default:0|FINE_LOCATION|SLocationService|2026-11-23 23:42:16.751|1|0|0|pers|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.findmydevice|2026-11-23 23:42:16.745|1|0|0|fg|s|-1|0
+10055|com.android.systemui|default:0|COARSE_LOCATION|null|2026-11-23 23:34:14.203|0|4|0|pers|s|-1|0
+10055|com.android.systemui|default:0|FINE_LOCATION|null|2026-11-23 23:34:14.202|0|4|0|pers|s|-1|0
+1000|android|default:0|FINE_LOCATION|SensorContextProvider|2026-11-23 23:32:16.774|1|0|0|pers|s|-1|0
+1000|android|default:0|FINE_LOCATION|SLocationService|2026-11-23 23:32:16.772|1|0|0|pers|s|-1|0
+10261|com.google.android.gms|default:0|FINE_LOCATION|com.google.android.gms.findmydevice|2026-11-23 23:32:16.761|1|0|0|fg|s|-1|0
+10369|org.mozilla.firefox|default:0|RECORD_AUDIO|null|2026-11-23 23:28:03.547|0|0|193981|top|s|13781|0
+10369|org.mozilla.firefox|default:0|RECORD_AUDIO|null|2026-11-23 23:28:03.547|1|0|0|top|s|13781|0
+10369|org.mozilla.firefox|default:0|RECORD_AUDIO|null|2026-11-23 23:27:56.651|0|0|5077|top|s|13780|0
+10369|org.mozilla.firefox|default:0|RECORD_AUDIO|null|2026-11-23 23:27:56.651|1|0|0|top|s|13780|0
+10055|com.android.systemui|default:0|COARSE_LOCATION|null|2026-11-23 23:24:14.149|0|4|0|pers|s|-1|0
+10055|com.android.systemui|default:0|FINE_LOCATION|null|2026-11-23 23:24:14.148|0|4|0|pers|s|-1|0
+
+

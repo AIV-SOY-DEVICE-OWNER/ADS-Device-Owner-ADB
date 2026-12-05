@@ -1,0 +1,116 @@
+{
+ "catalogue": {
+  "blocs": 19,
+  "champs_par_type": {
+   "acces_appops": 38,
+   "aiv_arrete": 51,
+   "aiv_demarre": 51,
+   "batterie": 32,
+   "collecte_etat": 51,
+   "compteurs_android": 34,
+   "controle_permission": 34,
+   "dns_question": 46,
+   "ecran": 30,
+   "etat_reseau": 39,
+   "fenetre": 40,
+   "flux_cumul": 57,
+   "flux_ferme": 57,
+   "flux_ouvert": 46,
+   "geste": 40,
+   "identite_trouvee": 46,
+   "maintien_permission": 34,
+   "nom_tls": 46,
+   "premier_paquet": 58,
+   "trou": 51
+  },
+  "types": 20
+ },
+ "duree_s": 0.87,
+ "echouees": 0,
+ "groupes": {
+  "Q1 sceau par bloc": {
+   "echouees": 0,
+   "reussies": 1
+  },
+  "alea": {
+   "echouees": 0,
+   "reussies": 4
+  },
+  "bornes (config.json de l app)": {
+   "echouees": 0,
+   "reussies": 112
+  },
+  "canonique (regle generale)": {
+   "echouees": 0,
+   "reussies": 12
+  },
+  "codes de refus": {
+   "echouees": 0,
+   "reussies": 1
+  },
+  "plus grosse ligne permise": {
+   "echouees": 0,
+   "reussies": 40
+  },
+  "refus de chaque champ inconnu (champ d un autre type)": {
+   "echouees": 0,
+   "reussies": 2284
+  },
+  "refus de chaque champ, tous les vecteurs (en memoire)": {
+   "echouees": 0,
+   "reussies": 6567
+  },
+  "refus par mutation (fichier fige)": {
+   "echouees": 0,
+   "reussies": 713
+  },
+  "refus sur les octets": {
+   "echouees": 0,
+   "reussies": 31
+  },
+  "tables Kotlin = tables Python (lecture du source, Kotlin non execute)": {
+   "echouees": 0,
+   "reussies": 123
+  },
+  "vecteurs acceptes": {
+   "echouees": 0,
+   "reussies": 187
+  },
+  "vecteurs figes": {
+   "echouees": 0,
+   "reussies": 3
+  }
+ },
+ "kotlin": "NON EXECUTE (ni kotlinc, ni java, ni Gradle)",
+ "memoire_pointe_kio": 22836,
+ "pire_ligne_octets": 5006,
+ "pire_ligne_octets_par_type": {
+  "acces_appops": 1838,
+  "aiv_arrete": 2195,
+  "aiv_demarre": 2196,
+  "batterie": 1535,
+  "collecte_etat": 2198,
+  "compteurs_android": 1631,
+  "controle_permission": 1979,
+  "dns_question": 4574,
+  "ecran": 1486,
+  "etat_reseau": 2138,
+  "fenetre": 2364,
+  "flux_cumul": 4983,
+  "flux_ferme": 4983,
+  "flux_ouvert": 4607,
+  "geste": 2362,
+  "identite_trouvee": 4627,
+  "maintien_permission": 1994,
+  "nom_tls": 4603,
+  "premier_paquet": 5006,
+  "trou": 2189
+ },
+ "reussies": 10078,
+ "vecteurs": {
+  "acceptes": 31,
+  "canonique": 4,
+  "refus_mutations": 713,
+  "refus_octets": 31
+ }
+}

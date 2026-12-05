@@ -1,0 +1,75 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.13/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :app
+WARNING: The option setting 'android.defaults.buildfeatures.buildconfig=true' is deprecated.
+The current default is 'false'.
+It will be removed in version 9.0 of the Android Gradle plugin.
+To keep using this feature, add the following to your module-level build.gradle files:
+    android.buildFeatures.buildConfig = true
+or from Android Studio, click: `Refactor` > `Migrate BuildConfig to Gradle Build Files`.
+WARNING: The option setting 'android.aapt2FromMavenOverride=/root/aiv-v2/build-local/outils/aapt2' is experimental.
+
+> Task :jaivu-design:preBuild UP-TO-DATE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :jaivu-design:preDebugBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :jaivu-design:writeDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :jaivu-design:generateDebugResValues UP-TO-DATE
+> Task :jaivu-design:generateDebugResources UP-TO-DATE
+> Task :jaivu-design:packageDebugResources UP-TO-DATE
+> Task :jaivu-design:extractDeepLinksDebug UP-TO-DATE
+> Task :jaivu-design:processDebugManifest UP-TO-DATE
+> Task :jaivu-design:compileDebugLibraryResources UP-TO-DATE
+> Task :jaivu-design:parseDebugLocalResources UP-TO-DATE
+> Task :jaivu-design:generateDebugRFile UP-TO-DATE
+> Task :jaivu-design:generateDebugBuildConfig UP-TO-DATE
+> Task :jaivu-design:javaPreCompileDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :jaivu-design:compileDebugJavaWithJavac UP-TO-DATE
+> Task :jaivu-design:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :jaivu-design:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :jaivu-design:processDebugJavaRes NO-SOURCE
+> Task :jaivu-design:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :jaivu-design:generateDebugUnitTestStubRFile
+> Task :jaivu-design:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :jaivu-design:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :jaivu-design:processDebugUnitTestJavaRes NO-SOURCE
+> Task :jaivu-design:testDebugUnitTest NO-SOURCE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:compileDebugKotlin UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:compileDebugJavaWithJavac UP-TO-DATE
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :app:processDebugJavaRes UP-TO-DATE
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:compileDebugUnitTestKotlin NO-SOURCE
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes NO-SOURCE
+> Task :app:testDebugUnitTest NO-SOURCE
+
+[Incubating] Problems report is available at: file:///root/aiv-v2/aiv-neuf/android/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 1m 11s
+37 actionable tasks: 3 executed, 2 from cache, 32 up-to-date

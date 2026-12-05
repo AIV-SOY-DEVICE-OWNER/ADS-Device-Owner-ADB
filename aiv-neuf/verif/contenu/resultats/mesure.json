@@ -1,0 +1,168 @@
+{
+ "acceptes": 174172,
+ "aller_retour_identique": 174172,
+ "budget": {
+  "au_rythme_du_plan": {
+   "evenements_par_jour": 40000,
+   "mo_par_jour": 51.28
+  },
+  "evenements_par_jour": 39753,
+  "jours_couverts": 4.381,
+  "mio_par_jour": 48.6,
+  "mo_par_jour": 50.96,
+  "octets_par_jour": 50958477
+ },
+ "centile_99_egal_cible": true,
+ "cle": "ESSAI aleatoire tiree par le banc du lot 1, jamais ecrite",
+ "code_sortie": 0,
+ "config": {
+  "contenu_cible_centile99_octets": 1507,
+  "contenu_cible_octets": 1255,
+  "contenu_max_octets": 8192
+ },
+ "cpu_s": 35.0,
+ "duree_s": 36.9,
+ "evenements": 174172,
+ "journal_sha256_ok": true,
+ "mediane_egale_cible": true,
+ "memoire_pointe_kio": 23004,
+ "octets_total": 223269186,
+ "par_type": {
+  "acces_appops": {
+   "centile_99": 1122,
+   "max": 1128,
+   "mediane": 1084,
+   "n": 10676,
+   "octets": 11590606
+  },
+  "aiv_arrete": {
+   "centile_99": 1055,
+   "max": 1055,
+   "mediane": 1055,
+   "n": 11,
+   "octets": 11601
+  },
+  "aiv_demarre": {
+   "centile_99": 1057,
+   "max": 1057,
+   "mediane": 1056,
+   "n": 31,
+   "octets": 32718
+  },
+  "batterie": {
+   "centile_99": 838,
+   "max": 838,
+   "mediane": 837,
+   "n": 2491,
+   "octets": 2083245
+  },
+  "collecte_etat": {
+   "centile_99": 1063,
+   "max": 1065,
+   "mediane": 1061,
+   "n": 6163,
+   "octets": 6536143
+  },
+  "compteurs_android": {
+   "centile_99": 832,
+   "max": 832,
+   "mediane": 832,
+   "n": 4553,
+   "octets": 3782052
+  },
+  "controle_permission": {
+   "centile_99": 951,
+   "max": 951,
+   "mediane": 934,
+   "n": 22,
+   "octets": 20570
+  },
+  "dns_question": {
+   "centile_99": 1295,
+   "max": 1602,
+   "mediane": 1238,
+   "n": 8077,
+   "octets": 10044850
+  },
+  "ecran": {
+   "centile_99": 791,
+   "max": 791,
+   "mediane": 790,
+   "n": 43,
+   "octets": 33940
+  },
+  "etat_reseau": {
+   "centile_99": 973,
+   "max": 974,
+   "mediane": 947,
+   "n": 4088,
+   "octets": 3870734
+  },
+  "fenetre": {
+   "centile_99": 1215,
+   "max": 1238,
+   "mediane": 1179,
+   "n": 10502,
+   "octets": 12389913
+  },
+  "flux_cumul": {
+   "centile_99": 1520,
+   "max": 1533,
+   "mediane": 1473,
+   "n": 52401,
+   "octets": 76876515
+  },
+  "flux_ouvert": {
+   "centile_99": 1305,
+   "max": 1611,
+   "mediane": 1103,
+   "n": 23555,
+   "octets": 26989209
+  },
+  "geste": {
+   "centile_99": 1235,
+   "max": 1241,
+   "mediane": 1179,
+   "n": 1680,
+   "octets": 1994568
+  },
+  "identite_trouvee": {
+   "centile_99": 1250,
+   "max": 1258,
+   "mediane": 1219,
+   "n": 17029,
+   "octets": 20584253
+  },
+  "maintien_permission": {
+   "centile_99": 960,
+   "max": 971,
+   "mediane": 931,
+   "n": 3268,
+   "octets": 3031885
+  },
+  "premier_paquet": {
+   "centile_99": 1497,
+   "max": 1504,
+   "mediane": 1469,
+   "n": 29552,
+   "octets": 43364823
+  },
+  "trou": {
+   "centile_99": 1056,
+   "max": 1056,
+   "mediane": 1050,
+   "n": 30,
+   "octets": 31561
+  }
+ },
+ "refus_par_code": {},
+ "refuses": 0,
+ "seq_trous": 0,
+ "taille_centile_90": 1482,
+ "taille_centile_99": 1507,
+ "taille_max": 1611,
+ "taille_mediane": 1255,
+ "taille_min": 785,
+ "taille_moyenne": 1281.9,
+ "tronque": false
+}
