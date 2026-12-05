@@ -1,0 +1,254 @@
+{
+ "_comment": "Lecture du téléphone pour claude-terminal, PAR ADS (go d'Erick, 2 déc. 2026). Série jarvis seulement. Le Terminal envoie un id de règle + des paramètres typés, JAMAIS une commande ; ADS construit la commande depuis `modele`. Toutes les règles sont ÉTEINTES au départ : Erick les allume dans ADS (Réglages → Accès du Terminal) avec son empreinte. Les règles `ecriture` (précision d'Erick n° 8114 : un vrai assistant qui RÈGLE le téléphone par commandes) ne visent jamais ADS, la famille, Termux ni Shizuku, et s'éteignent seules après `ecriture_minutes` ou au redémarrage. Jamais input/monkey/uiautomator (pas de pilotage d'écran), même en écriture. Paramètres : \"paquet\" (nom de paquet), \"nom\" (lettres, chiffres, _ et .), {\"min\",\"max\"} (entier), {\"choix\":[…]} (liste fermée). logcat : toujours -d (copie, ne bloque pas). Pas de run-as, de lecture de fichier, ni de content query. Ajouter une règle = nouvelle version d'ADS.",
+ "schema": "ads-lectures-terminal/1",
+ "sortie_max_octets": 200000,
+ "par_minute": 20,
+ "file_max": 5,
+ "ecriture_minutes": 15,
+ "regles": [
+  {
+   "id": "apps_liste",
+   "sorte": "lecture",
+   "modele": "pm list packages -U",
+   "params": {},
+   "fr": "Liste des apps installées",
+   "en": "Installed apps"
+  },
+  {
+   "id": "app_etat",
+   "sorte": "lecture",
+   "modele": "dumpsys package {paquet}",
+   "params": {
+    "paquet": "paquet"
+   },
+   "fr": "État d'une app : version, permissions",
+   "en": "App state: version, permissions"
+  },
+  {
+   "id": "app_appops",
+   "sorte": "lecture",
+   "modele": "cmd appops get {paquet}",
+   "params": {
+    "paquet": "paquet"
+   },
+   "fr": "Accès spéciaux d'une app (appops)",
+   "en": "App special access (appops)"
+  },
+  {
+   "id": "app_services",
+   "sorte": "lecture",
+   "modele": "dumpsys activity services {paquet}",
+   "params": {
+    "paquet": "paquet"
+   },
+   "fr": "Services en marche d'une app",
+   "en": "Running services of an app"
+  },
+  {
+   "id": "processus",
+   "sorte": "lecture",
+   "modele": "ps -A -o USER,PID,PPID,NAME",
+   "params": {},
+   "fr": "Processus (noms seulement)",
+   "en": "Processes (names only)"
+  },
+  {
+   "id": "journal",
+   "sorte": "lecture",
+   "modele": "logcat -d -v threadtime -t {lignes}",
+   "params": {
+    "lignes": {
+     "min": 1,
+     "max": 5000
+    }
+   },
+   "fr": "Journal Android (dernières lignes)",
+   "en": "Android log (last lines)"
+  },
+  {
+   "id": "journal_etiquette",
+   "sorte": "lecture",
+   "modele": "logcat -d -v threadtime -t {lignes} -s {etiquette}",
+   "params": {
+    "lignes": {
+     "min": 1,
+     "max": 5000
+    },
+    "etiquette": "nom"
+   },
+   "fr": "Journal Android d'une étiquette",
+   "en": "Android log for one tag"
+  },
+  {
+   "id": "systeme",
+   "sorte": "lecture",
+   "modele": "dumpsys {service}",
+   "params": {
+    "service": {
+     "choix": [
+      "battery",
+      "power",
+      "deviceidle",
+      "connectivity",
+      "alarm",
+      "jobscheduler",
+      "device_policy",
+      "netpolicy",
+      "usb",
+      "meminfo",
+      "cpuinfo"
+     ]
+    }
+   },
+   "fr": "État d'un service Android (batterie, réseau…)",
+   "en": "Android service state (battery, network…)"
+  },
+  {
+   "id": "propriete",
+   "sorte": "lecture",
+   "modele": "getprop {nom}",
+   "params": {
+    "nom": "nom"
+   },
+   "fr": "Une propriété du système",
+   "en": "One system property"
+  },
+  {
+   "id": "reglage",
+   "sorte": "lecture",
+   "modele": "settings get {espace} {cle}",
+   "params": {
+    "espace": {
+     "choix": [
+      "system",
+      "secure",
+      "global"
+     ]
+    },
+    "cle": "nom"
+   },
+   "fr": "Lire un réglage Android",
+   "en": "Read an Android setting"
+  },
+  {
+   "id": "app_arreter",
+   "sorte": "ecriture",
+   "modele": "am force-stop {paquet}",
+   "params": {
+    "paquet": "paquet"
+   },
+   "fr": "ÉCRITURE : arrêter une app",
+   "en": "WRITE: stop an app"
+  },
+  {
+   "id": "permission_donner",
+   "sorte": "ecriture",
+   "modele": "pm grant {paquet} {permission}",
+   "params": {
+    "paquet": "paquet",
+    "permission": "nom"
+   },
+   "fr": "ÉCRITURE : donner une permission à une app",
+   "en": "WRITE: grant a permission"
+  },
+  {
+   "id": "permission_retirer",
+   "sorte": "ecriture",
+   "modele": "pm revoke {paquet} {permission}",
+   "params": {
+    "paquet": "paquet",
+    "permission": "nom"
+   },
+   "fr": "ÉCRITURE : retirer une permission à une app",
+   "en": "WRITE: revoke a permission"
+  },
+  {
+   "id": "reglage_changer",
+   "sorte": "ecriture",
+   "modele": "settings put {espace} {cle} {valeur}",
+   "params": {
+    "espace": {
+     "choix": [
+      "system",
+      "secure",
+      "global"
+     ]
+    },
+    "cle": "nom",
+    "valeur": "nom"
+   },
+   "fr": "ÉCRITURE : changer un réglage Android",
+   "en": "WRITE: change an Android setting"
+  },
+  {
+   "id": "appops_changer",
+   "sorte": "ecriture",
+   "modele": "cmd appops set {paquet} {op} {mode}",
+   "params": {
+    "paquet": "paquet",
+    "op": "nom",
+    "mode": {
+     "choix": [
+      "allow",
+      "ignore",
+      "deny",
+      "default",
+      "foreground"
+     ]
+    }
+   },
+   "fr": "ÉCRITURE : changer un accès spécial d'une app",
+   "en": "WRITE: change an app special access"
+  },
+  {
+   "id": "batterie_exempter",
+   "sorte": "ecriture",
+   "modele": "dumpsys deviceidle whitelist +{paquet}",
+   "params": {
+    "paquet": "paquet"
+   },
+   "fr": "ÉCRITURE : exempter une app de l'économie de batterie",
+   "en": "WRITE: exempt an app from battery saving"
+  },
+  {
+   "id": "batterie_retirer",
+   "sorte": "ecriture",
+   "modele": "dumpsys deviceidle whitelist -{paquet}",
+   "params": {
+    "paquet": "paquet"
+   },
+   "fr": "ÉCRITURE : retirer l'exemption de batterie d'une app",
+   "en": "WRITE: remove an app battery exemption"
+  },
+  {
+   "id": "app_ouvrir",
+   "sorte": "ecriture",
+   "modele": "am start -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -p {paquet}",
+   "params": {
+    "paquet": "paquet"
+   },
+   "fr": "ÉCRITURE : ouvrir une app",
+   "en": "WRITE: open an app"
+  },
+  {
+   "id": "app_desactiver",
+   "sorte": "ecriture",
+   "modele": "pm disable-user --user 0 {paquet}",
+   "params": {
+    "paquet": "paquet"
+   },
+   "fr": "ÉCRITURE : désactiver une app (réversible)",
+   "en": "WRITE: disable an app (reversible)"
+  },
+  {
+   "id": "app_activer",
+   "sorte": "ecriture",
+   "modele": "pm enable --user 0 {paquet}",
+   "params": {
+    "paquet": "paquet"
+   },
+   "fr": "ÉCRITURE : réactiver une app",
+   "en": "WRITE: re-enable an app"
+  }
+ ]
+}

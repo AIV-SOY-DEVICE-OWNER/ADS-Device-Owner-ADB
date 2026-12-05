@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+        ADS (com.jaivu.ads) — le gardien Device Owner du trio AIV.
+        Règles de licence et de vie privée :
+          * aucun code copié de Termux (GPLv3) ni de aShell (GPLv3) ;
+          * aucune donnée personnelle ne sort : seulement des digests (HMAC Keystore) ;
+          * ADS n'impose AUCUNE restriction qui briderait Shizuku / Termux / aShell.
+        Chaque composant déclaré ici a un fichier Kotlin correspondant, et chaque fichier de
+        composant est déclaré ici : c'est la passe A de CHECKLIST-ADS.md, rejouée par
+        verif/verifier-coherence.py.
+    -->
+
+    <!-- Canal de la famille (ADS → AIV) : une permission par série, signature seulement. -->
+    <permission
+        android:name="${permissionFamille}"
+        android:protectionLevel="signature" />
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <uses-permission android:name="${permissionFamille}" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <!-- Device Owner => critère explicite du type systemExempted (doc Android 14+). -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Exemption de batterie demandée proprement (page système), jamais forcée. -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <!-- Inventaire du téléphone : liste des paquets, signatures, permissions. -->
+    <uses-permission
+        android:name="android.permission.QUERY_ALL_PACKAGES"
+        tools:ignore="QueryAllPackagesPermission" />
+
+    <!-- Processus shell d'ADS : lien ADB local (débogage sans fil du téléphone lui-même). -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+    <!-- 1.6.0 : demander à Termux d'exécuter LE script fixe de maintien (chemin en config).
+         Permission définie par Termux (dangereuse) : accordée par Erick, jamais par ADS. -->
+    <uses-permission android:name="com.termux.permission.RUN_COMMAND" />
+    <!-- Permissions ajoutées d'office par une bibliothèque ancienne : ADS n'en veut pas. -->
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" tools:node="remove" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" tools:node="remove" />
+
+    <!-- Lot 2 (PA49) : le gardien installe AIV et le Navigateur par PackageInstaller. -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+
+    <application
+        android:name=".AdsApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Ads"
+        tools:targetApi="36">
+
+        <!-- Activité principale : état du gardien, actions explicites (jamais automatiques). -->
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Écrans du design JAIVU : réglages d'affichage et page des derniers codes. Internes. -->
+        <activity
+            android:name=".ui.ReglagesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.CodesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.BatterieActivity"
+            android:exported="false" />
+
+        <!-- Écran QR de provisioning + enrôlement du badge (jeton à usage unique). -->
+        <activity
+            android:name=".provision.ProvisioningActivity"
+            android:exported="false"
+            android:label="@string/provisioning_title" />
+
+        <!--
+            Récepteur Device Admin. C'est CE composant que le QR désigne via
+            android.app.extra.PROVISIONING_DEVICE_ADMIN_COMPONENT_NAME.
+            permission BIND_DEVICE_ADMIN : seul le système peut l'activer.
+        -->
+        <!-- Bouton langue de test de JARVIS (23 nov. 2026) : lignée Jarvis seulement (désactivé dans la série jaivu).
+             Seule une app de la même signature (permission FAMILLE) peut le déclencher. -->
+        <!-- Go d'Erick (2 déc. 2026) : lecture du téléphone pour claude-terminal, par le lien shell d'ADS.
+             Série jarvis seulement (lecturesTerminalActif) ; expéditeur réel vérifié dans le code. -->
+        <receiver
+            android:name=".shell.RecepteurLecture"
+            android:enabled="${lecturesTerminalActif}"
+            android:exported="true"
+            android:permission="${permissionFamille}">
+            <intent-filter>
+                <action android:name="com.jaivu.ads.action.LECTURE" />
+            </intent-filter>
+        </receiver>
+        <activity android:name=".ui.AccesTerminalActivity" android:exported="false" />
+        <!-- Alerte de claude-ai (2 déc. 2026) : jeton de l'API des tâches planifiées, posé avec l'empreinte d'Erick. -->
+        <activity android:name=".ui.AlerteClaudeActivity" android:exported="false" />
+        <!-- AD2 et AD4 (2 déc. 2026) : tournée des permissions et écran d'installation. -->
+        <activity android:name=".ui.TourneePermissionsActivity" android:exported="false" />
+        <!-- a) du n° 8833 : nouvelle app à approuver (ouverte aussi par la notification d'ADS). -->
+        <activity android:name=".ui.ApprobationActivity" android:exported="false" />
+        <activity android:name=".ui.InstallationActivity" android:exported="false" />
+
+        <receiver
+            android:name=".shell.RecepteurLangue"
+            android:enabled="${langueTestActif}"
+            android:exported="true"
+            android:permission="${permissionFamille}">
+            <intent-filter>
+                <action android:name="com.jaivu.ads.LANGUE_TEST" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name=".guardian.AdsAdminReceiver"
+            android:exported="true"
+            android:permission="android.permission.BIND_DEVICE_ADMIN">
+            <meta-data
+                android:name="android.app.device_admin"
+                android:resource="@xml/device_admin" />
+            <intent-filter>
+                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Démarrage : ADS se lève avant tout le monde et relance le trio. -->
+        <receiver
+            android:name=".guardian.BootReceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter android:priority="1000">
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Le trio : un paquet installé/remplacé/retiré => inventaire différentiel. -->
+        <receiver
+            android:name=".guardian.PackageChangeReceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.PACKAGE_ADDED" />
+                <action android:name="android.intent.action.PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.PACKAGE_FULLY_REMOVED" />
+                <action android:name="android.intent.action.PACKAGE_REMOVED" />
+                <data android:scheme="package" />
+            </intent-filter>
+        </receiver>
+
+        <!--
+            Accusé de vie des apps de la famille (contrat commun du trio).
+            exported="true" est NÉCESSAIRE : AIV et Jarvis sont des paquets distincts.
+            Lot du 25 nov. 2026 : deux verrous, comme le canal ADS → AIV :
+              1. permission de signature FAMILLE (seule une app signée par la même clé) ;
+              2. expéditeur RÉEL vérifié dans AliveReceiver.kt (getSentFromPackage, Android 14+),
+                 admis seulement s'il figure dans trio/surveilles de config.json.
+        -->
+        <receiver
+            android:name=".guardian.AliveReceiver"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="${permissionFamille}">
+            <intent-filter>
+                <action android:name="com.jaivu.ads.action.ALIVE" />
+            </intent-filter>
+        </receiver>
+
+        <!--
+            Refus renvoyés par AIV (lot du 25 nov. 2026) : quand AIV refuse un message d'ADS
+            (expéditeur, autre démarrage, liste invalide, relevé AppOps…), il le dit ici.
+            Mêmes deux verrous : permission FAMILLE + expéditeur réel (RecepteurRefusFamille.kt).
+            ADS ne répond jamais à un refus (pas d'aller-retour).
+        -->
+        <receiver
+            android:name=".guardian.RecepteurRefusFamille"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="${permissionFamille}">
+            <intent-filter>
+                <action android:name="com.jaivu.ads.action.REFUS_FAMILLE" />
+            </intent-filter>
+        </receiver>
+
+        <!--
+            1.7.0 : signaux d'état d'AIV, de Jarvis et du navigateur (format commun
+            com.jaivu.design.commun.SignalFamille). Trois verrous : permission FAMILLE, expéditeur
+            réel, validation stricte contre la table fermée (etat/RecepteurEtat.kt). Chaque refus est écrit.
+        -->
+        <receiver
+            android:name=".etat.RecepteurEtat"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="${permissionFamille}">
+            <intent-filter>
+                <action android:name="com.jaivu.ads.action.ETAT" />
+            </intent-filter>
+        </receiver>
+
+        <!-- 1.7.0 : fenêtre des états (le toucher du voyant y mène, partout). -->
+        <activity
+            android:name=".ui.EtatsActivity"
+            android:exported="false" />
+        <!-- Lot 2 (PA49) : résultat des installations faites par le gardien (non exporté). -->
+        <receiver
+            android:name=".guardian.RecepteurInstallation"
+            android:exported="false" />
+        <!-- Lot 2 (PA50, AP12) : retrait du gardien par ADS lui-même, après le code du téléphone. -->
+        <activity
+            android:name=".guardian.ActiviteRetraitGardien"
+            android:exported="false" />
+
+        <!--
+            1.6.0 : écoute des notifications DÉJÀ émises par Jarvis, pour « biper » claude-termux.
+            Seul le système peut s'y lier ; l'accès est accordé par Erick dans les réglages Android.
+            Filtre strict (paquet + signature + canal) dans EcouteurNotifications.kt.
+        -->
+        <service
+            android:name=".guardian.EcouteurNotifications"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+        <!-- Foreground service du gardien (type systemExempted : Device Owner). -->
+        <service
+            android:name=".guardian.GuardianService"
+            android:exported="false"
+            android:foregroundServiceType="systemExempted"
+            android:stopWithTask="false" />
+
+        <!-- Processus shell (test) : service, écran d'état, relance au démarrage. -->
+        <service
+            android:name=".shell.ShellService"
+            android:exported="true"
+            android:permission="android.permission.DUMP"
+            android:foregroundServiceType="specialUse"
+            android:stopWithTask="false">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Gardien du téléphone : collecte locale des journaux système pour le propriétaire" />
+        </service>
+        <activity
+            android:name=".ui.ProtegeesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".shell.ShellActivity"
+            android:exported="true"
+            android:label="@string/shell_launcher"
+            android:taskAffinity="com.jaivu.ads.shell"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <service
+            android:name=".shell.ShellAutostart$RetryJob"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+
+        <receiver
+            android:name=".shell.ShellBootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- WorkManager : initialisation par défaut via androidx.startup. -->
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="${applicationId}.androidx-startup"
+            android:exported="false"
+            tools:node="merge" />
+        <!-- Code d'appairage tapé dans la notification (appairage guidé). Non exporté. -->
+        <receiver
+            android:name=".shell.RecepteurAppairage"
+            android:exported="false" />
+        <!-- JV13 : lecture seule pour le connecteur du client (Jaivu). Famille seulement (signature). -->
+        <provider
+            android:name=".client.LectureClient"
+            android:authorities="${applicationId}.lecture_client"
+            android:exported="true"
+            android:permission="${permissionFamille}" />
+        <!-- 3 déc. 2026 (plan claude-ai, voulu par Erick) : AIV lit TOUTES les données d'ADS, en lecture seule.
+             Famille seulement (signature) ; le code n'ouvre qu'à l'app AIV de la série (BuildConfig.PAQUET_AIV). -->
+        <provider
+            android:name=".client.LectureAiv"
+            android:authorities="${applicationId}.lecture_aiv"
+            android:exported="true"
+            android:permission="${permissionFamille}" />
+    </application>
+</manifest>

@@ -1,0 +1,7 @@
+{
+  "schema": "ads-apps-protegees/1",
+  "_comment": "Série jaivu (commerciale) : la famille seulement (décision d'Erick, 22 nov.). La famille n'est jamais retirable ; l'utilisateur peut ajouter d'autres apps dans le panneau. ADS n'agit JAMAIS sur une app de cette liste.",
+  "famille": ["com.jaivu.ads", "com.jaivu.aiv", "com.jaivu.jaivu", "com.jaivu.jaiview"],
+  "depart": ["com.jaivu.ads", "com.jaivu.aiv", "com.jaivu.jaivu", "com.jaivu.jaiview"],
+  "envoi_uids_intervalle_s": 60
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "ads-installations/1",
+  "_comment": "Lot 2 (PA49). Une fois gardien, ADS installe ces apps lui-même : adresse https d'aiv.soy seulement, paquet et certificats SHA-256 vérifiés avant l'installation, jamais une version plus vieille. CIBLES VIDES : les adresses et certificats sont à remplir par claude.ai à l'assemblage (rien d'inventé). Forme d'une cible : {paquet, adresse, certificats_sha256: [64 hex minuscules], octets_max}. AD5 (2 déc. 2026) : toute la série est permise (clients : AIV, Navigateur, Jaivu ; Erick : AIV, JaiView, Jarvis, Terminal). Le gardien installe aussi seul (GuardWorker, au plus une fois par heure) ce qui manque ou est plus vieux que la cible.",
+  "domaine": "aiv.soy",
+  "paquets_permis": [
+    "com.jaivu.aiv",
+    "com.jaivu.jaiview",
+    "com.jaivu.jaivu"
+  ],
+  "delai_http_s": 60,
+  "cibles": []
+}

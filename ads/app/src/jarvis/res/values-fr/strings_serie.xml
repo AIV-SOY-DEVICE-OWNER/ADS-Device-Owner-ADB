@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ADS Jarvis</string>
+    <!-- Série jarvis : la ligne du panneau ouvre Jarvis (correction 22 nov.). -->
+    <string name="jv_app_jaivu">Jarvis</string>
+</resources>

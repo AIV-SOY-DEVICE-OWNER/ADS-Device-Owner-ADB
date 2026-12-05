@@ -1,0 +1,16 @@
+{
+  "_note": "3 déc. 2026 (go d'Erick : vider ADS à la prochaine mise à jour). Série jarvis seulement. ADS envoie ses événements au relais local du téléphone (le même qu'AIV, certificat épinglé = epingle_sha256 d'AIV), contrat ads-fichier/1. Une ligne sort d'ADS seulement avec le reçu VERIFIED (l'archive a tout reçu) ET l'accusé d'AIV ET retention_effacer_apres_recu (config.json). Aucun intervalle : envoi au démarrage et à chaque accusé d'AIV. Absent = aucun envoi.",
+  "schema": "ads-relais/1",
+  "hote": "127.0.0.1",
+  "port": 8443,
+  "chemin": "/archive",
+  "epingle_sha256": "b038c49bf9b641f8b5e1f4f38f8e5d7ea350438dc6e7c358134d112f71e9ece7",
+  "lignes_par_fichier": 20000,
+  "lignes_min": 2000,
+  "octets_max_fichier": 60000000,
+  "morceau_octets": 1000000,
+  "delai_connexion_ms": 10000,
+  "delai_lecture_ms": 60000,
+  "pause_en_cours_ms": 3000,
+  "en_cours_max": 200
+}

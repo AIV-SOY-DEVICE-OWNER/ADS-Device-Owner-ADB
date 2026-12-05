@@ -1,0 +1,2281 @@
+{
+ "_comment": "ADS 1.7.0 puis 1.7.1 (26 nov. 2026) — catalogue des états d'ADS (pastille d'état). Règle d'Erick : VERT = prouvé bon par une mesure récente ; JAUNE = à regarder ; ORANGE = urgent, quelque chose est arrêté ; ROUGE = perte de données en cours ou imminente. Couleur de l'app = la pire de ses états ; un état non mesuré ou périmé (perime_s) n'est jamais vert, SAUF pendant la grâce de démarrage (grace_demarrage_secondes, 1.7.1 : 3 min, décision d'Erick) où tout est vert « lancement » et seule une vraie perte (rouge) sort du vert. Quand tout tourne, tout est vert ; « pas de destination d'envoi » est vert ; espace_releves = place LIBRE réelle du téléphone (Mo). Chaque motif porte sa couleur, sa commande (liste fermée du code) et son message fr/en ; un message ne reçoit que des nombres ({age}, {duree}, {n}, {seuil}, {pct}, {tentative}). evenement=true : l'absence d'occurrence est la mesure. retour_vert_s : retour au vert sans nouvelle occurrence. `recus` = table FERMÉE des codes que AIV, Jarvis et le navigateur pourront envoyer (inventaires du 26 nov.) ; un code hors table est refusé. Lu strictement par core/etat/Etats.kt (CatalogueLecteur) : un seul écart = catalogue refusé, la pastille reste jaune « pas encore mesuré ».",
+ "schema": "ads-etats/1",
+ "app": "ads",
+ "evaluation_secondes": 60,
+ "grace_demarrage_secondes": 180,
+ "tampon_memoire_evenements": 5000,
+ "reveil_ia": {
+  "argument": "bip_projet",
+  "intervalle_min_secondes": 600
+ },
+ "notifier_a_partir_de": "orange",
+ "notifier_apres_secondes": 30,
+ "espace_releves": {
+  "jaune_libre_mo": 3072,
+  "rouge_libre_mo": 768
+ },
+ "mots": {
+  "actif": {
+   "m": {
+    "fr": "Actif",
+    "en": "Active"
+   },
+   "f": {
+    "fr": "Active",
+    "en": "Active"
+   },
+   "mp": {
+    "fr": "Actifs",
+    "en": "Active"
+   },
+   "fp": {
+    "fr": "Actives",
+    "en": "Active"
+   }
+  },
+  "inactif": {
+   "m": {
+    "fr": "Inactif",
+    "en": "Inactive"
+   },
+   "f": {
+    "fr": "Inactive",
+    "en": "Inactive"
+   },
+   "mp": {
+    "fr": "Inactifs",
+    "en": "Inactive"
+   },
+   "fp": {
+    "fr": "Inactives",
+    "en": "Inactive"
+   }
+  },
+  "non_mesure": {
+   "fr": "Pas encore mesuré depuis le démarrage d'ADS.",
+   "en": "Not measured yet since ADS started."
+  },
+  "perime": {
+   "fr": "Pas mesuré depuis {age} : ADS ne peut pas dire que tout va bien.",
+   "en": "Not measured for {age}: ADS cannot say all is well."
+  },
+  "lancement": {
+   "fr": "Lancement en cours : ADS démarre le reste (AIV comprise), rien n'est en retard.",
+   "en": "Starting up: ADS is launching the rest (AIV included), nothing is late."
+  }
+ },
+ "apps": {
+  "ads": {
+   "fr": "ADS",
+   "en": "ADS"
+  },
+  "aiv": {
+   "fr": "AIV",
+   "en": "AIV"
+  },
+  "jarvis": {
+   "fr": "Jarvis",
+   "en": "Jarvis"
+  },
+  "nav": {
+   "fr": "JaiView",
+   "en": "JaiView"
+  },
+  "termux": {
+   "fr": "Termux",
+   "en": "Termux"
+  },
+  "outils": {
+   "fr": "Outils",
+   "en": "Tools"
+  },
+  "terminal": {
+   "fr": "Terminal",
+   "en": "Terminal"
+  }
+ },
+ "etats": [
+  {
+   "code": "ads.device_owner",
+   "sujet": "ads",
+   "page": "mise_en_service",
+   "nom": {
+    "fr": "Gestion du téléphone",
+    "en": "Phone management"
+   },
+   "genre": "f",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "ADS est propriétaire du téléphone (vérifié il y a {age}).",
+     "en": "ADS owns the phone (checked {age} ago)."
+    },
+    "a_activer": {
+     "couleur": "jaune",
+     "commande": "aucune",
+     "fr": "ADS n'est pas encore activé sur ce téléphone : ouvre « Mise en service ».",
+     "en": "ADS is not activated on this phone yet: open “Setup”."
+    },
+    "perdu": {
+     "couleur": "rouge",
+     "commande": "notifier_personne",
+     "fr": "ADS n'est plus propriétaire du téléphone : plus de journaux de sécurité ni de réseau.",
+     "en": "ADS no longer owns the phone: no more security or network logs."
+    }
+   }
+  },
+  {
+   "code": "ads.gardien",
+   "sujet": "ads",
+   "page": "accueil",
+   "nom": {
+    "fr": "Gardien",
+    "en": "Guardian"
+   },
+   "genre": "m",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Le gardien est en place ; il se réveille aux événements du téléphone.",
+     "en": "The guardian is in place; it wakes on phone events."
+    },
+    "arrete": {
+     "couleur": "orange",
+     "commande": "gardien_demarrer",
+     "fr": "Le gardien est arrêté : la surveillance ne tourne plus.",
+     "en": "The guardian is stopped: nothing is watched."
+    }
+   }
+  },
+  {
+   "code": "ads.configuration",
+   "sujet": "ads",
+   "page": "",
+   "nom": {
+    "fr": "Configuration",
+    "en": "Configuration"
+   },
+   "genre": "f",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "La configuration est lue et acceptée.",
+     "en": "The configuration is read and accepted."
+    },
+    "refusee": {
+     "couleur": "orange",
+     "commande": "reveil_ia",
+     "fr": "La configuration est refusée : le gardien ne démarre pas.",
+     "en": "The configuration is refused: the guardian does not start."
+    }
+   }
+  },
+  {
+   "code": "ads.envoi",
+   "sujet": "ads",
+   "page": "",
+   "nom": {
+    "fr": "Envoi",
+    "en": "Sending"
+   },
+   "genre": "m",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "La destination d'envoi a renvoyé un reçu vérifié et la liaison répond.",
+     "en": "The sending destination returned a verified receipt and the link answers."
+    },
+    "sans_destination": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Pas de destination d'envoi pour l'instant : les événements restent sur ce téléphone ({n}), rien n'est perdu.",
+     "en": "No sending destination yet: events stay on this phone ({n}), nothing is lost."
+    },
+    "sans_recu": {
+     "couleur": "jaune",
+     "commande": "aucune",
+     "fr": "Une destination est choisie, mais aucun reçu vérifié n'est arrivé.",
+     "en": "A destination is set, but no verified receipt has arrived."
+    }
+   }
+  },
+  {
+   "code": "ads.reseau",
+   "sujet": "ads",
+   "page": "",
+   "nom": {
+    "fr": "Réseau",
+    "en": "Network"
+   },
+   "genre": "m",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Le téléphone a un réseau.",
+     "en": "The phone has a network."
+    },
+    "sans_objet": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Pas de réseau ; ADS n'envoie rien pour l'instant (pas de destination), rien n'est perdu.",
+     "en": "No network; ADS sends nothing for now (no destination), nothing is lost."
+    },
+    "aucun": {
+     "couleur": "jaune",
+     "commande": "notifier_personne",
+     "fr": "Aucun réseau alors qu'une destination d'envoi est choisie : tout attend sur le téléphone.",
+     "en": "No network while a sending destination is set: everything waits on the phone."
+    }
+   }
+  },
+  {
+   "code": "ads.badge",
+   "sujet": "ads",
+   "page": "",
+   "nom": {
+    "fr": "Badge du téléphone",
+    "en": "Phone badge"
+   },
+   "genre": "m",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "inutile": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Pas de destination d'envoi : le badge ne sert pas pour l'instant.",
+     "en": "No sending destination: the badge is not needed for now."
+    },
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Badge présent, encore {n} jours.",
+     "en": "Badge present, {n} more days."
+    },
+    "absent": {
+     "couleur": "jaune",
+     "commande": "notifier_personne",
+     "fr": "Une destination est choisie mais le téléphone n'a pas de badge.",
+     "en": "A destination is set but the phone has no badge."
+    },
+    "expire_bientot": {
+     "couleur": "jaune",
+     "commande": "notifier_personne",
+     "fr": "Le badge expire dans {n} jours.",
+     "en": "The badge expires in {n} days."
+    }
+   }
+  },
+  {
+   "code": "ads.batterie",
+   "sujet": "ads",
+   "page": "batterie",
+   "nom": {
+    "fr": "Exemption de batterie",
+    "en": "Battery exemption"
+   },
+   "genre": "f",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "ADS est exempté de l'économie de batterie.",
+     "en": "ADS is exempt from battery saving."
+    },
+    "non_exemptee": {
+     "couleur": "jaune",
+     "commande": "notifier_personne",
+     "fr": "ADS n'est pas exempté : Android peut endormir le gardien.",
+     "en": "ADS is not exempt: Android may put the guardian to sleep."
+    }
+   }
+  },
+  {
+   "code": "ads.tour",
+   "sujet": "ads",
+   "page": "",
+   "nom": {
+    "fr": "Tours du gardien",
+    "en": "Guardian rounds"
+   },
+   "genre": "mp",
+   "perime_s": 0,
+   "retour_vert_s": 3600,
+   "evenement": true,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Le dernier tour s'est fini sans erreur.",
+     "en": "The last round ended without error."
+    },
+    "erreur": {
+     "couleur": "jaune",
+     "commande": "reveil_ia",
+     "fr": "Le dernier tour a rencontré une erreur ; le suivant repart.",
+     "en": "The last round hit an error; the next one restarts."
+    }
+   }
+  },
+  {
+   "code": "ads.journaux_natifs",
+   "sujet": "ads",
+   "page": "",
+   "nom": {
+    "fr": "Journaux de sécurité et de réseau",
+    "en": "Security and network logs"
+   },
+   "genre": "mp",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Les journaux de sécurité et de réseau d'Android sont allumés.",
+     "en": "Android security and network logs are on."
+    },
+    "coupes": {
+     "couleur": "orange",
+     "commande": "journaux_natifs",
+     "fr": "Un journal d'Android (sécurité ou réseau) reste coupé malgré la réactivation.",
+     "en": "An Android log (security or network) stays off despite re-enabling."
+    }
+   }
+  },
+  {
+   "code": "ads.lot_reseau",
+   "sujet": "ads",
+   "page": "",
+   "nom": {
+    "fr": "Lots du journal réseau",
+    "en": "Network log batches"
+   },
+   "genre": "mp",
+   "perime_s": 0,
+   "retour_vert_s": 3600,
+   "evenement": true,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Aucun lot du journal réseau perdu.",
+     "en": "No network log batch lost."
+    },
+    "perdu": {
+     "couleur": "rouge",
+     "commande": "reveil_ia",
+     "fr": "Un lot du journal réseau a été refusé par Android : ces connexions sont perdues (revient au vert au lot suivant reçu).",
+     "en": "A network log batch was refused by Android: those connections are lost (back to green at the next batch received)."
+    }
+   }
+  },
+  {
+   "code": "ads.empreintes",
+   "sujet": "ads",
+   "page": "",
+   "nom": {
+    "fr": "Empreintes",
+    "en": "Fingerprints"
+   },
+   "genre": "fp",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "La clé des empreintes est dans la puce du téléphone.",
+     "en": "The fingerprint key is in the phone's chip."
+    },
+    "reduit": {
+     "couleur": "orange",
+     "commande": "reveil_ia",
+     "fr": "Clé des empreintes hors de la puce : les empreintes de ce démarrage sont faibles.",
+     "en": "Fingerprint key outside the chip: this boot's fingerprints are weak."
+    }
+   }
+  },
+  {
+   "code": "ads.horloge",
+   "sujet": "ads",
+   "page": "",
+   "nom": {
+    "fr": "Horloge",
+    "en": "Clock"
+   },
+   "genre": "f",
+   "perime_s": 0,
+   "retour_vert_s": 3600,
+   "evenement": true,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "L'heure murale suit l'horloge du téléphone.",
+     "en": "Wall time follows the phone clock."
+    },
+    "saut": {
+     "couleur": "jaune",
+     "commande": "aucune",
+     "fr": "L'heure murale a sauté de {duree} ; le repère du démarrage reste juste.",
+     "en": "Wall time jumped by {duree}; the boot reference stays right."
+    }
+   }
+  },
+  {
+   "code": "ads.notifications",
+   "sujet": "ads",
+   "page": "",
+   "nom": {
+    "fr": "Notifications d'ADS",
+    "en": "ADS notifications"
+   },
+   "genre": "fp",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "ADS peut prévenir par notification.",
+     "en": "ADS can warn by notification."
+    },
+    "bloquees": {
+     "couleur": "orange",
+     "commande": "reveil_ia",
+     "fr": "Les notifications d'ADS sont coupées : ADS ne peut plus prévenir.",
+     "en": "ADS notifications are off: ADS can no longer warn."
+    }
+   }
+  },
+  {
+   "code": "aiv.tunnel_permanent",
+   "sujet": "aiv",
+   "page": "",
+   "nom": {
+    "fr": "Tunnel toujours actif d'AIV",
+    "en": "AIV always-on tunnel"
+   },
+   "genre": "m",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "AIV est le VPN toujours actif du téléphone.",
+     "en": "AIV is the phone's always-on VPN."
+    },
+    "refuse": {
+     "couleur": "orange",
+     "commande": "tunnel_assurer",
+     "fr": "AIV n'est pas le VPN toujours actif : le tunnel ne repartira pas seul.",
+     "en": "AIV is not the always-on VPN: the tunnel will not restart by itself."
+    }
+   }
+  },
+  {
+   "code": "aiv.tunnel",
+   "sujet": "aiv",
+   "page": "",
+   "nom": {
+    "fr": "Tunnel d'AIV",
+    "en": "AIV tunnel"
+   },
+   "genre": "m",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Le tunnel d'AIV est présent.",
+     "en": "The AIV tunnel is present."
+    },
+    "tombe": {
+     "couleur": "orange",
+     "commande": "tunnel_assurer",
+     "fr": "Le tunnel d'AIV est tombé : la capture réseau est arrêtée.",
+     "en": "The AIV tunnel is down: network capture is stopped."
+    }
+   }
+  },
+  {
+   "code": "aiv.trou",
+   "sujet": "aiv",
+   "page": "",
+   "nom": {
+    "fr": "Capture de secours",
+    "en": "Backup capture"
+   },
+   "genre": "f",
+   "perime_s": 300,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Pas de trou de capture : le tunnel d'AIV est là.",
+     "en": "No capture gap: the AIV tunnel is there."
+    },
+    "ouvert": {
+     "couleur": "jaune",
+     "commande": "aucune",
+     "fr": "Le tunnel d'AIV manque depuis {duree} : ADS continue de collecter seul ce qu'il voit et relance le tunnel.",
+     "en": "The AIV tunnel has been missing for {duree}: ADS keeps collecting on its own what it sees and restarts the tunnel."
+    }
+   }
+  },
+  {
+   "code": "aiv.appops",
+   "sujet": "aiv",
+   "page": "",
+   "nom": {
+    "fr": "Relevé AppOps pour AIV",
+    "en": "AppOps reading for AIV"
+   },
+   "genre": "m",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Le relevé AppOps a réussi.",
+     "en": "The AppOps reading succeeded."
+    },
+    "echec": {
+     "couleur": "orange",
+     "commande": "tour_suivant",
+     "fr": "Le relevé AppOps a échoué : AIV ne reçoit plus ces informations.",
+     "en": "The AppOps reading failed: AIV no longer gets this information."
+    }
+   }
+  },
+  {
+   "code": "aiv.envoi_famille",
+   "sujet": "aiv",
+   "page": "",
+   "nom": {
+    "fr": "Messages d'ADS vers AIV",
+    "en": "ADS messages to AIV"
+   },
+   "genre": "mp",
+   "perime_s": 0,
+   "retour_vert_s": 3600,
+   "evenement": true,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Le dernier message d'ADS vers AIV est parti.",
+     "en": "The last ADS message to AIV left."
+    },
+    "echec": {
+     "couleur": "jaune",
+     "commande": "reveil_ia",
+     "fr": "Un message d'ADS vers AIV n'a pas pu partir : AIV garde l'ancienne liste.",
+     "en": "An ADS message to AIV could not leave: AIV keeps the old list."
+    }
+   }
+  },
+  {
+   "code": "ads.liste_protegee",
+   "sujet": "ads",
+   "page": "protegees",
+   "nom": {
+    "fr": "Liste des apps protégées",
+    "en": "Protected apps list"
+   },
+   "genre": "f",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "La liste des apps protégées est lue.",
+     "en": "The protected apps list is read."
+    },
+    "illisible": {
+     "couleur": "orange",
+     "commande": "reveil_ia",
+     "fr": "La liste des apps protégées est illisible : la protection n'est pas transmise.",
+     "en": "The protected apps list is unreadable: protection is not passed on."
+    }
+   }
+  },
+  {
+   "code": "aiv.vie",
+   "sujet": "aiv",
+   "page": "",
+   "nom": {
+    "fr": "AIV",
+    "en": "AIV"
+   },
+   "genre": "f",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "AIV a répondu il y a {duree}.",
+     "en": "AIV answered {duree} ago."
+    },
+    "muette": {
+     "couleur": "orange",
+     "commande": "trio_reveil",
+     "fr": "AIV ne répond plus depuis {duree}.",
+     "en": "AIV has not answered for {duree}."
+    },
+    "jamais": {
+     "couleur": "orange",
+     "commande": "trio_reveil",
+     "fr": "AIV n'a pas encore répondu depuis le démarrage.",
+     "en": "AIV has not answered since boot."
+    },
+    "absente": {
+     "couleur": "orange",
+     "commande": "notifier_personne",
+     "fr": "AIV n'est pas installée.",
+     "en": "AIV is not installed."
+    },
+    "desactivee": {
+     "couleur": "orange",
+     "commande": "notifier_personne",
+     "fr": "AIV est désactivée.",
+     "en": "AIV is disabled."
+    }
+   }
+  },
+  {
+   "code": "ads.relance",
+   "sujet": "ads",
+   "page": "",
+   "nom": {
+    "fr": "Relance des apps",
+    "en": "App relaunch"
+   },
+   "genre": "f",
+   "perime_s": 0,
+   "retour_vert_s": 3600,
+   "evenement": true,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Aucune relance en échec.",
+     "en": "No failed relaunch."
+    },
+    "echec": {
+     "couleur": "orange",
+     "commande": "reveil_ia",
+     "fr": "ADS n'a trouvé aucun moyen de relancer une app (tentative {tentative}).",
+     "en": "ADS found no way to relaunch an app (attempt {tentative})."
+    },
+    "visible": {
+     "couleur": "jaune",
+     "commande": "aucune",
+     "fr": "Une relance a dû ouvrir l'app devant la personne.",
+     "en": "A relaunch had to open the app in front of the person."
+    }
+   }
+  },
+  {
+   "code": "jarvis.app",
+   "sujet": "jarvis",
+   "page": "",
+   "nom": {
+    "fr": "Jarvis",
+    "en": "Jarvis"
+   },
+   "genre": "m",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Jarvis est installé et activé.",
+     "en": "Jarvis is installed and enabled."
+    },
+    "absente": {
+     "couleur": "orange",
+     "commande": "notifier_personne",
+     "fr": "Jarvis n'est pas installé.",
+     "en": "Jarvis is not installed."
+    },
+    "desactivee": {
+     "couleur": "orange",
+     "commande": "notifier_personne",
+     "fr": "Jarvis est désactivé.",
+     "en": "Jarvis is disabled."
+    }
+   }
+  },
+  {
+   "code": "nav.app",
+   "sujet": "nav",
+   "page": "",
+   "nom": {
+    "fr": "JaiView",
+    "en": "JaiView"
+   },
+   "genre": "m",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Le navigateur JaiView est installé et activé.",
+     "en": "The JaiView browser is installed and enabled."
+    },
+    "absente": {
+     "couleur": "orange",
+     "commande": "notifier_personne",
+     "fr": "Le navigateur JaiView n'est pas installé.",
+     "en": "The JaiView browser is not installed."
+    },
+    "desactivee": {
+     "couleur": "orange",
+     "commande": "notifier_personne",
+     "fr": "Le navigateur JaiView est désactivé.",
+     "en": "The JaiView browser is disabled."
+    }
+   }
+  },
+  {
+   "code": "termux.vie",
+   "sujet": "termux",
+   "page": "outils",
+   "nom": {
+    "fr": "Termux",
+    "en": "Termux"
+   },
+   "genre": "m",
+   "perime_s": 300,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Termux et Debian sont vus dans la liste des processus (il y a {age}).",
+     "en": "Termux and Debian are seen in the process list ({age} ago)."
+    },
+    "termux_absent": {
+     "couleur": "orange",
+     "commande": "maintien_termux",
+     "fr": "Le processus de Termux n'est pas vu.",
+     "en": "The Termux process is not seen."
+    },
+    "debian_absent": {
+     "couleur": "orange",
+     "commande": "maintien_termux",
+     "fr": "Debian ne tourne pas dans Termux.",
+     "en": "Debian is not running in Termux."
+    },
+    "non_installe": {
+     "couleur": "orange",
+     "commande": "notifier_personne",
+     "fr": "Termux n'est pas installé.",
+     "en": "Termux is not installed."
+    }
+   }
+  },
+  {
+   "code": "termux.claude_code",
+   "sujet": "termux",
+   "page": "outils",
+   "nom": {
+    "fr": "Claude Code",
+    "en": "Claude Code"
+   },
+   "genre": "m",
+   "perime_s": 300,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Le processus de Claude Code est vu dans Termux.",
+     "en": "The Claude Code process is seen in Termux."
+    },
+    "absent": {
+     "couleur": "orange",
+     "commande": "maintien_termux",
+     "fr": "Claude Code ne tourne pas : ADS demande à Termux son maintien (voie fixe « maintenir »).",
+     "en": "Claude Code is not running: ADS asks Termux to keep things up (fixed “maintenir” path)."
+    }
+   }
+  },
+  {
+   "code": "jarvis.entree_locale",
+   "sujet": "jarvis",
+   "page": "",
+   "nom": {
+    "fr": "Entrée locale de Jarvis",
+    "en": "Jarvis local entry"
+   },
+   "genre": "f",
+   "perime_s": 300,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Jarvis écoute sur le port 47321 (vu il y a {age} ; écoute, pas une réponse).",
+     "en": "Jarvis listens on port 47321 (seen {age} ago; listening, not an answer)."
+    },
+    "fermee": {
+     "couleur": "orange",
+     "commande": "ouvrir_jarvis",
+     "fr": "Personne n'écoute sur le port 47321 : Jarvis ne reçoit plus d'ordres ; ADS ouvre Jarvis pour rouvrir son entrée.",
+     "en": "Nobody listens on port 47321: Jarvis no longer gets orders; ADS opens Jarvis to reopen its entry."
+    }
+   }
+  },
+  {
+   "code": "aiv.relais",
+   "sujet": "aiv",
+   "page": "",
+   "nom": {
+    "fr": "Relais d'AIV",
+    "en": "AIV relay"
+   },
+   "genre": "m",
+   "perime_s": 300,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Le relais écoute sur 127.0.0.1:8443, tenu par Termux (vu il y a {age} ; écoute, pas un reçu).",
+     "en": "The relay listens on 127.0.0.1:8443, held by Termux (seen {age} ago; listening, not a receipt)."
+    },
+    "ferme": {
+     "couleur": "orange",
+     "commande": "reveil_ia",
+     "fr": "Personne n'écoute sur 127.0.0.1:8443 : les envois d'AIV attendent.",
+     "en": "Nobody listens on 127.0.0.1:8443: AIV sending waits."
+    }
+   }
+  },
+  {
+   "code": "termux.relance",
+   "sujet": "termux",
+   "page": "outils",
+   "nom": {
+    "fr": "Relance par Termux",
+    "en": "Restart through Termux"
+   },
+   "genre": "f",
+   "perime_s": 0,
+   "retour_vert_s": 3600,
+   "evenement": true,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "La dernière demande de relance à Termux est partie.",
+     "en": "The last restart request to Termux left."
+    },
+    "refusee": {
+     "couleur": "orange",
+     "commande": "notifier_personne",
+     "fr": "La demande de relance à Termux est refusée (autorisation ou Termux absents).",
+     "en": "The restart request to Termux is refused (permission or Termux missing)."
+    }
+   }
+  },
+  {
+   "code": "termux.observation",
+   "sujet": "termux",
+   "page": "outils",
+   "nom": {
+    "fr": "Constat de Termux",
+    "en": "Termux check"
+   },
+   "genre": "m",
+   "perime_s": 300,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "ADS lit les processus et les ports par son lien shell.",
+     "en": "ADS reads processes and ports through its shell link."
+    },
+    "non_observable": {
+     "couleur": "orange",
+     "commande": "lien_reconnexion",
+     "fr": "ADS ne peut plus constater Termux : son lien shell est tombé.",
+     "en": "ADS can no longer check Termux: its shell link is down."
+    }
+   }
+  },
+  {
+   "code": "compagnon.shizuku",
+   "sujet": "outils",
+   "page": "outils",
+   "nom": {
+    "fr": "Serveur Shizuku",
+    "en": "Shizuku server"
+   },
+   "genre": "m",
+   "perime_s": 300,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Le serveur Shizuku tourne.",
+     "en": "The Shizuku server runs."
+    },
+    "arrete": {
+     "couleur": "orange",
+     "commande": "shizuku_relance",
+     "fr": "Le serveur Shizuku est arrêté ; ADS le relance.",
+     "en": "The Shizuku server is stopped; ADS restarts it."
+    }
+   }
+  },
+  {
+   "code": "compagnon.aiv",
+   "sujet": "aiv",
+   "page": "",
+   "nom": {
+    "fr": "Processus d'AIV",
+    "en": "AIV process"
+   },
+   "genre": "m",
+   "perime_s": 300,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Le processus d'AIV tourne.",
+     "en": "The AIV process runs."
+    },
+    "arrete": {
+     "couleur": "orange",
+     "commande": "trio_reveil",
+     "fr": "Le processus d'AIV n'est pas vu ; ADS la réveille (recul).",
+     "en": "The AIV process is not seen; ADS wakes it (with backoff)."
+    }
+   }
+  },
+  {
+   "code": "compagnon.navigateur",
+   "sujet": "nav",
+   "page": "",
+   "nom": {
+    "fr": "Processus de JaiView",
+    "en": "JaiView process"
+   },
+   "genre": "m",
+   "perime_s": 300,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Le navigateur JaiView est ouvert.",
+     "en": "The JaiView browser is open."
+    },
+    "arrete": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Le navigateur JaiView est fermé : ce n'est pas une panne.",
+     "en": "The JaiView browser is closed: not a failure."
+    }
+   }
+  },
+  {
+   "code": "compagnon.jarvis",
+   "sujet": "jarvis",
+   "page": "",
+   "nom": {
+    "fr": "Processus de Jarvis",
+    "en": "Jarvis process"
+   },
+   "genre": "m",
+   "perime_s": 300,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Le processus de Jarvis tourne.",
+     "en": "The Jarvis process runs."
+    },
+    "arrete": {
+     "couleur": "jaune",
+     "commande": "ouvrir_jarvis",
+     "fr": "Jarvis est fermé ; ADS l'ouvre pour que son entrée 47321 revienne.",
+     "en": "Jarvis is closed; ADS opens it so its 47321 entry comes back."
+    }
+   }
+  },
+  {
+   "code": "ads.lien_shell",
+   "sujet": "ads",
+   "page": "outils",
+   "nom": {
+    "fr": "Lien shell d'ADS",
+    "en": "ADS shell link"
+   },
+   "genre": "m",
+   "perime_s": 300,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Le lien shell est établi et le journal du téléphone est lu.",
+     "en": "The shell link is up and the phone log is read."
+    },
+    "connexion": {
+     "couleur": "jaune",
+     "commande": "lien_reconnexion",
+     "fr": "Le lien shell est en cours de connexion.",
+     "en": "The shell link is connecting."
+    },
+    "appairage": {
+     "couleur": "orange",
+     "commande": "notifier_personne",
+     "fr": "Le lien shell demande un appairage : la collecte du journal est arrêtée.",
+     "en": "The shell link needs pairing: log collection is stopped."
+    },
+    "tombe": {
+     "couleur": "orange",
+     "commande": "lien_reconnexion",
+     "fr": "Le lien shell est tombé : la collecte du journal est arrêtée.",
+     "en": "The shell link is down: log collection is stopped."
+    },
+    "arrete": {
+     "couleur": "orange",
+     "commande": "collecte_reessai",
+     "fr": "Le service shell d'ADS ne tourne pas.",
+     "en": "The ADS shell service is not running."
+    },
+    "erreur": {
+     "couleur": "orange",
+     "commande": "reveil_ia",
+     "fr": "Le service shell d'ADS refuse sa configuration ou sa clé.",
+     "en": "The ADS shell service refuses its configuration or key."
+    }
+   }
+  },
+  {
+   "code": "ads.debogage",
+   "sujet": "ads",
+   "page": "outils",
+   "nom": {
+    "fr": "Débogage sans fil",
+    "en": "Wireless debugging"
+   },
+   "genre": "m",
+   "perime_s": 0,
+   "retour_vert_s": 3600,
+   "evenement": true,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Le débogage sans fil est disponible pour le lien.",
+     "en": "Wireless debugging is available for the link."
+    },
+    "refuse": {
+     "couleur": "orange",
+     "commande": "notifier_personne",
+     "fr": "ADS ne peut pas rallumer le débogage sans fil : le lien ne reviendra pas seul.",
+     "en": "ADS cannot turn wireless debugging back on: the link will not come back alone."
+    }
+   }
+  },
+  {
+   "code": "ads.collecte",
+   "sujet": "ads",
+   "page": "outils",
+   "nom": {
+    "fr": "Démarrage de la collecte",
+    "en": "Collection start"
+   },
+   "genre": "m",
+   "perime_s": 0,
+   "retour_vert_s": 3600,
+   "evenement": true,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Android a accepté le démarrage de la collecte.",
+     "en": "Android accepted the collection start."
+    },
+    "refusee": {
+     "couleur": "orange",
+     "commande": "collecte_reessai",
+     "fr": "Android a refusé le démarrage de la collecte ; nouvel essai programmé.",
+     "en": "Android refused the collection start; a new try is scheduled."
+    }
+   }
+  },
+  {
+   "code": "ads.auto_surveillance",
+   "sujet": "ads",
+   "page": "outils",
+   "nom": {
+    "fr": "Auto-surveillance d'ADS",
+    "en": "ADS self-watch"
+   },
+   "genre": "f",
+   "perime_s": 0,
+   "retour_vert_s": 3600,
+   "evenement": true,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "La veille qui relance ADS est en place.",
+     "en": "The watch that restarts ADS is in place."
+    },
+    "erreur": {
+     "couleur": "orange",
+     "commande": "veille_pose",
+     "fr": "La veille qui relance ADS n'a pas pu être posée.",
+     "en": "The watch that restarts ADS could not be set."
+    },
+    "empreinte": {
+     "couleur": "orange",
+     "commande": "reveil_ia",
+     "fr": "Le script de veille ne correspond pas à son empreinte : refusé.",
+     "en": "The watch script does not match its fingerprint: refused."
+    }
+   }
+  },
+  {
+   "code": "ads.releves",
+   "sujet": "ads",
+   "page": "outils",
+   "nom": {
+    "fr": "Relevés du téléphone",
+    "en": "Phone snapshots"
+   },
+   "genre": "mp",
+   "perime_s": 7200,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Les derniers relevés de l'état du téléphone ont réussi.",
+     "en": "The last phone state snapshots succeeded."
+    },
+    "echec": {
+     "couleur": "jaune",
+     "commande": "tour_suivant",
+     "fr": "{n} relevés ont échoué au dernier tour ; le suivant est dans une heure.",
+     "en": "{n} snapshots failed in the last round; the next is in one hour."
+    }
+   }
+  },
+  {
+   "code": "ads.bip",
+   "sujet": "ads",
+   "page": "",
+   "nom": {
+    "fr": "Réveil de claude-termux",
+    "en": "claude-termux wake-up"
+   },
+   "genre": "m",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "ADS lit les notifications de Jarvis et peut biper claude-termux.",
+     "en": "ADS reads Jarvis notifications and can beep claude-termux."
+    },
+    "ecoute_coupee": {
+     "couleur": "orange",
+     "commande": "notifier_personne",
+     "fr": "ADS n'a pas l'accès aux notifications : claude-termux n'est plus réveillé.",
+     "en": "ADS has no notification access: claude-termux is no longer woken."
+    },
+    "refuse": {
+     "couleur": "orange",
+     "commande": "notifier_personne",
+     "fr": "Le bip vers claude-termux est refusé (autorisation ou Termux absents).",
+     "en": "The beep to claude-termux is refused (permission or Termux missing)."
+    }
+   }
+  },
+  {
+   "code": "ads.stockage",
+   "sujet": "ads",
+   "page": "",
+   "nom": {
+    "fr": "Événements gardés",
+    "en": "Stored events"
+   },
+   "genre": "mp",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "{n} événements gardés, sous le seuil d'alerte.",
+     "en": "{n} events stored, below the alert threshold."
+    },
+    "alerte": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "{n} événements gardés (plus de {seuil}) : rien n'est effacé, la place du téléphone est suivie à part.",
+     "en": "{n} events stored (over {seuil}): nothing is erased, phone space is watched separately."
+    },
+    "critique": {
+     "couleur": "jaune",
+     "commande": "aucune",
+     "fr": "{n} événements gardés (plus de {seuil}) : à archiver un jour, rien n'est effacé.",
+     "en": "{n} events stored (over {seuil}): to archive some day, nothing is erased."
+    }
+   }
+  },
+  {
+   "code": "ads.evenements",
+   "sujet": "ads",
+   "page": "",
+   "nom": {
+    "fr": "Événements refusés",
+    "en": "Refused events"
+   },
+   "genre": "mp",
+   "perime_s": 0,
+   "retour_vert_s": 3600,
+   "evenement": true,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Aucun événement refusé.",
+     "en": "No refused event."
+    },
+    "refuse": {
+     "couleur": "rouge",
+     "commande": "reveil_ia",
+     "fr": "Des événements ont été refusés par le journal ({n} depuis le démarrage d'ADS) : ils sont perdus.",
+     "en": "Events were refused by the log ({n} since ADS started): they are lost."
+    }
+   }
+  },
+  {
+   "code": "ads.tampon",
+   "sujet": "ads",
+   "page": "",
+   "nom": {
+    "fr": "File d'attente des événements",
+    "en": "Event queue"
+   },
+   "genre": "f",
+   "perime_s": 0,
+   "retour_vert_s": 3600,
+   "evenement": true,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Chaque événement est écrit tout de suite dans la base du téléphone.",
+     "en": "Every event is written at once to the phone database."
+    },
+    "attente": {
+     "couleur": "jaune",
+     "commande": "notifier_personne",
+     "fr": "La base refuse d'écrire : {n} événements attendent en mémoire, dans l'ordre, rien n'est perdu.",
+     "en": "The database refuses writes: {n} events wait in memory, in order, nothing is lost."
+    },
+    "perdu": {
+     "couleur": "rouge",
+     "commande": "reveil_ia",
+     "fr": "Mémoire d'attente pleine : {n} événements perdus.",
+     "en": "Waiting memory full: {n} events lost."
+    }
+   }
+  },
+  {
+   "code": "ads.espace_releves",
+   "sujet": "ads",
+   "page": "outils",
+   "nom": {
+    "fr": "Place sur le téléphone",
+    "en": "Phone space"
+   },
+   "genre": "f",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "{n} Mo libres sur le téléphone : la place suffit.",
+     "en": "{n} MB free on the phone: space is enough."
+    },
+    "proche": {
+     "couleur": "jaune",
+     "commande": "notifier_personne",
+     "fr": "Plus que {n} Mo libres : rien n'est effacé, il faudra archiver.",
+     "en": "Only {n} MB free: nothing is erased, archiving will be needed."
+    },
+    "limite": {
+     "couleur": "rouge",
+     "commande": "notifier_personne",
+     "fr": "Plus que {n} Mo libres : perte imminente si rien n'est fait.",
+     "en": "Only {n} MB free: loss is imminent if nothing is done."
+    }
+   }
+  },
+  {
+   "code": "aiv.refus",
+   "sujet": "aiv",
+   "page": "",
+   "nom": {
+    "fr": "Refus d'AIV",
+    "en": "AIV refusals"
+   },
+   "genre": "mp",
+   "perime_s": 0,
+   "retour_vert_s": 3600,
+   "evenement": true,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "AIV n'a refusé aucun message d'ADS.",
+     "en": "AIV refused no ADS message."
+    },
+    "recu": {
+     "couleur": "orange",
+     "commande": "reveil_ia",
+     "fr": "AIV a refusé des messages d'ADS ({n} fois).",
+     "en": "AIV refused ADS messages ({n} times)."
+    }
+   }
+  },
+  {
+   "code": "ads.messages_recus",
+   "sujet": "ads",
+   "page": "",
+   "nom": {
+    "fr": "Messages des autres apps",
+    "en": "Messages from other apps"
+   },
+   "genre": "mp",
+   "perime_s": 0,
+   "retour_vert_s": 3600,
+   "evenement": true,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Aucun message des autres apps refusé.",
+     "en": "No message from other apps refused."
+    },
+    "refuse": {
+     "couleur": "jaune",
+     "commande": "reveil_ia",
+     "fr": "ADS a refusé un message d'une autre app ({n} fois) : il est perdu.",
+     "en": "ADS refused a message from another app ({n} times): it is lost."
+    }
+   }
+  },
+  {
+   "code": "ads.ouverture",
+   "sujet": "ads",
+   "page": "",
+   "nom": {
+    "fr": "Ouverture des apps",
+    "en": "Opening apps"
+   },
+   "genre": "f",
+   "perime_s": 0,
+   "retour_vert_s": 3600,
+   "evenement": true,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "La dernière ouverture demandée par ADS a été acceptée par Android.",
+     "en": "The last opening asked by ADS was accepted by Android."
+    },
+    "refusee": {
+     "couleur": "orange",
+     "commande": "notifier_personne",
+     "fr": "Android a refusé qu'ADS ouvre une app (Jarvis ou JaiView) : il faut l'ouvrir à la main.",
+     "en": "Android refused that ADS opens an app (Jarvis or JaiView): it must be opened by hand."
+    }
+   }
+  },
+  {
+   "code": "ads.canal_etat",
+   "sujet": "ads",
+   "page": "",
+   "nom": {
+    "fr": "Récepteur des signaux",
+    "en": "Signal receiver"
+   },
+   "genre": "m",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Le récepteur des signaux des autres apps est en place ({n} reçus).",
+     "en": "The receiver for other apps' signals is in place ({n} received)."
+    },
+    "coupe": {
+     "couleur": "orange",
+     "commande": "reveil_ia",
+     "fr": "Le récepteur des signaux des autres apps est désactivé.",
+     "en": "The receiver for other apps' signals is disabled."
+    }
+   }
+  },
+  {
+   "code": "aiv.accessibilite",
+   "sujet": "aiv",
+   "page": "",
+   "nom": {
+    "fr": "Pastille d'AIV",
+    "en": "AIV badge"
+   },
+   "genre": "f",
+   "perime_s": 900,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Le service d'accessibilité d'AIV (sa pastille) est allumé.",
+     "en": "AIV's accessibility service (its badge) is on."
+    },
+    "coupee": {
+     "couleur": "orange",
+     "commande": "notifier_personne",
+     "fr": "Le service d'accessibilité d'AIV est coupé : la pastille a disparu.",
+     "en": "AIV's accessibility service is off: the badge is gone."
+    }
+   }
+  },
+  {
+   "code": "ads.verrou_maj",
+   "sujet": "ads",
+   "page": "accueil",
+   "nom": {
+    "fr": "Verrou des mises à jour",
+    "en": "Update lock"
+   },
+   "genre": "m",
+   "perime_s": 3600,
+   "retour_vert_s": 0,
+   "evenement": false,
+   "motifs": {
+    "ok": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Nos apps n'ont reçu que des mises à jour permises.",
+     "en": "Our apps only received allowed updates."
+    },
+    "en_pause": {
+     "couleur": "rouge",
+     "commande": "notifier_personne",
+     "fr": "Une de nos apps a reçu une mise à jour qui ne vient pas d'ADS : elle est en pause. Ouvre « Nouvelle app à approuver ».",
+     "en": "One of our apps got an update that did not come from ADS: it is paused. Open “New app to approve”."
+    },
+    "eteint": {
+     "couleur": "vert",
+     "commande": "aucune",
+     "fr": "Verrou des mises à jour éteint (choix d'Erick) : rien n'est mis en pause.",
+     "en": "Update lock is off (owner's choice): nothing is paused."
+    }
+   }
+  }
+ ],
+ "vers_aiv": {
+  "_comment": "Lot 1 (AD8) : ADS envoie à AIV l'état de chaque app (couleur + phrase) à chaque changement, et de nouveau quand AIV signale sa vie (au plus une fois par renvoi_min_secondes). AIV tient un relevé pour valide_secondes ; au-delà il dit « pas mesuré » (jamais un vert supposé).",
+  "valide_secondes": 1800,
+  "renvoi_min_secondes": 30
+ },
+ "recus": {
+  "aiv": {
+   "aiv.tunnel_absent": {
+    "couleur": "orange",
+    "fr": "Tunnel absent",
+    "en": "Tunnel missing"
+   },
+   "aiv.tunnel_tombe": {
+    "couleur": "rouge",
+    "fr": "Tunnel perdu",
+    "en": "Tunnel lost"
+   },
+   "aiv.tunnel_revoque": {
+    "couleur": "orange",
+    "fr": "Tunnel pris par un autre VPN",
+    "en": "Tunnel taken by another VPN"
+   },
+   "aiv.tunnel_refuse": {
+    "couleur": "orange",
+    "fr": "Tunnel refusé au démarrage",
+    "en": "Tunnel refused at start"
+   },
+   "aiv.socket_non_protege": {
+    "couleur": "orange",
+    "fr": "Envoi hors de la protection du tunnel",
+    "en": "Sending outside tunnel protection"
+   },
+   "aiv.flux_pertes": {
+    "couleur": "rouge",
+    "fr": "Flux réseau perdus",
+    "en": "Network flows lost"
+   },
+   "aiv.portee_test": {
+    "couleur": "jaune",
+    "fr": "Capture limitée au test",
+    "en": "Capture limited to test"
+   },
+   "aiv.muette": {
+    "couleur": "orange",
+    "fr": "Collecte arrêtée",
+    "en": "Collection stopped"
+   },
+   "aiv.premier_plan_refuse": {
+    "couleur": "orange",
+    "fr": "Service refusé au premier plan",
+    "en": "Foreground service refused"
+   },
+   "aiv.premier_plan_expire": {
+    "couleur": "jaune",
+    "fr": "Service coupé après 6 h",
+    "en": "Service cut after 6 h"
+   },
+   "aiv.collecte_retardee": {
+    "couleur": "jaune",
+    "fr": "Collecte en retard",
+    "en": "Collection delayed"
+   },
+   "aiv.anomalie_tour": {
+    "couleur": "jaune",
+    "fr": "Erreur dans un tour",
+    "en": "Error in a round"
+   },
+   "aiv.envoi_bloque": {
+    "couleur": "orange",
+    "fr": "Envoi bloqué",
+    "en": "Sending blocked"
+   },
+   "aiv.envoi_refuse": {
+    "couleur": "orange",
+    "fr": "Relais qui refuse le téléphone",
+    "en": "Relay refuses the phone"
+   },
+   "aiv.identite_absente": {
+    "couleur": "orange",
+    "fr": "Identité pour le relais absente",
+    "en": "Relay identity missing"
+   },
+   "aiv.envoi_coupe": {
+    "couleur": "jaune",
+    "fr": "Envoi coupé par la personne",
+    "en": "Sending turned off by the person"
+   },
+   "aiv.accuse_different": {
+    "couleur": "orange",
+    "fr": "Reçu qui ne correspond pas",
+    "en": "Receipt does not match"
+   },
+   "aiv.envoi_echec": {
+    "couleur": "orange",
+    "fr": "Envois en échec",
+    "en": "Sending failures"
+   },
+   "aiv.envoi_jamais": {
+    "couleur": "jaune",
+    "fr": "Rien encore envoyé",
+    "en": "Nothing sent yet"
+   },
+   "aiv.file_debordement": {
+    "couleur": "orange",
+    "fr": "File d'envoi qui déborde",
+    "en": "Sending queue overflowing"
+   },
+   "aiv.file_saturee": {
+    "couleur": "rouge",
+    "fr": "File d'envoi saturée",
+    "en": "Sending queue full"
+   },
+   "aiv.file_jetes": {
+    "couleur": "orange",
+    "fr": "Événements sortis de la file",
+    "en": "Events taken out of the queue"
+   },
+   "aiv.chargement": {
+    "couleur": "jaune",
+    "fr": "File en chargement",
+    "en": "Queue loading"
+   },
+   "aiv.chargement_erreur": {
+    "couleur": "orange",
+    "fr": "File non rechargée",
+    "en": "Queue not reloaded"
+   },
+   "aiv.garde_echec": {
+    "couleur": "orange",
+    "fr": "Réserve en échec",
+    "en": "Reserve failing"
+   },
+   "aiv.quarantaine": {
+    "couleur": "rouge",
+    "fr": "Lignes du journal abîmées",
+    "en": "Damaged log lines"
+   },
+   "aiv.ecriture_refusee": {
+    "couleur": "rouge",
+    "fr": "Écritures refusées",
+    "en": "Writes refused"
+   },
+   "aiv.sceau_absent": {
+    "couleur": "orange",
+    "fr": "Journal non scellé",
+    "en": "Log not sealed"
+   },
+   "aiv.cle_logicielle": {
+    "couleur": "jaune",
+    "fr": "Clé hors de la puce",
+    "en": "Key outside the chip"
+   },
+   "aiv.cles_non_posees": {
+    "couleur": "orange",
+    "fr": "Clés d'identité non posées",
+    "en": "Identity keys not set"
+   },
+   "aiv.espace_faible": {
+    "couleur": "jaune",
+    "fr": "Place qui baisse",
+    "en": "Space getting low"
+   },
+   "aiv.espace_critique": {
+    "couleur": "rouge",
+    "fr": "Place critique",
+    "en": "Critical space"
+   },
+   "aiv.ads_pas_vu": {
+    "couleur": "jaune",
+    "fr": "ADS pas encore vu",
+    "en": "ADS not seen yet"
+   },
+   "aiv.ads_absent": {
+    "couleur": "orange",
+    "fr": "ADS absent",
+    "en": "ADS missing"
+   },
+   "aiv.accuse_non_emis": {
+    "couleur": "orange",
+    "fr": "Accusé de vie non envoyé",
+    "en": "Alive signal not sent"
+   },
+   "aiv.refus": {
+    "couleur": "orange",
+    "fr": "Messages d'ADS refusés",
+    "en": "ADS messages refused"
+   },
+   "aiv.appops": {
+    "couleur": "orange",
+    "fr": "Relevé AppOps arrêté",
+    "en": "AppOps reading stopped"
+   },
+   "aiv.appops_pertes": {
+    "couleur": "rouge",
+    "fr": "Relevés AppOps perdus",
+    "en": "AppOps readings lost"
+   },
+   "aiv.alerte_non_vue": {
+    "couleur": "jaune",
+    "fr": "Alerte non vue",
+    "en": "Unseen alert"
+   },
+   "aiv.moteur_arrete": {
+    "couleur": "orange",
+    "fr": "Corrélation arrêtée",
+    "en": "Correlation stopped"
+   },
+   "aiv.regle_inconnue": {
+    "couleur": "jaune",
+    "fr": "Règle inconnue",
+    "en": "Unknown rule"
+   },
+   "aiv.regles_invalides": {
+    "couleur": "orange",
+    "fr": "Règles des niveaux invalides",
+    "en": "Invalid level rules"
+   },
+   "aiv.inventaire_ancien": {
+    "couleur": "jaune",
+    "fr": "Inventaire ancien",
+    "en": "Old inventory"
+   },
+   "aiv.webview": {
+    "couleur": "jaune",
+    "fr": "WebView non vérifiée",
+    "en": "WebView not checked"
+   },
+   "aiv.accessibilite_coupee": {
+    "couleur": "orange",
+    "fr": "Pastille d'accessibilité coupée",
+    "en": "Accessibility badge off"
+   },
+   "aiv.texte_pastille": {
+    "couleur": "jaune",
+    "fr": "Texte de la pastille faux",
+    "en": "Badge text wrong"
+   },
+   "aiv.horloge_derive": {
+    "couleur": "jaune",
+    "fr": "Heure murale qui dérive",
+    "en": "Wall time drifting"
+   },
+   "aiv.horloge_absente": {
+    "couleur": "orange",
+    "fr": "Horloge indisponible",
+    "en": "Clock unavailable"
+   },
+   "aiv.pas_repartie": {
+    "couleur": "orange",
+    "fr": "AIV pas repartie après redémarrage",
+    "en": "AIV not back after reboot"
+   },
+   "aiv.config_refusee": {
+    "couleur": "orange",
+    "fr": "Configuration refusée",
+    "en": "Configuration refused"
+   },
+   "aiv.logcat_chez_ads": {
+    "couleur": "jaune",
+    "fr": "Journaux tenus par ADS",
+    "en": "Logs held by ADS"
+   },
+   "aiv.journal_affichage": {
+    "couleur": "jaune",
+    "fr": "Lignes du journal non affichables",
+    "en": "Log lines not displayable"
+   },
+   "aiv.flux_ecran": {
+    "couleur": "jaune",
+    "fr": "Écran des flux incomplet",
+    "en": "Flow screen incomplete"
+   },
+   "aiv.famille_absente": {
+    "couleur": "orange",
+    "fr": "App de la famille absente",
+    "en": "Family app missing"
+   },
+   "aiv.alerte_incomplete": {
+    "couleur": "jaune",
+    "fr": "Alerte moins précise",
+    "en": "Less precise alert"
+   },
+   "aiv.compteurs": {
+    "couleur": "jaune",
+    "fr": "Compteurs à balayer",
+    "en": "Counters to review"
+   },
+   "aiv.alertes_bornees": {
+    "couleur": "jaune",
+    "fr": "Alertes anciennes oubliées",
+    "en": "Old alerts forgotten"
+   },
+   "aiv.boot_id_different": {
+    "couleur": "jaune",
+    "fr": "Démarrage différent d'ADS",
+    "en": "Boot differs from ADS"
+   }
+  },
+  "jarvis": {
+   "jarvis.lien_non_mesure": {
+    "couleur": "jaune",
+    "fr": "Lien non mesuré",
+    "en": "Link not measured"
+   },
+   "jarvis.hors_ligne": {
+    "couleur": "orange",
+    "fr": "Plus d'ordres ni de réponses",
+    "en": "No more orders or answers"
+   },
+   "jarvis.porte_fermee": {
+    "couleur": "orange",
+    "fr": "Porte fermée",
+    "en": "Gate closed"
+   },
+   "jarvis.porte_erreur": {
+    "couleur": "orange",
+    "fr": "Porte en erreur",
+    "en": "Gate error"
+   },
+   "jarvis.journal_altere": {
+    "couleur": "rouge",
+    "fr": "Journal de la porte abîmé",
+    "en": "Gate log damaged"
+   },
+   "jarvis.ecriture_impossible": {
+    "couleur": "rouge",
+    "fr": "Écriture impossible",
+    "en": "Writing impossible"
+   },
+   "jarvis.lecture_trop_grande": {
+    "couleur": "orange",
+    "fr": "Réponse trop grande",
+    "en": "Answer too large"
+   },
+   "jarvis.signature_trop_longue": {
+    "couleur": "orange",
+    "fr": "Message trop long pour la signature",
+    "en": "Message too long to sign"
+   },
+   "jarvis.heure": {
+    "couleur": "jaune",
+    "fr": "Heure hors fenêtre",
+    "en": "Time out of window"
+   },
+   "jarvis.entree_ecoute": {
+    "couleur": "orange",
+    "fr": "Port 47321 déjà pris",
+    "en": "Port 47321 already taken"
+   },
+   "jarvis.entree_reprise": {
+    "couleur": "orange",
+    "fr": "Entrée locale refusée par Android",
+    "en": "Local entry refused by Android"
+   },
+   "jarvis.entree_refus": {
+    "couleur": "jaune",
+    "fr": "Requête refusée par l'entrée",
+    "en": "Request refused by the entry"
+   },
+   "jarvis.reponse_evincee": {
+    "couleur": "jaune",
+    "fr": "Réponse gardée perdue",
+    "en": "Kept answer lost"
+   },
+   "jarvis.sans_source": {
+    "couleur": "orange",
+    "fr": "Conversation sans source",
+    "en": "Conversation without source"
+   },
+   "jarvis.source_muette": {
+    "couleur": "orange",
+    "fr": "Source externe muette",
+    "en": "External source silent"
+   },
+   "jarvis.modele_refus": {
+    "couleur": "orange",
+    "fr": "Le modèle ne répond plus",
+    "en": "The model no longer answers"
+   },
+   "jarvis.cle_modele": {
+    "couleur": "orange",
+    "fr": "Clé du modèle absente",
+    "en": "Model key missing"
+   },
+   "jarvis.signature_fausse": {
+    "couleur": "orange",
+    "fr": "Message non signé écarté",
+    "en": "Unsigned message dropped"
+   },
+   "jarvis.session": {
+    "couleur": "jaune",
+    "fr": "Session absente ou refusée",
+    "en": "Session missing or refused"
+   },
+   "jarvis.message_non_garde": {
+    "couleur": "rouge",
+    "fr": "Long message non gardé",
+    "en": "Long message not kept"
+   },
+   "jarvis.depot_illisible": {
+    "couleur": "rouge",
+    "fr": "Dépôt illisible",
+    "en": "Store unreadable"
+   },
+   "jarvis.veille_arretee": {
+    "couleur": "orange",
+    "fr": "Veille des projets arrêtée",
+    "en": "Project watch stopped"
+   },
+   "jarvis.veille_tache": {
+    "couleur": "orange",
+    "fr": "Veille arrêtée app fermée",
+    "en": "Watch stopped when app closed"
+   },
+   "jarvis.projet_non_signe": {
+    "couleur": "orange",
+    "fr": "Message de projet non signé",
+    "en": "Unsigned project message"
+   },
+   "jarvis.projet_refus": {
+    "couleur": "jaune",
+    "fr": "Écriture de projet refusée",
+    "en": "Project write refused"
+   },
+   "jarvis.suivi": {
+    "couleur": "orange",
+    "fr": "claude-termux pas prévenu",
+    "en": "claude-termux not told"
+   },
+   "jarvis.notif_refusee": {
+    "couleur": "orange",
+    "fr": "Notifications refusées",
+    "en": "Notifications refused"
+   },
+   "jarvis.canal_coupe": {
+    "couleur": "orange",
+    "fr": "Canal de notification coupé",
+    "en": "Notification channel off"
+   },
+   "jarvis.micro_retire": {
+    "couleur": "jaune",
+    "fr": "Micro retiré",
+    "en": "Microphone removed"
+   },
+   "jarvis.micro_service": {
+    "couleur": "jaune",
+    "fr": "Micro retiré au service vocal",
+    "en": "Microphone removed from voice service"
+   },
+   "jarvis.dictee": {
+    "couleur": "jaune",
+    "fr": "Dictée indisponible",
+    "en": "Dictation unavailable"
+   },
+   "jarvis.connecteur_non_prouve": {
+    "couleur": "jaune",
+    "fr": "Connecteur non prouvé",
+    "en": "Connector not proven"
+   },
+   "jarvis.revocation_echouee": {
+    "couleur": "orange",
+    "fr": "Révocation non déposée",
+    "en": "Revocation not filed"
+   },
+   "jarvis.connecteur_injoignable": {
+    "couleur": "orange",
+    "fr": "Connecteur injoignable",
+    "en": "Connector unreachable"
+   },
+   "jarvis.mcp_sans_adresse": {
+    "couleur": "jaune",
+    "fr": "Serveurs MCP sans adresse",
+    "en": "MCP servers without address"
+   },
+   "jarvis.terminal_coupe": {
+    "couleur": "rouge",
+    "fr": "Terminal coupé",
+    "en": "Terminal cut"
+   },
+   "jarvis.journal_taille": {
+    "couleur": "jaune",
+    "fr": "Journal sans borne",
+    "en": "Unbounded log"
+   },
+   "jarvis.langue_test": {
+    "couleur": "jaune",
+    "fr": "Test de langue refusé",
+    "en": "Language test refused"
+   }
+  },
+  "nav": {
+   "nav.adresse_illisible": {
+    "couleur": "jaune",
+    "fr": "Adresse illisible",
+    "en": "Unreadable address"
+   },
+   "nav.page_injoignable": {
+    "couleur": "jaune",
+    "fr": "Page injoignable",
+    "en": "Page unreachable"
+   },
+   "nav.page_trop_grosse": {
+    "couleur": "jaune",
+    "fr": "Page trop grosse",
+    "en": "Page too large"
+   },
+   "nav.redirection_refusee": {
+    "couleur": "jaune",
+    "fr": "Redirections refusées",
+    "en": "Redirects refused"
+   },
+   "nav.http_erreur": {
+    "couleur": "jaune",
+    "fr": "Erreur du site",
+    "en": "Site error"
+   },
+   "nav.pas_html": {
+    "couleur": "jaune",
+    "fr": "Pas une page web",
+    "en": "Not a web page"
+   },
+   "nav.design_borne": {
+    "couleur": "jaune",
+    "fr": "Design en partie copié",
+    "en": "Design partly copied"
+   },
+   "nav.catalogue_vide": {
+    "couleur": "orange",
+    "fr": "Catalogue des traqueurs illisible",
+    "en": "Tracker catalog unreadable"
+   },
+   "nav.page_douteuse": {
+    "couleur": "jaune",
+    "fr": "Page douteuse",
+    "en": "Suspicious page"
+   },
+   "nav.page_coupee": {
+    "couleur": "jaune",
+    "fr": "Page hostile coupée",
+    "en": "Hostile page cut"
+   },
+   "nav.sans_coupure": {
+    "couleur": "jaune",
+    "fr": "Coupure impossible hors Lecture",
+    "en": "Cut impossible outside Reading"
+   },
+   "nav.formulaire": {
+    "couleur": "jaune",
+    "fr": "Formulaire bloqué",
+    "en": "Form blocked"
+   },
+   "nav.laisse_absente": {
+    "couleur": "orange",
+    "fr": "Laisse absente",
+    "en": "Leash missing"
+   },
+   "nav.laisse_sourde": {
+    "couleur": "orange",
+    "fr": "Laisse sourde",
+    "en": "Leash deaf"
+   },
+   "nav.vus_plein": {
+    "couleur": "jaune",
+    "fr": "Requêtes non comptées",
+    "en": "Requests not counted"
+   },
+   "nav.moteur_tombe": {
+    "couleur": "orange",
+    "fr": "Moteur tombé",
+    "en": "Engine crashed"
+   },
+   "nav.moteur_absent": {
+    "couleur": "orange",
+    "fr": "Moteur absent",
+    "en": "Engine missing"
+   },
+   "nav.purge_echec": {
+    "couleur": "orange",
+    "fr": "Purge en échec",
+    "en": "Purge failed"
+   },
+   "nav.coffre_illisible": {
+    "couleur": "rouge",
+    "fr": "Coffre illisible",
+    "en": "Vault unreadable"
+   },
+   "nav.coffre_ecriture": {
+    "couleur": "orange",
+    "fr": "Écriture du coffre impossible",
+    "en": "Vault write impossible"
+   },
+   "nav.historique_efface": {
+    "couleur": "rouge",
+    "fr": "Historique effacé",
+    "en": "History erased"
+   },
+   "nav.empreinte_echec": {
+    "couleur": "jaune",
+    "fr": "Empreinte en échec",
+    "en": "Fingerprint failed"
+   },
+   "nav.coffre_sdk": {
+    "couleur": "jaune",
+    "fr": "Android trop ancien pour le coffre",
+    "en": "Android too old for the vault"
+   },
+   "nav.table_sites": {
+    "couleur": "rouge",
+    "fr": "Table des sites illisible",
+    "en": "Site table unreadable"
+   },
+   "nav.cle_site": {
+    "couleur": "orange",
+    "fr": "Clé des sites absente",
+    "en": "Site key missing"
+   },
+   "nav.journal_coupe": {
+    "couleur": "rouge",
+    "fr": "Journal coupé",
+    "en": "Log cut"
+   },
+   "nav.journal_ecriture": {
+    "couleur": "rouge",
+    "fr": "Écriture du journal impossible",
+    "en": "Log write impossible"
+   },
+   "nav.boot_id": {
+    "couleur": "jaune",
+    "fr": "Démarrage illisible",
+    "en": "Boot unreadable"
+   },
+   "nav.texte_cloud": {
+    "couleur": "jaune",
+    "fr": "Texte « cloud » faux",
+    "en": "Wrong \"cloud\" text"
+   },
+   "nav.ads_non_prouve": {
+    "couleur": "jaune",
+    "fr": "Protection d'ADS non prouvée",
+    "en": "ADS protection not proven"
+   },
+   "nav.ads_absent": {
+    "couleur": "orange",
+    "fr": "ADS n'est plus propriétaire",
+    "en": "ADS no longer owner"
+   },
+   "nav.ferme": {
+    "couleur": "jaune",
+    "fr": "Navigateur fermé vu tombé",
+    "en": "Closed browser seen as down"
+   },
+   "nav.paquet_faux": {
+    "couleur": "jaune",
+    "fr": "Mauvais paquet",
+    "en": "Wrong package"
+   },
+   "nav.icone": {
+    "couleur": "jaune",
+    "fr": "Icône présente",
+    "en": "Icon present"
+   },
+   "nav.hors_tunnel": {
+    "couleur": "jaune",
+    "fr": "Trafic hors du tunnel d'AIV",
+    "en": "Traffic outside the AIV tunnel"
+   },
+   "nav.notif_sans_usage": {
+    "couleur": "jaune",
+    "fr": "Notifications sans usage",
+    "en": "Notifications without use"
+   },
+   "nav.source_coupee": {
+    "couleur": "jaune",
+    "fr": "Source brute coupée",
+    "en": "Raw source cut"
+   },
+   "nav.login_refuse": {
+    "couleur": "jaune",
+    "fr": "Connexion refusée",
+    "en": "Login refused"
+   },
+   "nav.mdp_aucun": {
+    "couleur": "jaune",
+    "fr": "Aucun mot de passe",
+    "en": "No password"
+   },
+   "nav.mdp_invalide": {
+    "couleur": "jaune",
+    "fr": "Mot de passe refusé",
+    "en": "Password refused"
+   },
+   "nav.connexion_lecture": {
+    "couleur": "jaune",
+    "fr": "Page de connexion en Lecture",
+    "en": "Login page in Reading"
+   },
+   "nav.famille_absente": {
+    "couleur": "orange",
+    "fr": "App de la famille absente",
+    "en": "Family app missing"
+   }
+  },
+  "terminal": {
+   "terminal.debian_echec": {
+    "couleur": "orange",
+    "fr": "Debian n'a pas pu démarrer dans le Terminal.",
+    "en": "Debian could not start in the Terminal."
+   },
+   "terminal.claude_arrete": {
+    "couleur": "orange",
+    "fr": "Claude Code ne tourne pas dans le Terminal.",
+    "en": "Claude Code is not running in the Terminal."
+   },
+   "terminal.reveil_coupe": {
+    "couleur": "jaune",
+    "fr": "Le réveil des projets n'est pas branché dans le Terminal.",
+    "en": "Project wake-up is not connected in the Terminal."
+   }
+  }
+ }
+}

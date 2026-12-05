@@ -1,0 +1,320 @@
+{
+  "_comment": "ADS — processus shell (schéma aiv-ads/shell/2). Règle VALEUR_ID : le code ne contient que des NOMS, les VALEURS sont ici. Aucun secret. F1 (19 nov.) : le compagnon AIV surveille com.jaivu.aiv (la NOUVELLE AIV). F7b (19 nov.) : le Navigateur (com.jaivu.navigateur) est surveillé. F8 (19 nov.) : le script d'auto-surveillance vit dans l'espace PRIVÉ de l'app (filesDir), jamais dans /data/local/tmp qui est modifiable par tout shell.",
+  "schema": "aiv-ads/shell/2",
+  "device_name": "ADS",
+  "discovery_timeout_ms": 8000,
+  "pairing_discovery_timeout_ms": 20000,
+  "watch_period_seconds": 10,
+  "retry_seconds": [
+    5,
+    15,
+    30,
+    60,
+    120,
+    300
+  ],
+  "wireless_debugging_setting": "adb_wifi_enabled",
+  "logcat_command": "logcat -v threadtime,year,usec,zone,uid -b main,system,crash,events",
+  "logcat_resume_option": "-T",
+  "logcat_first_option": "-T 1",
+  "logcat_segment_seconds": 600,
+  "dumpsys_period_seconds": 3600,
+  "dumpsys_commands": {
+    "activity-processes": "dumpsys activity processes",
+    "connectivity": "dumpsys connectivity",
+    "netstats": "dumpsys netstats",
+    "device_policy": "dumpsys device_policy",
+    "deviceidle": "dumpsys deviceidle",
+    "alarm": "dumpsys alarm",
+    "power": "dumpsys power",
+    "batterystats": "dumpsys batterystats --charged",
+    "diskstats": "dumpsys diskstats"
+  },
+  "descriptions": {
+    "reglage.processus_enfants": {
+      "fr": "Lit ou coupe la limite d'Android qui tue les processus lancés par une autre app (le relais dans Termux)",
+      "en": "Reads or turns off Android's limit that kills processes started by another app (the relay in Termux)"
+    },
+    "logcat": {
+      "fr": "Lit le journal du téléphone en continu et l'enregistre dans un fichier",
+      "en": "Reads the phone log continuously and saves it to a file"
+    },
+    "dumpsys.activity-processes": {
+      "fr": "Liste les apps et les processus qui tournent",
+      "en": "Lists the running apps and processes"
+    },
+    "dumpsys.connectivity": {
+      "fr": "Relève l'état des réseaux (Wi-Fi, cellulaire, VPN)",
+      "en": "Records the state of the networks (Wi-Fi, cellular, VPN)"
+    },
+    "dumpsys.netstats": {
+      "fr": "Relève les volumes de données échangés par chaque app",
+      "en": "Records the data volumes exchanged by each app"
+    },
+    "dumpsys.device_policy": {
+      "fr": "Relève qui gère le téléphone et avec quelles règles",
+      "en": "Records who manages the phone and with which rules"
+    },
+    "dumpsys.deviceidle": {
+      "fr": "Relève l'état de mise en veille et les apps qui y échappent",
+      "en": "Records the idle state and the apps exempt from it"
+    },
+    "dumpsys.alarm": {
+      "fr": "Relève les réveils programmés par les apps",
+      "en": "Records the alarms scheduled by apps"
+    },
+    "dumpsys.power": {
+      "fr": "Relève l'état de l'alimentation et ce qui garde le téléphone éveillé",
+      "en": "Records the power state and what keeps the phone awake"
+    },
+    "dumpsys.batterystats": {
+      "fr": "Relève l'usage de la batterie depuis la dernière charge",
+      "en": "Records battery use since the last charge"
+    },
+    "dumpsys.diskstats": {
+      "fr": "Relève la place prise sur le stockage",
+      "en": "Records the storage space used"
+    },
+    "companion_check.shizuku": {
+      "fr": "Vérifie que le serveur Shizuku tourne",
+      "en": "Checks that the Shizuku server is running"
+    },
+    "companion_check.navigateur": {
+      "fr": "Vérifie que le navigateur JaiView tourne",
+      "en": "Checks that the JaiView browser is running"
+    },
+    "companion_check.jarvis": {
+      "fr": "Vérifie que l'app Jarvis tourne (absente : ADS l'ouvre par son lanceur, avec recul)",
+      "en": "Checks that the Jarvis app is running (missing: ADS opens it by its launcher, with backoff)"
+    },
+    "maintien.processus": {
+      "fr": "Liste les processus pour constater Termux, Debian, Claude Code et le connecteur (lecture seule)",
+      "en": "Lists processes to observe Termux, Debian, Claude Code and the connector (read only)"
+    },
+    "maintien.ports": {
+      "fr": "Relève les ports en écoute : connecteur claude.ai, entrée locale de Jarvis, relais d'AIV (lecture seule)",
+      "en": "Records listening ports: claude.ai connector, Jarvis local entry, AIV relay (read only)"
+    },
+    "companion_check.aiv": {
+      "fr": "Vérifie qu'AIV tourne",
+      "en": "Checks that AIV is running"
+    },
+    "companion_start.shizuku": {
+      "fr": "Relance le serveur Shizuku parce qu'il ne tournait plus",
+      "en": "Restarts the Shizuku server because it had stopped"
+    },
+    "self_watch_write": {
+      "fr": "Écrit le script de surveillance qui relance ADS s'il s'arrête",
+      "en": "Writes the watch script that restarts ADS if it stops"
+    },
+    "self_watch_launch": {
+      "fr": "Lance le script de surveillance s'il ne tourne pas déjà",
+      "en": "Starts the watch script if it is not already running"
+    },
+    "trou.connexions": {
+      "fr": "Pendant que le VPN d'AIV est coupé : relève les connexions ouvertes (adresse et port, par app)",
+      "en": "While AIV's VPN is off: records open connections (address and port, per app)"
+    },
+    "langue_test": {
+      "fr": "Change la langue d'Android (bouton langue de test de JARVIS)",
+      "en": "Changes Android's language (JARVIS test language button)"
+    },
+    "langue_test.lire": {
+      "fr": "Relève la liste des langues d'Android, avant et après le changement",
+      "en": "Records Android's language list, before and after the change"
+    },
+    "langue_test.verifier": {
+      "fr": "Vérifie la langue principale d'Android après le changement",
+      "en": "Checks Android's main language after the change"
+    },
+    "appops": {
+      "fr": "Relève qui a utilisé la caméra, le micro, la position, les contacts… (AppOps, lecture seule)",
+      "en": "Records who used the camera, microphone, location, contacts… (AppOps, read only)"
+    },
+    "auto_droits": {
+      "fr": "Accorde à ADS une permission de développement qu'il demande (WRITE_SECURE_SETTINGS)",
+      "en": "Grants ADS a development permission it requests (WRITE_SECURE_SETTINGS)"
+    },
+    "gardien.comptes": {
+      "fr": "Compter les comptes du téléphone par type (jamais les noms) : Android refuse un gardien s'il en reste.",
+      "en": "Count the phone's accounts by type (never names): Android refuses a guardian while any remain."
+    },
+    "gardien.utilisateurs": {
+      "fr": "Compter les utilisateurs et profils (dossier sécurisé) : Android refuse un gardien s'il y en a plus d'un.",
+      "en": "Count users and profiles (secure folder): Android refuses a guardian if there is more than one."
+    },
+    "gardien.proprietaires": {
+      "fr": "Lire si un gardien est déjà posé, et lequel.",
+      "en": "Read whether a guardian is already set, and which one."
+    },
+    "gardien.poser": {
+      "fr": "Poser ADS comme gardien du téléphone (Device Owner), sans remise à zéro.",
+      "en": "Set ADS as the phone's guardian (Device Owner), without a reset."
+    },
+    "gardien.retirer_secours": {
+      "fr": "Secours, série d'essai seulement : retirer ADS comme gardien par commande.",
+      "en": "Fallback, test series only: remove ADS as guardian by command."
+    }
+  },
+  "command_timeout_seconds": 120,
+  "end_marker": "@@ADS_FIN@@",
+  "companion_enabled": true,
+  "companion_check_seconds": 10,
+  "companion_sur_signal": true,
+  "reglages_systeme": [
+    {
+      "nom": "processus_enfants",
+      "_comment": "3 déc. 2026 (demande d'Erick) : Android 12+ tue les processus enfants des apps (« Trimming phantom processes ») ; à 12:15Z il a tué le proot de Termux qui héberge le relais, et AIV ne pouvait plus envoyer. ADS désactive cette limite (option développeur « Désactiver les restrictions de processus enfants »). Retour : retirer cette entrée et poser true.",
+      "lire": "settings get global settings_enable_monitor_phantom_procs",
+      "poser": "settings put global settings_enable_monitor_phantom_procs false",
+      "attendu": "false"
+    }
+  ],
+  "companion_signal": "am_proc_(died: \\[\\d+,\\d+,|start: \\[\\d+,\\d+,\\d+,)(com\\.jarvis\\.aiv|com\\.jarvis\\.jaiview|com\\.jarvis\\.nav\\.jaiview),",
+  "storage_cap_mb": 5000,
+  "journal_max_lines": 5000,
+  "terminal_max_lines": 200,
+  "storage_dir": "shell",
+  "adb_service_prefix": "exec:",
+  "adb_key_alias": "ads_shell_adb_wrap",
+  "adb_certificate_days": 3650,
+  "companions": [
+    {
+      "name": "shizuku",
+      "check_command": "pidof shizuku_server",
+      "start_command": "P=$(pm path moe.shizuku.privileged.api | head -n 1); P=${P#package:}; ${P%base.apk}lib/arm64/libshizuku.so"
+    },
+    {
+      "name": "aiv",
+      "check_command": "pidof com.jarvis.aiv",
+      "start_command": ""
+    },
+    {
+      "name": "navigateur",
+      "check_command": "pidof com.jarvis.nav.jaiview",
+      "start_command": ""
+    },
+    {
+      "name": "jarvis",
+      "check_command": "pidof com.jarvis.jaiview",
+      "start_command": ""
+    }
+  ],
+  "restart_job_minutes": 15,
+  "restart_job_id": 4202,
+  "self_watch": {
+    "enabled": true,
+    "period_seconds": 10,
+    "stale_seconds": 30,
+    "package": "com.jarvis.ads",
+    "start_command": "am start-foreground-service -n com.jarvis.ads/com.jaivu.ads.shell.ShellService",
+    "heartbeat_file": "heartbeat",
+    "off_file": "watch-off",
+    "storage_path": "/sdcard/Android/data/com.jarvis.ads/files",
+    "script_path": "/data/local/tmp/ads-jarvis-self-watch.sh",
+    "launch_wait_seconds": 2,
+    "script_sha256": "8b46ae45b0723629b3628e8dba09684b84b57154bc941e8adecec60b200eac7c"
+  },
+  "trou": {
+    "_comment": "22 nov. 2026 : VPN d'AIV coupé → ADS comble le trou. Motifs corrigés sur une vraie coupure (Samsung Android 17, 16:09:25) : « Vpn : setting state=DISCONNECTED, reason=agentDisconnect » + « am_foreground_service_stop ... ServiceVpn ».",
+    "actif": true,
+    "periode_secondes": 15,
+    "commande_connexions": "cat /proc/net/tcp /proc/net/tcp6 /proc/net/udp /proc/net/udp6",
+    "dumpsys_debut_fin": [
+      "netstats",
+      "connectivity"
+    ],
+    "fenetre_cause_ms": 15000,
+    "lignes_contexte_max": 200,
+    "connexions_max_par_trou": 5000,
+    "filtre_contexte": "(\\bVpn\\s*:|\\bVPN\\s*:|VpnManagerService|VpnJni|tun0|ConnectivityService.*VPN|am_foreground_service_(stop|start).*com\\.jarvis\\.aiv|Force stopping com\\.jarvis\\.aiv|am_kill.*com\\.jarvis\\.aiv|am_proc_died.*com\\.jarvis\\.aiv|Process com\\.jarvis\\.aiv .*has died|onRevoke|revok)",
+    "paquets_aiv": [
+      "com.jarvis.aiv"
+    ],
+    "causes": [
+      {
+        "cause": "revoque",
+        "motif": "(?i)revok|reason=revoke"
+      },
+      {
+        "cause": "autre_vpn",
+        "motif": "establishVpn called by (?!com\\.jarvis\\.aiv)[A-Za-z0-9_.]+|Switched from com\\.jarvis\\.aiv"
+      },
+      {
+        "cause": "arret_app",
+        "motif": "Force stopping com\\.jarvis\\.aiv"
+      },
+      {
+        "cause": "processus_tue",
+        "motif": "(am_kill|am_proc_died).*com\\.jarvis\\.aiv|Process com\\.jarvis\\.aiv .*has died"
+      },
+      {
+        "cause": "arret_par_aiv",
+        "motif": "\\bVpn\\s*: setting state=DISCONNECTED, reason=agentDisconnect"
+      }
+    ]
+  },
+  "langue_test": {
+    "_comment": "Bouton langue de test de JARVIS (lignée Jarvis seulement, cadre design 2026-11-23). ADS reçoit une CLÉ (fr, en), jamais une langue libre ; la commande et la langue exacte sont ici. La liste des langues d'Android est relevée avant et après (journal).",
+    "commande": "cmd locale set-device-locale",
+    "lire": "settings get system system_locales",
+    "verifier": "cmd locale get-device-locale",
+    "langues": {
+      "fr": "fr-CA",
+      "en": "en-CA"
+    },
+    "repondre_a": [
+      "com.jarvis.jaiview"
+    ]
+  },
+  "appops": {
+    "_comment": "Relevé AppOps (24 nov. 2026), lecture seule, par le shell d'ADS (même utilisateur que Shizuku). Une commande par opération ; seuls les accès et refus NOUVEAUX partent vers AIV (canal FAMILLE). Remplace le relevé de l'ancienne AIV par Shizuku.",
+    "actif": true,
+    "periode_secondes": 60,
+    "commande": "dumpsys appops --no-restrictions --op",
+    "ops": [
+      "CAMERA",
+      "RECORD_AUDIO",
+      "FINE_LOCATION",
+      "COARSE_LOCATION",
+      "READ_CONTACTS",
+      "WRITE_CONTACTS",
+      "READ_SMS",
+      "RECEIVE_SMS",
+      "SEND_SMS",
+      "READ_CALL_LOG",
+      "CALL_PHONE",
+      "READ_PHONE_STATE",
+      "READ_CLIPBOARD",
+      "READ_EXTERNAL_STORAGE",
+      "READ_MEDIA_IMAGES",
+      "READ_MEDIA_VIDEO",
+      "READ_MEDIA_AUDIO",
+      "BODY_SENSORS",
+      "ACTIVITY_RECOGNITION",
+      "GET_USAGE_STATS",
+      "SYSTEM_ALERT_WINDOW",
+      "PROJECT_MEDIA",
+      "READ_CALENDAR",
+      "POST_NOTIFICATION"
+    ],
+    "fenetre_initiale_secondes": 86400,
+    "memoire_max": 20000
+  },
+  "auto_droits": {
+    "_comment": "Permissions de développement qu'ADS demande dans son manifeste mais que le Device Owner n'accorde pas : ADS se les accorde par son shell, une fois le lien établi, seulement si elles manquent.",
+    "commande": "pm grant",
+    "permissions": [
+      "android.permission.WRITE_SECURE_SETTINGS"
+    ]
+  },
+  "gardien": {
+    "_comment": "Lot 2 du P1 v0.7 (PA48, PA50 ; 2.56). ADS se pose lui-même gardien par son lien shell, sans remise à zéro : il LIT d'abord comptes, utilisateurs et propriétaire (types de comptes seulement, jamais les noms), puis pose seulement si rien ne bloque. Le composant d'ADS est ajouté par le code. retirer_secours : série d'essai (testOnly) seulement.",
+    "lire_comptes": "dumpsys account",
+    "lire_utilisateurs": "pm list users",
+    "lire_proprietaires": "dpm list-owners",
+    "poser": "dpm set-device-owner",
+    "retirer_secours": "dpm remove-active-admin"
+  }
+}
+

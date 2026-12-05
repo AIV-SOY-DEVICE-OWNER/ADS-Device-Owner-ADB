@@ -1,0 +1,7 @@
+{
+  "schema": "ads-vpn-aiv/1",
+  "_comment": "ADS (Device Owner) demande à Android de garder le tunnel d'AIV toujours actif : Android le relance seul après une mise à jour ou un plantage d'AIV (23 nov. : le tunnel est tombé à la mise à jour). verrouillage=false : si AIV est absent, Internet reste ouvert (pas de coupure).",
+  "toujours_actif": true,
+  "verrouillage": false,
+  "verifier_secondes": 60
+}

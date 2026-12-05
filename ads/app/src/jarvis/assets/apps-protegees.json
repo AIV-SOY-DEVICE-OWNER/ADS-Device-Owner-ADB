@@ -1,0 +1,28 @@
+{
+  "schema": "ads-apps-protegees/1",
+  "_comment": "Série jarvis (tests d'Erick) : AIV, ADS, JARVIS (com.jarvis.jaiview), JaiView (com.jarvis.nav.jaiview, 23 nov.), Terminal Jarvis (com.jarvis.terminal.jaiview, PA66, 2 déc. ; série jarvis seulement), Terminaux Backend et Frontend (com.jarvis.terminal.backend / .frontend, 3 déc., demande de claude-ai), Termux, Shizuku, aShell (décision d'Erick, 22 nov. ; HL = aShell). La famille n'est jamais retirable ; les outils, oui. ADS n'agit JAMAIS sur une app de cette liste.",
+  "famille": [
+    "com.jarvis.ads",
+    "com.jarvis.aiv",
+    "com.jarvis.jaiview",
+    "com.jarvis.nav.jaiview",
+    "com.jarvis.terminal.jaiview",
+    "com.jarvis.terminal.backend",
+    "com.jarvis.terminal.frontend"
+  ],
+  "depart": [
+    "com.jarvis.ads",
+    "com.jarvis.aiv",
+    "com.jarvis.jaiview",
+    "com.jarvis.nav.jaiview",
+    "com.jarvis.terminal.jaiview",
+    "com.jarvis.terminal.backend",
+    "com.jarvis.terminal.frontend",
+    "com.termux",
+    "moe.shizuku.privileged.api",
+    "in.sunilpaulmathew.ashell",
+    "in.ac.tanish2k09.ashell"
+  ],
+  "envoi_uids_intervalle_s": 60
+}
+

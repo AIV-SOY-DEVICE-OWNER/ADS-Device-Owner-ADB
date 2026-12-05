@@ -1,0 +1,55 @@
+{
+  "_comment": "ADS — Valeurs de configuration (schéma aiv-ads/config/2). Règle d'Erick : le code ne contient que des NOMS, les VALEURS sont ici. Aucune donnée personnelle, aucun secret : ce fichier est publié dans l'APK. F1 (19 nov.) : le trio surveille la NOUVELLE AIV (com.jaivu.aiv). F7 (19 nov.) : `surveilles` liste les paquets dont la DISPARITION est un signal — AIV, Jarvis, Navigateur. `paquets_reconnaitre` liste les anciens noms, dont l'APPARITION est un fait anormal : on les DÉTECTE, on ne les surveille pas. Lot 25 nov. : AUCUN plafond n'efface (« AND NEVER ERASED ») ; retention_cap_* = seuils d'alerte, retention_safety_max_rows = seuil critique (signal fort, rien effacé) ; une ligne ne sort que sur reçu vérifié de l'archive ET retention_effacer_apres_recu=true (décision d'Erick ; vrai depuis le 3 déc. : « vider ADS à la prochaine mise à jour »). alive_timeout_seconds 150 : AIV envoie son accusé de vie toutes les 60 s (collecte_periode_ms 60000) ; 150 s = 2 envois ratés + 30 s de marge, sinon AIV paraît muette un tour sur deux (l'ancien 30 s était plus court que la période d'AIV).",
+  "schema": "aiv-ads/config/2",
+  "cloud_endpoint": "",
+  "guardian_period_seconds": 300,
+  "work_period_minutes": 30,
+  "alive_timeout_seconds": 150,
+  "backoff_seconds": [
+    30,
+    60,
+    120,
+    300,
+    600,
+    900
+  ],
+  "retention_cap_online": 150000,
+  "retention_cap_offline": 200000,
+  "retention_safety_max_rows": 500000,
+  "retention_effacer_apres_recu": true,
+  "send_max_per_run": 100,
+  "wall_drift_sanity_seconds": 120,
+  "screen_refresh_seconds": 5,
+  "codes_refresh_seconds": 2,
+  "codes_buffer_lines": 1000,
+  "codes_page_size": 100,
+  "codes_hidden_user_view": [
+    "EVENT_SAVED"
+  ],
+  "pedigree_min_interval_hours": 24,
+  "badge_validity_days": 400,
+  "badge_warning_days": 90,
+  "http_connect_timeout_seconds": 15,
+  "http_read_timeout_seconds": 25,
+  "http_call_timeout_seconds": 45,
+  "trio": [
+    "com.jarvis.ads",
+    "com.jarvis.aiv",
+    "com.jarvis.jaiview"
+  ],
+  "owner_tools": [
+    "com.termux",
+    "moe.shizuku.privileged.api",
+    "in.sunilpaulmathew.ashell",
+    "in.ac.tanish2k09.ashell"
+  ],
+  "surveilles": [
+    "com.jarvis.aiv",
+    "com.jarvis.jaiview",
+    "com.jarvis.nav.jaiview"
+  ],
+  "paquets_reconnaitre": [
+    "com.allinvisible.ads",
+    "com.allinvisible.aiv"
+  ]
+}

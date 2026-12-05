@@ -1,0 +1,8 @@
+{
+  "_comment": "Alerte vers claude-ai (2 déc. 2026). Quand Jarvis annonce qu'un projet bouge (canal suivi) et que claude-ai est dans « pour » (et n'en est pas l'auteur), ADS lance la tâche planifiée « Visite horaire des projets Jarvis » par l'API de Claude Code. Le jeton n'est PAS ici : Erick le colle dans ADS (Réglages → Alerte de claude-ai), avec son empreinte ; il est chiffré par le Keystore du téléphone. Texte envoyé : projet, n°, auteur seulement. L'API accepte 30 lancements par heure et par tâche : par_heure reste en dessous.",
+  "schema": "ads-alerte-claude/1",
+  "trigger": "trig_01V15k3Fu5S9J2Lvr9uGij4v",
+  "moi": ["claude-ai"],
+  "intervalle_secondes": 180,
+  "par_heure": 15
+}

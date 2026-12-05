@@ -1,0 +1,140 @@
+{
+  "_comment": "ADS 1.6.0 puis 1.7.0 (26 nov. 2026) — maintien de Termux, du connecteur claude.ai et bip de claude-termux. Série jarvis seulement. Règle VALEUR_ID : le code ne contient que des NOMS, les VALEURS sont ici. CONSTAT par le compte shell d'ADS (lecture seule) : un processus ne compte que sous l'uid de Termux, un port que s'il est en écoute sous l'uid du paquet propriétaire. RELANCE : seulement LE script fixe `script`, avec un des `arguments` (liste fermée) ; rien de reçu de l'extérieur n'y entre. `relance` d'un port n'est permis que si Termux en est le propriétaire : l'entrée locale de Jarvis (47321) est CONSTATÉE, pas rouverte. `membre` : le membre Termux du trio, vivant si tous `temoins_vie` sont vus ; `sans_accuse` = paquets du trio dont ADS n'attend plus d'accusé et qu'il ne relance plus (leur disparition reste un signal). `bip` : notifications DÉJÀ émises par Jarvis (canaux `projets`, `reponses`) ; le texte n'est jamais lu ; le titre sert seulement à écarter un auteur ignoré. Ports : 8443 = connecteur-public/config.json, 47321 = entree-locale.json de Jarvis (garder pareils). `auteurs_ignores` : noms tels que Jarvis les AFFICHE en fin de titre ; « Jarvis-code » est le nom de claude-termux dans sources-externes.json de Jarvis (« Réponse de Jarvis-code ») : sans lui, claude-termux se biperait lui-même. 1.7.0 : `etat` + `motif_si_absent` = l'état de la pastille (etats-ads.json) que la ligne nourrit ; `adresse` d'un port = boucle (127.0.0.1, ::1), hors_boucle ou toute (défaut) : le relais d'AIV (127.0.0.1:8443, aiv-neuf hebergement.properties) et le connecteur (8443 sur le réseau local) ont le même numéro, l'adresse les sépare. Le relais est CONSTATÉ, jamais relancé (relance false). On mesure l'ÉCOUTE d'un port, pas une requête servie. 1.7.0 (groupe 4) : claude-code a relance true — son absence demande `maintenir` (voie fixe, inchangée) ; le script Debian devra apprendre à relancer Claude Code (hors APK, go d'Erick). 2 déc. 2026 (go d'Erick, n° 3197) : témoin et port « connecteur » (connecteur.py, 8443 réseau local) retirés : remplacé par apigateway ; le relais d'AIV (127.0.0.1:8443) reste constaté. 2 déc. 2026 (réveil par ADS, go d'Erick) : canal « suivi » de Jarvis (messages d'Erick) et 2e cible « terminal » (claude-terminal), avec son propre intervalle et ses auteurs ignorés ; le Terminal reçoit seulement une clé (projet, conversation, suivi). 3 déc. 2026 (TM5, plan n° 11346) : « terminaux » = les 3 Terminaux (Jarvis, Backend, Frontend), chacun réveillé seulement pour les projets dont SON membre est dans l'avis de Jarvis (« pour ») ; auteurs_ignores = son membre (jamais de réveil de soi-même) ; action = <paquet>.REVEIL ; canaux = ceux de Jarvis qui le réveillent (Backend, Frontend : « suivi » seulement, pas chaque réponse de la Conversation).",
+  "schema": "ads-maintien-termux/1",
+  "actif": true,
+  "periode_secondes": 60,
+  "commande_processus": "ps -A -w -o UID,PID,ARGS",
+  "commande_ports": "cat /proc/net/tcp /proc/net/tcp6",
+  "termux": {
+    "paquet": "com.termux",
+    "service": "com.termux.app.RunCommandService",
+    "action": "com.termux.RUN_COMMAND",
+    "permission": "com.termux.permission.RUN_COMMAND",
+    "extra_chemin": "com.termux.RUN_COMMAND_PATH",
+    "extra_arguments": "com.termux.RUN_COMMAND_ARGUMENTS",
+    "extra_arriere_plan": "com.termux.RUN_COMMAND_BACKGROUND"
+  },
+  "script": "/data/data/com.termux/files/home/ads-maintien/maintien.sh",
+  "arguments": {
+    "maintenir": "maintenir",
+    "bip_conversation": "bip-conversation",
+    "bip_projet": "bip-projet"
+  },
+  "temoins": [
+    {
+      "nom": "termux",
+      "motif": "^com\\.termux$",
+      "relance": true,
+      "etat": "termux.vie",
+      "motif_si_absent": "termux_absent"
+    },
+    {
+      "nom": "debian",
+      "motif": "^proot .*--rootfs=.*proot-distro/containers/debian/",
+      "relance": true,
+      "etat": "termux.vie",
+      "motif_si_absent": "debian_absent"
+    },
+    {
+      "nom": "claude-code",
+      "motif": "^claude( |$)",
+      "relance": true,
+      "etat": "termux.claude_code",
+      "motif_si_absent": "absent"
+    }
+  ],
+  "ports": [
+    {
+      "nom": "entree-locale",
+      "port": 47321,
+      "proprietaire": "com.jarvis.jaiview",
+      "relance": false,
+      "adresse": "toute",
+      "etat": "jarvis.entree_locale",
+      "motif_si_absent": "fermee"
+    },
+    {
+      "nom": "relais-aiv",
+      "port": 8443,
+      "proprietaire": "com.termux",
+      "relance": false,
+      "adresse": "boucle",
+      "etat": "aiv.relais",
+      "motif_si_absent": "ferme"
+    }
+  ],
+  "membre": {
+    "paquet": "com.termux",
+    "role": "Termux",
+    "sans_accuse": [
+      "com.jarvis.jaiview"
+    ],
+    "temoins_vie": [
+      "termux",
+      "debian",
+      "claude-code"
+    ]
+  },
+  "relance": {
+    "actif": true,
+    "recul_secondes": [
+      60,
+      120,
+      300,
+      600,
+      900
+    ]
+  },
+  "bip": {
+    "actif": true,
+    "paquet": "com.jarvis.jaiview",
+    "canaux": {
+      "reponses": "bip_conversation",
+      "suivi": "bip_projet"
+    },
+    "auteurs_ignores": [
+      "claude-termux",
+      "Jarvis-code"
+    ],
+    "titre_refus_si_contient": [
+      "signature NON vérifiée"
+    ],
+    "intervalle_min_secondes": 30,
+    "terminaux": [
+      {
+        "actif": true,
+        "paquet": "com.jarvis.terminal.jaiview",
+        "action": "com.jarvis.terminal.jaiview.REVEIL",
+        "auteurs_ignores": [
+          "claude-terminal"
+        ],
+        "intervalle_min_secondes": 30
+      },
+      {
+        "actif": true,
+        "paquet": "com.jarvis.terminal.backend",
+        "action": "com.jarvis.terminal.backend.REVEIL",
+        "auteurs_ignores": [
+          "claude-backend"
+        ],
+        "intervalle_min_secondes": 30,
+        "canaux": [
+          "suivi"
+        ]
+      },
+      {
+        "actif": true,
+        "paquet": "com.jarvis.terminal.frontend",
+        "action": "com.jarvis.terminal.frontend.REVEIL",
+        "auteurs_ignores": [
+          "claude-frontend"
+        ],
+        "intervalle_min_secondes": 30,
+        "canaux": [
+          "suivi"
+        ]
+      }
+    ]
+  }
+}
+
