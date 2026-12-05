@@ -1,0 +1,147 @@
+{
+ "bip39": {
+  "dont_24_mots": 8,
+  "echange_de_deux_mots_vu": true,
+  "phrases_fr_fixes": 10,
+  "tirages_par_langue": 2000,
+  "vecteurs_officiels": 24
+ },
+ "duree_s": 0.93,
+ "echecs": 31,
+ "groupes": {
+  "BIP39 francais": {
+   "ko": 0,
+   "ok": 4038
+  },
+  "BIP39 vecteurs officiels (anglais)": {
+   "ko": 0,
+   "ok": 96
+  },
+  "HKDF RFC 5869": {
+   "ko": 0,
+   "ok": 7
+  },
+  "cles": {
+   "ko": 0,
+   "ok": 7
+  },
+  "config": {
+   "ko": 0,
+   "ok": 9
+  },
+  "identifiants": {
+   "ko": 0,
+   "ok": 30
+  },
+  "libelles": {
+   "ko": 0,
+   "ok": 21
+  },
+  "listes BIP39": {
+   "ko": 0,
+   "ok": 4113
+  },
+  "reprise (processus neuf)": {
+   "ko": 0,
+   "ok": 11
+  },
+  "sondeur contenu/1": {
+   "ko": 31,
+   "ok": 108
+  },
+  "table ident/1": {
+   "ko": 0,
+   "ok": 93
+  },
+  "tables Kotlin = jumeau (lecture du source)": {
+   "ko": 0,
+   "ok": 44
+  }
+ },
+ "hkdf": {
+  "cas_rfc": 3
+ },
+ "kotlin": {
+  "comparaisons_par_lecture": 44,
+  "execute": false
+ },
+ "liste_echecs": [
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui",
+  "sondeur contenu/1 : sondeur du lot 1 : seule faute possible = type inconnu de lui"
+ ],
+ "listes": {
+  "empreintes": {
+   "en": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda",
+   "fr": "ebc3959ab7801a1df6bac4fa7d970652f1df76b683cd2f4003c941c63d517e59"
+  },
+  "francais_mots_non_nfc": 366,
+  "mots_communs_fr_en": 100
+ },
+ "lot": 3,
+ "memoire_pointe_mib": 21.3,
+ "reprise": {
+  "copies_non_recalculees": 0,
+  "id_trouve_dans_table": true,
+  "libelle_dans_table": true,
+  "libelle_id_present": true,
+  "libelle_valeur_gardee": false,
+  "mots_recus": 24,
+  "recalcul_depuis_contenu_egal": true,
+  "recalcul_depuis_table_egal": true,
+  "retraduit": {
+   "paquet": "org.exemple.app",
+   "suit_present": true,
+   "uid": 10123,
+   "version_code": 43,
+   "vu_seq": 12
+  },
+  "table_entrees": 9,
+  "table_sha256": "b7d29c0ad7565d67d42bf9b804b1150f67a68d648ff52343dc9cac42d44bc929"
+ },
+ "sondeur": {
+  "avec_copie_id": 17,
+  "avec_libelle_id": 1,
+  "lignes_contenu": 31,
+  "sondeur_lot1_sans_faute": 0,
+  "temoins": 6,
+  "valeurs_privees_cherchees": 12
+ },
+ "table": {
+  "entrees": 9,
+  "ligne_copie": 414,
+  "ligne_libelle": 198,
+  "ligne_max": 444,
+  "octets": 3365,
+  "refus_relecture": 42
+ },
+ "verifications": 8577
+}
