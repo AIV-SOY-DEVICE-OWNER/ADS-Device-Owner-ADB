@@ -1,0 +1,30 @@
+{
+  "schema": "jaivu-complements-android/1",
+  "note": "Dimensions de composants utilisées par les apps mais PAS encore jetons officiels dans tokens.json. À faire valider par le design ; si un jeton officiel apparaît, il remplace la valeur d'ici.",
+  "origine": "copies locales d'ADS (build-local/ads, 17 nov.) et de JAIVIEW (jaivu/jaiview, 19 nov.), relevées le 2026-11-21",
+  "dimensions": {
+    "filet": "1dp",
+    "trait-col": "2dp",
+    "forme-grande": "40dp",
+    "hauteur-entete": "44dp",
+    "poignee-largeur": "40dp",
+    "poignee-hauteur": "4dp",
+    "poignee-col-l": "3dp",
+    "poignee-col-h": "20dp",
+    "poignee-col-marge": "4dp",
+    "poignee-col-zone": "12dp",
+    "col-evenement": "264dp",
+    "col-heure": "132dp",
+    "col-min": "56dp",
+    "col-valeur": "240dp",
+    "forme": "20dp",
+    "largeur-panneau": "320dp"
+  },
+  "couleurs": {
+    "action-lavande": {
+      "sombre": "#A78BFA",
+      "clair": "#A78BFA",
+      "usage": "Accent au choix dans Réglages d'ADS (orange par défaut). Pas un jeton officiel."
+    }
+  }
+}

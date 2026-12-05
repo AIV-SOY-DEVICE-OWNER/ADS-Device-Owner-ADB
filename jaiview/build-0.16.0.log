@@ -1,0 +1,112 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.13/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :app
+WARNING: The option setting 'android.aapt2FromMavenOverride=/root/aiv-v2/build-local/outils/aapt2' is experimental.
+
+> Task :jaivu-design:preBuild UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :jaivu-design:preDebugBuild UP-TO-DATE
+> Task :app:preJarvisDebugBuild UP-TO-DATE
+> Task :app:mergeJarvisDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :jaivu-design:writeDebugAarMetadata UP-TO-DATE
+> Task :app:generateJarvisDebugBuildConfig UP-TO-DATE
+> Task :jaivu-design:processDebugNavigationResources UP-TO-DATE
+> Task :jaivu-design:generateDebugResValues UP-TO-DATE
+> Task :jaivu-design:generateDebugResources UP-TO-DATE
+> Task :jaivu-design:packageDebugResources UP-TO-DATE
+> Task :jaivu-design:extractDeepLinksDebug UP-TO-DATE
+> Task :jaivu-design:processDebugManifest UP-TO-DATE
+> Task :jaivu-design:compileDebugLibraryResources UP-TO-DATE
+> Task :jaivu-design:parseDebugLocalResources UP-TO-DATE
+> Task :jaivu-design:generateDebugRFile UP-TO-DATE
+> Task :jaivu-design:javaPreCompileDebug UP-TO-DATE
+> Task :jaivu-design:compileDebugJavaWithJavac UP-TO-DATE
+> Task :jaivu-design:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :jaivu-design:mergeDebugShaders UP-TO-DATE
+> Task :jaivu-design:compileDebugShaders NO-SOURCE
+> Task :jaivu-design:generateDebugAssets UP-TO-DATE
+> Task :app:checkJarvisDebugAarMetadata UP-TO-DATE
+> Task :jaivu-design:mergeDebugAssets UP-TO-DATE
+> Task :jaivu-design:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :jaivu-design:processDebugJavaRes NO-SOURCE
+> Task :jaivu-design:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :jaivu-design:mergeDebugJniLibFolders UP-TO-DATE
+> Task :jaivu-design:mergeDebugNativeLibs NO-SOURCE
+> Task :jaivu-design:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :app:processJarvisDebugNavigationResources
+> Task :app:compileJarvisDebugNavigationResources UP-TO-DATE
+> Task :app:generateJarvisDebugResValues UP-TO-DATE
+> Task :app:mapJarvisDebugSourceSetPaths
+> Task :app:generateJarvisDebugResources
+> Task :app:packageJarvisDebugResources
+> Task :app:parseJarvisDebugLocalResources
+> Task :app:createJarvisDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksJarvisDebug UP-TO-DATE
+> Task :app:mergeJarvisDebugResources
+> Task :app:processJarvisDebugMainManifest UP-TO-DATE
+> Task :app:processJarvisDebugManifest UP-TO-DATE
+> Task :app:processJarvisDebugManifestForPackage UP-TO-DATE
+> Task :app:javaPreCompileJarvisDebug UP-TO-DATE
+> Task :app:mergeJarvisDebugShaders UP-TO-DATE
+> Task :app:compileJarvisDebugShaders NO-SOURCE
+> Task :app:generateJarvisDebugAssets UP-TO-DATE
+> Task :app:mergeJarvisDebugAssets
+> Task :app:compressJarvisDebugAssets
+> Task :app:checkJarvisDebugDuplicateClasses UP-TO-DATE
+> Task :app:desugarJarvisDebugFileDependencies UP-TO-DATE
+> Task :app:mergeExtDexJarvisDebug UP-TO-DATE
+> Task :app:mergeLibDexJarvisDebug UP-TO-DATE
+> Task :app:mergeJarvisDebugJniLibFolders UP-TO-DATE
+> Task :app:mergeJarvisDebugNativeLibs NO-SOURCE
+> Task :app:stripJarvisDebugDebugSymbols NO-SOURCE
+> Task :app:writeJarvisDebugAppMetadata UP-TO-DATE
+> Task :app:writeJarvisDebugSigningConfigVersions UP-TO-DATE
+> Task :app:preJaivuDebugBuild UP-TO-DATE
+> Task :app:generateJaivuDebugBuildConfig UP-TO-DATE
+> Task :app:checkJaivuDebugAarMetadata UP-TO-DATE
+> Task :app:processJaivuDebugNavigationResources
+> Task :app:compileJaivuDebugNavigationResources UP-TO-DATE
+> Task :app:generateJaivuDebugResValues UP-TO-DATE
+> Task :app:mapJaivuDebugSourceSetPaths
+> Task :app:generateJaivuDebugResources
+> Task :app:mergeJaivuDebugResources
+> Task :app:packageJaivuDebugResources
+> Task :app:parseJaivuDebugLocalResources
+> Task :app:createJaivuDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksJaivuDebug UP-TO-DATE
+> Task :app:processJaivuDebugMainManifest UP-TO-DATE
+> Task :app:processJaivuDebugManifest UP-TO-DATE
+> Task :app:processJaivuDebugManifestForPackage UP-TO-DATE
+> Task :app:processJarvisDebugResources
+> Task :app:processJaivuDebugResources
+> Task :app:compileJarvisDebugKotlin
+> Task :app:compileJaivuDebugKotlin
+
+> Task :app:compileJarvisDebugKotlin
+w: file:///root/aiv-v2/jaivu/jaiview/android/app/src/main/java/com/jarvis/jaiview/ConversationFragment.kt:251:32 The corresponding parameter in the supertype 'Rappels' is named 'texte'. This may cause problems when calling this function with named arguments.
+w: file:///root/aiv-v2/jaivu/jaiview/android/app/src/main/java/com/jarvis/jaiview/ConversationFragment.kt:251:43 The corresponding parameter in the supertype 'Rappels' is named 'detail'. This may cause problems when calling this function with named arguments.
+w: file:///root/aiv-v2/jaivu/jaiview/android/app/src/main/java/com/jarvis/jaiview/ConversationFragment.kt:264:34 The corresponding parameter in the supertype 'Rappels' is named 'texte'. This may cause problems when calling this function with named arguments.
+w: file:///root/aiv-v2/jaivu/jaiview/android/app/src/main/java/com/jarvis/jaiview/MainActivity.kt:502:30 The corresponding parameter in the supertype 'ComponentActivity' is named 'intent'. This may cause problems when calling this function with named arguments.
+w: file:///root/aiv-v2/jaivu/jaiview/android/app/src/main/java/com/jarvis/jaiview/coeur/VoixLocale.kt:210:60 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+
+> Task :app:compileJaivuDebugKotlin
+w: file:///root/aiv-v2/jaivu/jaiview/android/app/src/main/java/com/jarvis/jaiview/ConversationFragment.kt:251:32 The corresponding parameter in the supertype 'Rappels' is named 'texte'. This may cause problems when calling this function with named arguments.
+w: file:///root/aiv-v2/jaivu/jaiview/android/app/src/main/java/com/jarvis/jaiview/ConversationFragment.kt:251:43 The corresponding parameter in the supertype 'Rappels' is named 'detail'. This may cause problems when calling this function with named arguments.
+w: file:///root/aiv-v2/jaivu/jaiview/android/app/src/main/java/com/jarvis/jaiview/ConversationFragment.kt:264:34 The corresponding parameter in the supertype 'Rappels' is named 'texte'. This may cause problems when calling this function with named arguments.
+w: file:///root/aiv-v2/jaivu/jaiview/android/app/src/main/java/com/jarvis/jaiview/MainActivity.kt:502:30 The corresponding parameter in the supertype 'ComponentActivity' is named 'intent'. This may cause problems when calling this function with named arguments.
+w: file:///root/aiv-v2/jaivu/jaiview/android/app/src/main/java/com/jarvis/jaiview/coeur/VoixLocale.kt:210:60 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+
+> Task :app:compileJarvisDebugJavaWithJavac UP-TO-DATE
+> Task :app:dexBuilderJarvisDebug
+> Task :app:mergeJarvisDebugGlobalSynthetics UP-TO-DATE
+> Task :app:processJarvisDebugJavaRes UP-TO-DATE
+> Task :app:mergeJarvisDebugJavaResource UP-TO-DATE
+> Task :app:mergeProjectDexJarvisDebug
+> Task :app:packageJarvisDebug
+> Task :app:createJarvisDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:assembleJarvisDebug
+
+BUILD SUCCESSFUL in 3m 5s
+72 actionable tasks: 21 executed, 51 up-to-date
