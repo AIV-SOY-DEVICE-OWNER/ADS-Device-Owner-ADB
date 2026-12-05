@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bouton rond « + » (44 dp) : contour bordure-controle, sans fond. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <solid android:color="#00000000" />
+    <stroke android:width="1dp" android:color="@color/jv_bordure_controle" />
+</shape>
