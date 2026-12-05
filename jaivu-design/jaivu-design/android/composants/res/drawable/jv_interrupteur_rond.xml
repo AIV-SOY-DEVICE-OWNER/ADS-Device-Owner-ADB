@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Rond de l'interrupteur : 26 dp couleur surface, 3 dp de marge dans la piste. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:top="3dp" android:bottom="3dp" android:left="3dp" android:right="3dp">
+        <shape android:shape="oval"><solid android:color="@color/jv_surface" /><size android:width="26dp" android:height="26dp" /></shape>
+    </item>
+</layer-list>

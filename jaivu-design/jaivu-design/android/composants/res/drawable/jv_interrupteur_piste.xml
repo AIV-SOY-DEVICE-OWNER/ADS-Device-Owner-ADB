@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Interrupteur (maquette Reglages-Navigateur) : piste 52 × 32, info quand activé, bordure-controle sinon. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true"><shape android:shape="rectangle"><solid android:color="@color/jv_info" /><corners android:radius="16dp" /><size android:width="52dp" android:height="32dp" /></shape></item>
+    <item><shape android:shape="rectangle"><solid android:color="@color/jv_bordure_controle" /><corners android:radius="16dp" /><size android:width="52dp" android:height="32dp" /></shape></item>
+</selector>
