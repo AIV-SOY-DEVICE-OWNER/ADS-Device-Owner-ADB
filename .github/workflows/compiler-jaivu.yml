@@ -1,12 +1,13 @@
 # Compile la série vendue (com.jaivu.* : AIV, ADS, JAIVU, Navigateur) en release NON SIGNÉE.
 # Dépôt public = minutes sans limite. Le code est copié ici en fichiers normaux, sans l'adresse secrète du connecteur.
 # Seules les 2 bibliothèques natives (.so) sont en base64 (.so.b64) : le connecteur n'envoie que du texte.
+# Versions d'actions vérifiées le 5 déc. 2026 (dernières publiées) ; suivi par Dependabot.
 # Aucun secret ici. La signature se fait hors de GitHub, avec la clé de chaque client.
 name: Compiler la série jaivu
 
 on:
   push:
-    branches: ["depot-termux/jaivu-*"]
+    branches: ["depot-termux/source-jaivu"]
   workflow_dispatch:
 
 concurrency:
@@ -29,18 +30,18 @@ jobs:
           - { nom: Jaivu, dir: jaiview/android, gradle: "8.13" }
           - { nom: Nav-jaivu, dir: navigateur/android, gradle: "8.13" }
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Bibliothèques natives (.so.b64 → .so)
         run: for f in $(find . -name '*.so.b64'); do base64 -d "$f" > "${f%.b64}" && rm "$f"; done
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v6
         with:
           distribution: temurin
-          java-version: "17"
+          java-version: "21"
       - name: Kit Android
         run: |
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "platforms;android-36" "build-tools;35.0.0" "build-tools;36.0.0"
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v6
         with:
           gradle-version: ${{ matrix.gradle }}
       - name: Compiler
@@ -60,7 +61,7 @@ jobs:
             cat "${apk%.apk}.fiche.json"
             "${BT}/aapt2" dump xmltree --file AndroidManifest.xml "$apk" | grep -iE 'sharedUserId|protectionLevel' || echo "aucun sharedUserId ni protectionLevel"
           done
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: ${{ matrix.nom }}-release-non-signe
           path: |
