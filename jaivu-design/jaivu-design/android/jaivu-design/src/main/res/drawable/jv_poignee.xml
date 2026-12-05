@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Poignée de la Feuille du bas : pilule, bordure-controle. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/jv_bordure_controle" /><corners android:radius="@dimen/jv_rayon_pastille" />
+</shape>

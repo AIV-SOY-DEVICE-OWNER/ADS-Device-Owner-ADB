@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Poignée de largeur de colonne du Tableau (5.13) : bordure-controle, info pendant le geste. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_activated="true"><shape android:shape="rectangle"><solid android:color="@color/jv_info" /><corners android:radius="2dp" /></shape></item>
+    <item><shape android:shape="rectangle"><solid android:color="@color/jv_bordure_controle" /><corners android:radius="2dp" /></shape></item>
+</selector>

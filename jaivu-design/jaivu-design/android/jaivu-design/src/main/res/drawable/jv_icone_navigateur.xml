@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icone Navigateur : une loupe entiere avec son fond arrondi (design 6). Couleurs fixes, identiques en sombre et en clair. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="512" android:viewportHeight="512">
+    <path android:fillColor="#0B1220" android:pathData="M116,0 h280 a116,116 0 0 1 116,116 v280 a116,116 0 0 1 -116,116 h-280 a116,116 0 0 1 -116,-116 v-280 a116,116 0 0 1 116,-116 z" />
+    <path android:fillColor="#00000000" android:strokeColor="#FB923C" android:strokeWidth="46" android:strokeLineCap="round" android:strokeLineJoin="round" android:strokeAlpha="0.16" android:pathData="M86,256 a170,170 0 1,0 340,0 a170,170 0 1,0 -340,0" />
+    <path android:fillColor="#00000000" android:strokeColor="#FB923C" android:strokeWidth="18" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M86,256 a170,170 0 1,0 340,0 a170,170 0 1,0 -340,0" />
+    <path android:fillColor="#00000000" android:strokeColor="#E7EDF7" android:strokeWidth="20" android:pathData="M176,238 a62,62 0 1,0 124,0 a62,62 0 1,0 -124,0" />
+    <path android:fillColor="#00000000" android:strokeColor="#E7EDF7" android:strokeWidth="24" android:strokeLineCap="round" android:pathData="M286 286l48 48" />
+    <path android:fillColor="#00000000" android:strokeColor="#22D3EE" android:strokeWidth="12" android:strokeLineCap="round" android:pathData="M208 238a30 30 0 0 1 30-30" />
+</vector>
