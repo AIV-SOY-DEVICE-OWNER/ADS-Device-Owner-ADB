@@ -1,0 +1,85 @@
+{
+  "schema": "aiv-decisions/1",
+  "revision": 1,
+  "note": "Moteur de décisions R1-R7 du 22 nov. 2026 (manifeste AIV v1.6, AV13 et AV14). Seuils et listes ici, jamais dans le code. Interrupteurs : tout à off au départ (AV17).",
+  "interrupteurs": { "allow": false, "watch": false, "deny": false },
+  "r5_seuil_octets_envoyes": 10485760,
+  "r6_domaines_surveilles": [],
+  "ops_appops": {
+    "camera": ["android:camera", "CAMERA"],
+    "micro": ["android:record_audio", "RECORD_AUDIO"]
+  },
+  "ressources_prevues": {
+    "camera": ["photo", "appel"],
+    "micro": ["voix", "clavier", "appel"]
+  },
+  "etats_devant": ["top"],
+  "moyens": {
+    "R6": "coupure_reseau",
+    "R3": "retrait_appops",
+    "R7": "aucun",
+    "R4": "suspension",
+    "R5": "aucun",
+    "R1": "aucun",
+    "R2": "aucun"
+  },
+  "moyen_moyenne_deny": "arret_force",
+  "zones_moyenne": { "allow_max_pct": 33, "deny_min_pct": 66 },
+  "editeurs": [
+    { "nom": "AIV-SOY (famille)", "paquets": ["com.jarvis.*", "com.jaivu.*"], "domaines": ["aiv.soy"] },
+    { "nom": "OpenAI", "paquets": ["com.openai.chatgpt"], "domaines": ["openai.com", "chatgpt.com", "oaistatic.com", "oaiusercontent.com"] },
+    { "nom": "Anthropic", "paquets": ["com.anthropic.claude"], "domaines": ["anthropic.com", "claude.ai"] }
+  ],
+  "textes": {
+    "fr": {
+      "ressource.camera": "la caméra",
+      "ressource.micro": "le micro",
+      "R6.quoi": "{app} a parlé à {destination}.",
+      "R6.pourquoi": "Ce site est sur ta liste de sites surveillés.",
+      "R3.quoi": "{app} a utilisé {ressource} alors qu'elle n'était pas devant toi.",
+      "R3.pourquoi": "Rien dans ce que cette app est censée faire ne demande {ressource} en arrière-plan.",
+      "R7.quoi": "{app} a changé à sa mise à jour : {changement}.",
+      "R7.pourquoi": "Une app qui se donne de nouveaux droits en se mettant à jour mérite un regard.",
+      "R4.quoi": "{app} a envoyé des données sur internet, mais elle n'est pas dans la liste de tes apps.",
+      "R4.pourquoi": "Une app inconnue qui parle à internet attend ton approbation.",
+      "R5.quoi": "{app} a envoyé {octets} en peu de temps.",
+      "R5.pourquoi": "C'est au-dessus du seuil fixé pour toutes les apps, sans exception.",
+      "R1.quoi": "{app} a envoyé des données à {destination}.",
+      "R1.pourquoi": "Ce site n'appartient pas à l'éditeur de l'app, et cette version ne lui avait jamais parlé.",
+      "R2.quoi": "{app} a lu tes contacts.",
+      "R2.pourquoi": "Aucune synchronisation attendue n'explique cette lecture.",
+      "ALLOW.quoi": "{app} a fait ce qu'elle est censée faire.",
+      "ALLOW.pourquoi": "Tout correspond à ce que cette app fait d'habitude.",
+      "INSUFFISANT.quoi": "{app} a fait quelque chose qu'on ne peut pas encore juger.",
+      "INSUFFISANT.pourquoi": "Il manque un renseignement pour conclure ; on garde un œil dessus.",
+      "MOYENNE.rare": "Cette app est rarement prise en défaut.",
+      "MOYENNE.parfois": "Cette app a déjà été prise quelques fois.",
+      "MOYENNE.souvent": "Cette app a déjà été prise souvent."
+    },
+    "en": {
+      "ressource.camera": "the camera",
+      "ressource.micro": "the microphone",
+      "R6.quoi": "{app} talked to {destination}.",
+      "R6.pourquoi": "This site is on your list of watched sites.",
+      "R3.quoi": "{app} used {ressource} while it was not in front of you.",
+      "R3.pourquoi": "Nothing this app is meant to do needs {ressource} in the background.",
+      "R7.quoi": "{app} changed with its update: {changement}.",
+      "R7.pourquoi": "An app that gives itself new rights when it updates deserves a look.",
+      "R4.quoi": "{app} sent data to the internet, but it is not on your list of apps.",
+      "R4.pourquoi": "An unknown app talking to the internet waits for your approval.",
+      "R5.quoi": "{app} sent {octets} in a short time.",
+      "R5.pourquoi": "That is above the threshold set for every app, with no exception.",
+      "R1.quoi": "{app} sent data to {destination}.",
+      "R1.pourquoi": "This site does not belong to the app's publisher, and this version had never talked to it.",
+      "R2.quoi": "{app} read your contacts.",
+      "R2.pourquoi": "No expected sync explains this read.",
+      "ALLOW.quoi": "{app} did what it is meant to do.",
+      "ALLOW.pourquoi": "Everything matches what this app usually does.",
+      "INSUFFISANT.quoi": "{app} did something we cannot judge yet.",
+      "INSUFFISANT.pourquoi": "Some information is missing to conclude; we keep an eye on it.",
+      "MOYENNE.rare": "This app is rarely caught.",
+      "MOYENNE.parfois": "This app has been caught a few times before.",
+      "MOYENNE.souvent": "This app has been caught often."
+    }
+  }
+}

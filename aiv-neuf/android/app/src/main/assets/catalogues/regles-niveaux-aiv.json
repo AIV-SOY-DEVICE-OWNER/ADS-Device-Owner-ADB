@@ -1,0 +1,55 @@
+{
+  "schema": "aiv-regles-niveaux/1",
+  "version": "V22-aiv-neuf-2026-11-22",
+  "note": "Règle AIV V22 · définition Android. Décisions d'Erick du 22 nov. 2026 : E1 (4 sensibles A3), E2 (descriptions Android fr + en seulement), E5 (A4 = A3 + avertissement). Modifiable sans recompiler ; validé strictement au chargement (aucune valeur par défaut). Les motifs sont comparés sans accents ni majuscules. Motifs A3 = exactement ceux de la règle V22 relevée dans l'archive (aucun ajout).",
+  "motifs_a3": [
+    "a votre insu",
+    "sans votre intervention",
+    "sans votre confirmation",
+    "without your knowledge",
+    "without user knowledge",
+    "without your confirmation",
+    "without user confirmation",
+    "without your interaction",
+    "without user interaction",
+    "without asking"
+  ],
+  "negations": [
+    "ne permet pas",
+    "does not allow"
+  ],
+  "motifs_a4": [
+    "malveillant",
+    "malicious"
+  ],
+  "sensibles_a3": [
+    "RECEIVE_BOOT_COMPLETED",
+    "READ_LOGS",
+    "READ_PHONE_STATE",
+    "PACKAGE_USAGE_STATS"
+  ],
+  "liste_a5": [
+    "WRITE_SETTINGS",
+    "WRITE_SECURE_SETTINGS",
+    "GRANT_RUNTIME_PERMISSIONS",
+    "REVOKE_RUNTIME_PERMISSIONS",
+    "ADJUST_RUNTIME_PERMISSIONS_POLICY",
+    "MANAGE_APP_OPS_MODES",
+    "UPDATE_APP_OPS_STATS",
+    "INSTALL_PACKAGES",
+    "DELETE_PACKAGES",
+    "CLEAR_APP_USER_DATA",
+    "CHANGE_COMPONENT_ENABLED_STATE",
+    "SET_PREFERRED_APPLICATIONS",
+    "FORCE_STOP_PACKAGES",
+    "MANAGE_USERS",
+    "CREATE_USERS",
+    "INTERACT_ACROSS_USERS",
+    "INTERACT_ACROSS_USERS_FULL",
+    "MANAGE_DEVICE_ADMINS",
+    "MANAGE_PROFILE_AND_DEVICE_OWNERS",
+    "MANAGE_DEVICE_POLICY_RUNTIME_PERMISSIONS",
+    "MANAGE_DEVICE_POLICY_APPS_CONTROL",
+    "SYSTEM_ALERT_WINDOW"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "aiv-interrupteurs/1",
+  "note": "Réglage de test. Une fonction absente est coupée. 26 nov. : envoi_cloud est ALLUMÉ (valeur true ci-dessous) ; l'ancienne note disait « coupé », c'était faux. La destination est le relais local du téléphone (127.0.0.1), qui range les événements chiffrés sur Google One ; plus aucun envoi vers l'ancien hébergeur. Téléphone d'Erick seulement, sans enveloppe. Le nom envoi_cloud est gardé (le changer demande de changer le code qui le lit).",
+  "fonctions": {
+    "envoi_cloud": true,
+    "tunnel_vpn": true,
+    "stockage_sqlite": true,
+    "capture_ecran": false,
+    "mise_a_jour_exodus": false
+  }
+}
