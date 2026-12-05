@@ -1,5 +1,6 @@
 # Compile la série vendue (com.jaivu.* : AIV, ADS, JAIVU, Navigateur) en release NON SIGNÉE.
-# Dépôt public = minutes sans limite. Le code vient du dépôt public AIV-SOY/Jarvis (branche au choix).
+# Dépôt public = minutes sans limite. Le code est dans compil-jaivu/ (archive tar.xz en base64, en morceaux),
+# copié depuis le dépôt privé sans l'adresse secrète du connecteur.
 # Aucun secret ici. La signature se fait hors de GitHub, avec la clé de chaque client.
 name: Compiler la série jaivu
 
@@ -7,10 +8,6 @@ on:
   push:
     branches: ["depot-termux/jaivu-*"]
   workflow_dispatch:
-    inputs:
-      ref:
-        description: "Branche ou commit de AIV-SOY/Jarvis"
-        default: depot-termux/jaivu-produit
 
 permissions:
   contents: read
@@ -29,9 +26,8 @@ jobs:
           - { nom: Nav-jaivu, dir: navigateur/android, gradle: "8.13" }
     steps:
       - uses: actions/checkout@v4
-        with:
-          repository: AIV-SOY/Jarvis
-          ref: ${{ inputs.ref || 'depot-termux/jaivu-produit' }}
+      - name: Déballer le code
+        run: cat compil-jaivu/src.part.* | base64 -d | tar xJ
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
