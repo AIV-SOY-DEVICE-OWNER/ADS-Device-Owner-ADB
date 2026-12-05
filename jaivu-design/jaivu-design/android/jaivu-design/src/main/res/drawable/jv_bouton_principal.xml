@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bouton principal (5.5) : fond action, rayon 12. Texte sur-action. Un seul par écran. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="?attr/jvAction" />
+    <corners android:radius="@dimen/jv_rayon_controle" />
+</shape>

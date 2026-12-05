@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Feuille du bas (5.11) : surface, coins du haut à 12 dp, filet bordure en haut. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item><shape android:shape="rectangle"><solid android:color="@color/jv_bordure" /><corners android:topLeftRadius="@dimen/jv_rayon_carte" android:topRightRadius="@dimen/jv_rayon_carte" /></shape></item>
+    <item android:top="@dimen/jv_filet"><shape android:shape="rectangle"><solid android:color="@color/jv_surface" /><corners android:topLeftRadius="@dimen/jv_rayon_carte" android:topRightRadius="@dimen/jv_rayon_carte" /></shape></item>
+</layer-list>
