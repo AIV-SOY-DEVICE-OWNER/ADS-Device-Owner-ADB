@@ -177,7 +177,7 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
 
     // OkHttp — Apache-2.0. Client HTTP, mTLS, épinglage.
-    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+    implementation("com.squareup.okhttp3:okhttp:5.5.1")
 
     // ZXing core — Apache-2.0. Génération du QR de provisioning (aucun scanner, aucune caméra).
     implementation("com.google.zxing:core:3.5.4")
