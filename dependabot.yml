@@ -1,0 +1,12 @@
+# Suivi automatique des mises à jour (actions GitHub + bibliothèques Gradle).
+# À mettre dans .github/dependabot.yml sur la branche main de chaque dépôt qui compile.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: weekly }
+  - package-ecosystem: gradle
+    directories: ["/aiv-neuf/android", "/ads", "/jaiview/android", "/navigateur/android", "/jaivu-design/jaivu-design/android"]
+    schedule: { interval: weekly }
+    groups:
+      mineures: { update-types: [minor, patch] }
