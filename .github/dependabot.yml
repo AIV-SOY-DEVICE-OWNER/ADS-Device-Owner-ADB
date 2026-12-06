@@ -1,1 +1,15 @@
-
+# Suivi automatique des mises à jour (actions GitHub + bibliothèques Gradle).
+# Emplacement exact : .github/dependabot.yml sur main (dossier .github, puis le fichier).
+# Le code et le workflow sont sur la branche depot-termux/source-jaivu : Dependabot la surveille (target-branch).
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: depot-termux/source-jaivu
+    schedule: { interval: weekly }
+  - package-ecosystem: gradle
+    directories: ["/aiv-neuf/android", "/ads", "/jaiview/android", "/navigateur/android", "/jaivu-design/jaivu-design/android"]
+    target-branch: depot-termux/source-jaivu
+    schedule: { interval: weekly }
+    groups:
+      mineures: { update-types: [minor, patch] }
