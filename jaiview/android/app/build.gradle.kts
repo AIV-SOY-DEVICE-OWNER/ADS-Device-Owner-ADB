@@ -79,8 +79,8 @@ android {
         minSdk = 26
         targetSdk = 36
         // 3.1 (58) : numéro fixe, plus haut que le 50 de la 3.0 (numéro d'exécution GitHub) ; il monte à la main à chaque version.
-        versionCode = (System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 0).coerceAtLeast(59) // comme les autres apps ; jamais sous 59 (la 3.1 installée est en 58)
-        versionName = "3.9.3"
+        versionCode = ((System.getenv("NUMERO_VERSION") ?: System.getenv("GITHUB_RUN_NUMBER"))?.toIntOrNull() ?: 0).coerceAtLeast(59) // NUMERO_VERSION : GitHub interdit de remplacer GITHUB_RUN_NUMBER // comme les autres apps ; jamais sous 59 (la 3.1 installée est en 58)
+        versionName = "3.9.4"
 
         // Deux langues seulement, comme le design.
         resourceConfigurations += listOf("fr", "en")

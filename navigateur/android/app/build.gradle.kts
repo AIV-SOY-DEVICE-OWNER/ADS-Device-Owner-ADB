@@ -56,7 +56,7 @@ android {
         targetSdk = 36
         // 27 nov. 2026 : le numéro interne monte à CHAQUE compilation GitHub (numéro d'exécution), pour savoir quelle version tourne.
         // En local, sans GitHub, il reste au plancher 6.
-        versionCode = (System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 0).coerceAtLeast(6)
+        versionCode = ((System.getenv("NUMERO_VERSION") ?: System.getenv("GITHUB_RUN_NUMBER"))?.toIntOrNull() ?: 0).coerceAtLeast(6) // NUMERO_VERSION : un seul compteur pour la série, jamais réutilisé
         versionName = "3.1.2"
         resourceConfigurations += listOf("fr", "en")
         ndk { abiFilters += listOf("arm64-v8a") } // le téléphone d'Erick ; GeckoView est lourd

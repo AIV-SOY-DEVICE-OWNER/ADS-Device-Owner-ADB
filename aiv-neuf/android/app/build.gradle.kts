@@ -141,7 +141,7 @@ android {
         targetSdk = 35
         // 27 nov. 2026 : le numéro interne monte à CHAQUE compilation GitHub (numéro d'exécution), pour savoir quelle version tourne.
         // En local, sans GitHub, il reste au plancher 33.
-        versionCode = (System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 0).coerceAtLeast(33)
+        versionCode = ((System.getenv("NUMERO_VERSION") ?: System.getenv("GITHUB_RUN_NUMBER"))?.toIntOrNull() ?: 0).coerceAtLeast(33) // NUMERO_VERSION : un seul compteur pour la série, jamais réutilisé
         versionName = "3.9"
         resourceConfigurations += listOf("fr", "en")   // cadre design : français + anglais seulement
     }
