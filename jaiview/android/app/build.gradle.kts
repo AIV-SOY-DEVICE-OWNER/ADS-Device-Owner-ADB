@@ -164,7 +164,7 @@ android {
 dependencies {
     implementation(project(":jaivu-design")) // design JAIVU, généré
     // AG03 : WebSocket de la ligne vers apigateway.aiv.soy, série jarvis seulement (même version qu'ADS).
-    "jarvisImplementation"("com.squareup.okhttp3:okhttp:4.12.0")
+    "jarvisImplementation"("com.squareup.okhttp3:okhttp:5.5.1")
     // AndroidX — Apache-2.0 uniquement.
     implementation("androidx.core:core-ktx:1.17.0")
     implementation("androidx.appcompat:appcompat:1.7.1")
