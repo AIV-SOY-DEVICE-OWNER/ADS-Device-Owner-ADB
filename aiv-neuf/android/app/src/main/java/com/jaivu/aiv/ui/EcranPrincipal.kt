@@ -764,7 +764,8 @@ class EcranPrincipal : AppCompatActivity() {
         val aiv = if ("aiv" in choisies) sur { app.fileLocale.page(0, besoin) } else null
         val sourcesAds = choisies - "aiv"
         val ads = sur { app.importAds.stockage.recentes(sourcesAds, minOf(besoin, LIGNES_ADS_MAX)) }.orEmpty()
-        val comptes = if (avecComptes) sur { app.importAds.stockage.compteParSource() } else null
+        // Pas de compte par source : GROUP BY parcourt toute la table (plus de 30 s sur 33 Go) et bloquait le journal.
+        val comptes: Map<String, Long>? = if (avecComptes) emptyMap() else null
         val constats = if (avecComptes) sur { app.importAds.stockage.groupes().sumOf { it.n } } ?: 0L else 0L
         val tous: List<Any> = aiv?.lignes.orEmpty() + ads
         val lignes = tous.sortedByDescending { horloge.cle(it) }.drop(p * PAR_PAGE).take(PAR_PAGE)

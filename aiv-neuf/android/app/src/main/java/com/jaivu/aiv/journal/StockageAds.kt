@@ -40,6 +40,10 @@ class StockageAds(c: Context) : SQLiteOpenHelper(c, java.io.File(c.noBackupFiles
     }
 
     /** v1 (contrat provisoire, jamais compilé avec ADS) : on repart à vide, ADS n'a rien effacé sans accusé. */
+    // WAL : l'écran lit pendant que l'import écrit. En mode journal classique, une seule connexion : le journal
+    // attendait derrière l'import et restait vide (5 déc.).
+    override fun onConfigure(db: SQLiteDatabase) { db.enableWriteAheadLogging() }
+
     override fun onUpgrade(db: SQLiteDatabase, ancienne: Int, nouvelle: Int) {
         for (t in listOf("lignes", "fichiers", "constats", "etat")) db.execSQL("DROP TABLE IF EXISTS $t")
         onCreate(db)
@@ -49,6 +53,10 @@ class StockageAds(c: Context) : SQLiteOpenHelper(c, java.io.File(c.noBackupFiles
     fun dernierEvenement(): Long = readableDatabase.rawQuery("SELECT IFNULL(MAX(num), 0) FROM lignes WHERE flux = 'evt'", null).use { it.moveToFirst(); it.getLong(0) }
 
     fun total(): Long = readableDatabase.rawQuery("SELECT COUNT(*) FROM lignes", null).use { it.moveToFirst(); it.getLong(0) }
+
+    /** Nombre de lignes estimé par la clé (instantané) ; COUNT(*) parcourt toute la table : plus de 30 s sur 33 Go.
+     *  Les sorties se font toujours par les plus vieilles, donc l'écart max - min suit le nombre réel (un peu au-dessus). */
+    fun estimeTotal(): Long = readableDatabase.rawQuery("SELECT COALESCE(MAX(seq) - MIN(seq) + 1, 0) FROM lignes", null).use { it.moveToFirst(); it.getLong(0) }
 
     fun compteParSource(): Map<String, Long> = readableDatabase.rawQuery("SELECT source, COUNT(*) FROM lignes GROUP BY source", null).use { c ->
         val m = LinkedHashMap<String, Long>(); while (c.moveToNext()) m[c.getString(0)] = c.getLong(1); m
@@ -125,7 +133,7 @@ class StockageAds(c: Context) : SQLiteOpenHelper(c, java.io.File(c.noBackupFiles
         // 1. Les vieilles, déjà jugées.
         sorties += sortir("seq <= ? AND wall > 0 AND wall < ?", arrayOf(point.toString(), (maintenantMur - ageMaxMs).toString()), LOT_TAILLE)
         // 2. Au-delà du nombre, déjà jugées.
-        val reste = total()
+        val reste = estimeTotal()
         if (reste > lignesMax) sorties += sortir("seq <= ?", arrayOf(point.toString()), minOf(reste - lignesMax, LOT_TAILLE))
         // 4. La taille : au-delà de [octetsMax], les plus vieilles déjà jugées sortent, par petits lots (une ligne pèse
         //    environ 30 Ko : un lot de 2000 fait environ 60 Mo de journal SQLite, jamais une énorme transaction).
@@ -136,7 +144,7 @@ class StockageAds(c: Context) : SQLiteOpenHelper(c, java.io.File(c.noBackupFiles
         while (octetsMax > 0 && tours++ < 40) {
             val taille = octets()
             if (taille <= octetsMax) break
-            val surplus = total() - lignesMin
+            val surplus = estimeTotal() - lignesMin
             if (surplus <= 0) break
             val n = sortir("seq <= ?", arrayOf(point.toString()), minOf(surplus, LOT_TAILLE))
             if (n == 0L) break
