@@ -50,7 +50,9 @@ class StockageAds(c: Context) : SQLiteOpenHelper(c, java.io.File(c.noBackupFiles
     }
 
     /** Le dernier created_seq d'ADS gardé (flux « evt »). */
-    fun dernierEvenement(): Long = readableDatabase.rawQuery("SELECT IFNULL(MAX(num), 0) FROM lignes WHERE flux = 'evt'", null).use { it.moveToFirst(); it.getLong(0) }
+    // Lu depuis la fin par la clé : MAX(num) sans index parcourait toute la table (33 Go) à chaque passe d'import,
+    // et les nouveaux événements d'ADS n'arrivaient plus. Le curseur gardé dans etat reste la référence.
+    fun dernierEvenement(): Long = readableDatabase.rawQuery("SELECT num FROM lignes WHERE flux = 'evt' ORDER BY seq DESC LIMIT 1", null).use { if (it.moveToFirst()) it.getLong(0) else 0L }
 
     fun total(): Long = readableDatabase.rawQuery("SELECT COUNT(*) FROM lignes", null).use { it.moveToFirst(); it.getLong(0) }
 
@@ -58,7 +60,13 @@ class StockageAds(c: Context) : SQLiteOpenHelper(c, java.io.File(c.noBackupFiles
      *  Les sorties se font toujours par les plus vieilles, donc l'écart max - min suit le nombre réel (un peu au-dessus). */
     fun estimeTotal(): Long = readableDatabase.rawQuery("SELECT COALESCE(MAX(seq) - MIN(seq) + 1, 0) FROM lignes", null).use { it.moveToFirst(); it.getLong(0) }
 
-    fun compteParSource(): Map<String, Long> = readableDatabase.rawQuery("SELECT source, COUNT(*) FROM lignes GROUP BY source", null).use { c ->
+    /** Lignes par source, plafonnées à [plafond] : lu dans l'index (source, seq) seulement, instantané même sur 33 Go. */
+    fun compteParSource(sources: Collection<String>, plafond: Int): Map<String, Long> = sources.associateWith { s ->
+        readableDatabase.rawQuery("SELECT COUNT(*) FROM (SELECT seq FROM lignes WHERE source = ? ORDER BY seq DESC LIMIT ?)",
+            arrayOf(s, plafond.toString())).use { it.moveToFirst(); it.getLong(0) }
+    }.filterValues { it > 0 }
+
+    fun compteParSourceComplet(): Map<String, Long> = readableDatabase.rawQuery("SELECT source, COUNT(*) FROM lignes GROUP BY source", null).use { c ->
         val m = LinkedHashMap<String, Long>(); while (c.moveToNext()) m[c.getString(0)] = c.getLong(1); m
     }
 
@@ -101,9 +109,12 @@ class StockageAds(c: Context) : SQLiteOpenHelper(c, java.io.File(c.noBackupFiles
     /** Les plus récentes des [sources] choisies (Journal), de la plus récente à la plus vieille. */
     fun recentes(sources: Set<String>, n: Int): List<LigneAds> {
         if (sources.isEmpty() || n <= 0) return emptyList()
-        val marques = sources.joinToString(",") { "?" }
-        return readableDatabase.rawQuery("SELECT $COLS FROM lignes WHERE source IN ($marques) ORDER BY seq DESC LIMIT ?",
-            (sources.toList() + n.toString()).toTypedArray()).use { c -> val r = ArrayList<LigneAds>(); while (c.moveToNext()) r += lire(c); r }
+        // Une requête par source, chacune par l'index (source, seq) : seulement les n dernières lignes sont lues.
+        // Avec IN (…) ORDER BY seq, SQLite pouvait trier toute la table avant de rendre la première page.
+        return sources.flatMap { s ->
+            readableDatabase.rawQuery("SELECT $COLS FROM lignes WHERE source = ? ORDER BY seq DESC LIMIT ?", arrayOf(s, n.toString()))
+                .use { c -> val r = ArrayList<LigneAds>(); while (c.moveToNext()) r += lire(c); r }
+        }.sortedByDescending { it.seq }.take(n)
     }
 
     /** Ce qu'ADS a vu autour d'un instant (même démarrage, ± fenêtre), compté par source : le contexte d'une anomalie. */
