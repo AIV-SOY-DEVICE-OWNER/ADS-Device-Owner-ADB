@@ -201,7 +201,7 @@ class ImportAds(private val c: Context, val stockage: StockageAds = StockageAds(
             val c = maxOf(stockage.dernierEvenement(), stockage.etat(CURSEUR_EVT))
             if (c > stockage.etat(CURSEUR_EVT)) stockage.poserEtat(CURSEUR_EVT, c)
         } catch (_: Exception) { return }
-        if (BORNE_ACTIVE) try { stockage.elaguer(stockage.etat("point"), System.currentTimeMillis(), AGE_MAX_MS, LIGNES_MAX, (c.applicationContext as? com.jaivu.aiv.AivApplication)?.config?.lot4?.importAdsOctetsMax ?: 0L) } catch (_: Exception) { }
+        if (BORNE_ACTIVE) try { (c.applicationContext as? com.jaivu.aiv.AivApplication)?.config?.lot4.let { l4 -> stockage.elaguer(stockage.etat("point"), System.currentTimeMillis(), AGE_MAX_MS, LIGNES_MAX, l4?.importAdsOctetsMax ?: 0L, lignesMin = l4?.importAdsLignesMin ?: 0L) } } catch (_: Exception) { }
     }
 
     /** Les lignes pas encore jugées passent au moteur ; arrêt à la première qu'AIV n'a pas encore pu couvrir. */

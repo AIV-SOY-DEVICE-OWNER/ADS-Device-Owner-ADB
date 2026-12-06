@@ -87,6 +87,7 @@ object EpreuveConfig {
           "envoi_attente_max_ms": 900000,
           "envoi_echecs_alerte": 5,
           "import_ads_octets_max": 2000000000,
+          "import_ads_lignes_min": 50000,
           "vpn_retour_arriere": 0,
           "vpn_applis_retour": ["com.termux"]
         }

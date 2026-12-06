@@ -114,7 +114,7 @@ class StockageAds(c: Context) : SQLiteOpenHelper(c, java.io.File(c.noBackupFiles
      * vieilles sortent même pas encore jugées (le moteur les dira « non vérifiables », jamais des anomalies).
      * Rend le nombre de lignes sorties.
      */
-    fun elaguer(point: Long, maintenantMur: Long, ageMaxMs: Long, lignesMax: Long, octetsMax: Long = 0, lot: Int = 50_000): Long {
+    fun elaguer(point: Long, maintenantMur: Long, ageMaxMs: Long, lignesMax: Long, octetsMax: Long = 0, lot: Int = 50_000, lignesMin: Long = 0): Long {
         val db = writableDatabase
         var sorties = 0L
         fun sortir(where: String, args: Array<String>, n: Long): Long {
@@ -131,10 +131,14 @@ class StockageAds(c: Context) : SQLiteOpenHelper(c, java.io.File(c.noBackupFiles
         //    environ 30 Ko : un lot de 2000 fait environ 60 Mo de journal SQLite, jamais une énorme transaction).
         //    Jamais une ligne pas encore jugée : si le moteur prend du retard, la base attend qu'il rattrape.
         var tours = 0
+        // octets() mesure TOUTE la base : si les autres tables dépassent déjà [octetsMax], la boucle viderait le
+        // journal sans jamais atteindre la cible (journal vide du 5 déc.). [lignesMin] lignes récentes restent toujours.
         while (octetsMax > 0 && tours++ < 40) {
             val taille = octets()
             if (taille <= octetsMax) break
-            val n = sortir("seq <= ?", arrayOf(point.toString()), LOT_TAILLE)
+            val surplus = total() - lignesMin
+            if (surplus <= 0) break
+            val n = sortir("seq <= ?", arrayOf(point.toString()), minOf(surplus, LOT_TAILLE))
             if (n == 0L) break
             sorties += n
         }

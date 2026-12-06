@@ -272,6 +272,8 @@ data class ReglagesLot4(
     val envoiEchecsAlerte: Int = 0,
     /** Taille max de la copie des lignes d'ADS dans AIV (`import_ads_octets_max`, 0 = pas de borne). Raison dans config.json. */
     val importAdsOctetsMax: Long = 0L,
+    /** Lignes d'ADS jugées toujours gardées, les plus récentes (`import_ads_lignes_min`) : le journal ne se vide jamais par la borne de taille. */
+    val importAdsLignesMin: Long = 0L,
     /** Retour arrière de Q2 : vrai = les applis de [vpnApplisRetour] ressortent du tunnel (`vpn_retour_arriere` = 1). */
     val vpnRetourArriere: Boolean = false,
     /** Applis concernées par le retour arrière (`vpn_applis_retour`). */
@@ -806,6 +808,7 @@ object LecteurConfig {
             envoiAttenteMaxMs = entierDe("envoi_attente_max_ms", 10_000L, 86_400_000L),
             envoiEchecsAlerte = entierDe("envoi_echecs_alerte", 0L, 1_000L).toInt(),
             importAdsOctetsMax = entierDe("import_ads_octets_max", 0L, 1_000_000_000_000L),
+            importAdsLignesMin = entierDe("import_ads_lignes_min", 0L, 100_000_000L),
             vpnRetourArriere = entierDe("vpn_retour_arriere", 0L, 1L) == 1L,
             vpnApplisRetour = listePaquets("vpn_applis_retour")
         )

@@ -91,6 +91,8 @@
   "envoi_echecs_alerte": 5,
   "_import_ads_octets_max": "Raison : 35 Go accumules sur le telephone, place limitee ; accepte le 5 dec. 2026. Seules les lignes d'ADS deja jugees sortent ; les constats (preuves) restent.",
   "import_ads_octets_max": 2000000000,
+  "_import_ads_lignes_min": "Raison : la borne de taille mesure toute la base ; sans plancher, le journal s'est vide le 5 dec. 2026. Les 50 000 lignes jugees les plus recentes restent (environ 1,5 Go).",
+  "import_ads_lignes_min": 50000,
   "contenu_v1": {
     "_commentaire": "Format contenu/1 (lot 2 du moteur, 26 nov.). Bornes lues par coeur/ContenuV1.kt et par le jumeau aiv-neuf/verif/contenu. Les deux cibles sont la MESURE sur les 174 172 evenements convertis (mediane, 99e centile), pas une limite : aucun fait n'est retire pour les tenir. contenu_max_octets reste sous 65 535 (plafond du code).",
     "schema": "contenu/1",
