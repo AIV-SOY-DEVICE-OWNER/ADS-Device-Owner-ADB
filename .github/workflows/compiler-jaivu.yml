@@ -41,6 +41,10 @@ jobs:
         run: |
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "platforms;android-36" "build-tools;35.0.0" "build-tools;36.0.0"
+      # versionCode = 1000 + numéro d'exécution : un seul compteur pour les 4 apps, qui ne fait que monter
+      # (au-dessus des planchers 6/12/33/59). Une relance garde le même numéro : la release refuse alors un doublon.
+      - name: Numéro de version
+        run: echo "NUMERO_VERSION=$((1000 + GITHUB_RUN_NUMBER))" >> "$GITHUB_ENV"
       - uses: gradle/actions/setup-gradle@v6
         with:
           gradle-version: ${{ matrix.gradle }}
@@ -59,7 +63,7 @@ jobs:
             D="$("${BT}/aapt2" dump xmltree --file AndroidManifest.xml "$apk" | grep -ciE 'debuggable.*=true|testOnly.*=true' || true)"
             python3 -c 'import json,sys; k=["paquet","versionCode","versionName","minSdk","targetSdk","taille","sha256","aligne","debug_ou_testOnly"]; print(json.dumps(dict(zip(k,sys.argv[1:])),indent=1))' \
               "$(v "package: name='\K[^']+")" "$(v "versionCode='\K[0-9]+")" "$(v "versionName='\K[^']+")" \
-              "$(v "sdkVersion:'\K[0-9]+")" "$(v "targetSdkVersion:'\K[0-9]+")" "$(stat -c %s "$apk")" \
+              "$(v "(min)?[sS]dkVersion:'\K[0-9]+")" "$(v "targetSdkVersion:'\K[0-9]+")" "$(stat -c %s "$apk")" \
               "$(sha256sum "$apk" | cut -d' ' -f1)" "$AL" "$D" > "${apk%.apk}.fiche.json"
             cat "${apk%.apk}.fiche.json"
             "${BT}/aapt2" dump xmltree --file AndroidManifest.xml "$apk" | grep -iE 'sharedUserId|protectionLevel' || echo "aucun sharedUserId ni protectionLevel"
@@ -72,3 +76,37 @@ jobs:
             ${{ matrix.dir }}/**/build/outputs/apk/**/*.fiche.json
           retention-days: 30
           if-no-files-found: error
+
+  # Release publique « latest » lue par la passerelle de signature (signature-aiv), sans clé, par noms fixes.
+  release:
+    needs: apk
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: "*-release-non-signe"
+          path: art
+      - name: Publier la série
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          N=$((1000 + GITHUB_RUN_NUMBER)); mkdir sortie
+          python3 - "$N" <<'PY'
+          import json, glob, os, shutil, sys
+          noms = {"com.jaivu.aiv": "AIV", "com.jaivu.ads": "ADS", "com.jaivu.jaiview": "JAIVU", "com.jaivu.nav.jaiview": "Navigateur"}
+          apps = []
+          for f in sorted(glob.glob("art/**/*.fiche.json", recursive=True)):
+              d = json.load(open(f)); p = d["paquet"]
+              assert p in noms and int(d["versionCode"]) == int(sys.argv[1]) and d["aligne"] == "true" and d["debug_ou_testOnly"] == "0", d
+              shutil.copy(f[:-len(".fiche.json")] + ".apk", "sortie/" + p + ".apk")
+              apps.append({"paquet": p, "nom": noms[p], "versionCode": int(d["versionCode"]), "versionName": d["versionName"],
+                           "minSdk": int(d["minSdk"]), "targetSdk": int(d["targetSdk"]), "taille": int(d["taille"]),
+                           "sha256": d["sha256"], "fichier": p + ".apk"})
+          assert sorted(a["paquet"] for a in apps) == sorted(noms), apps
+          json.dump({"serie": "jaivu-" + sys.argv[1], "apps": apps}, open("sortie/serie.json", "w"), ensure_ascii=False, indent=1)
+          PY
+          cat sortie/serie.json
+          gh release create "serie-$N" sortie/* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Série jaivu $N" --notes "APK release alignées, NON signées. Empreintes dans serie.json." --latest
