@@ -236,5 +236,5 @@ dependencies {
     // MIT. Décision d'Erick (29 nov. 2026, 22 h 33) : permise pour Argon2id (phrase de 12 mots de la chaîne).
     implementation("org.bouncycastle:bcprov-jdk18on:1.78.1")
     // AV9 : accord Google (Identity AuthorizationClient, portée drive.file) pour la sauvegarde sur Google One.
-    implementation("com.google.android.gms:play-services-auth:21.2.0")
+    implementation("com.google.android.gms:play-services-auth:22.0.0")
 }
