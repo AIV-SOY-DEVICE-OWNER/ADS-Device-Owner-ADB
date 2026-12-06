@@ -97,11 +97,11 @@ android {
 dependencies {
     implementation(project(":jaivu-design"))
     implementation("androidx.core:core-ktx:1.17.0")
-    implementation("androidx.appcompat:appcompat:1.7.1")
+    implementation("androidx.appcompat:appcompat:1.8.0")
     implementation("androidx.activity:activity-ktx:1.11.0")
     implementation("androidx.drawerlayout:drawerlayout:1.2.0")
     // jsoup (MIT) : lecture et nettoyage du HTML.
-    implementation("org.jsoup:jsoup:1.21.2")
+    implementation("org.jsoup:jsoup:1.24.1")
     // GeckoView (MPL-2.0, décision d'Erick du 19 nov. : GeckoView oui, WebView jamais).
     // Le morceau Google Play Services (clés FIDO) est retiré : aucune dépendance à Google.
     implementation("org.mozilla.geckoview:geckoview-arm64-v8a:$geckoviewVersion") {
