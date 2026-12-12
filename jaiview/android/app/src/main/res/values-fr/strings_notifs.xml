@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notifications de Jaivu : noms des canaux et titres (sortis de coeur/Notifs.kt). -->
+<resources>
+    <string name="jv_notif_canal_reponses">Réponses</string>
+    <string name="jv_notif_canal_projets">Projets</string>
+    <string name="jv_notif_canal_alertes">Alertes de sécurité</string>
+    <string name="jv_notif_canal_suivi">Suivi (réveil des sessions Claude)</string>
+    <string name="jv_notif_reponse_de">Réponse de %1$s</string>
+    <string name="jv_notif_projet_titre">%1$s · %2$s</string>
+    <string name="jv_notif_projet_titre_non_signe">%1$s · %2$s (signature NON vérifiée)</string>
+    <string name="jv_notif_avis_envoye">Avis envoyé à : %1$s</string>
+</resources>

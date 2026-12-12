@@ -9,6 +9,7 @@ import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Build
+import com.jarvis.jaiview.R
 
 /**
  * Notifications de JARVIS (24 nov.) : seulement quand une réponse arrive pendant que JARVIS n'est
@@ -28,12 +29,12 @@ object Notifs {
         if (visible) return
         if (Build.VERSION.SDK_INT >= 33 && ctx.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) return
         val nm = ctx.getSystemService(NotificationManager::class.java) ?: return
-        nm.createNotificationChannel(NotificationChannel(CANAL, "Réponses", NotificationManager.IMPORTANCE_DEFAULT))
+        nm.createNotificationChannel(NotificationChannel(CANAL, ctx.getString(R.string.jv_notif_canal_reponses), NotificationManager.IMPORTANCE_DEFAULT))
         val ouvrir = ctx.packageManager.getLaunchIntentForPackage(ctx.packageName)?.addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP)
         val pi = ouvrir?.let { PendingIntent.getActivity(ctx, 0, it, PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT) }
         val n = android.app.Notification.Builder(ctx, CANAL)
             .setSmallIcon(ctx.applicationInfo.icon)
-            .setContentTitle("Réponse de $poste")
+            .setContentTitle(ctx.getString(R.string.jv_notif_reponse_de, poste))
             .setContentText(texte.replace('\n', ' ').take(140))
             .setAutoCancel(true)
             .apply { if (pi != null) setContentIntent(pi) }
@@ -45,13 +46,13 @@ object Notifs {
     fun projet(ctx: Context, id: String, titre: String, de: String, texte: String, signe: Boolean) {
         if (Build.VERSION.SDK_INT >= 33 && ctx.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) return
         val nm = ctx.getSystemService(NotificationManager::class.java) ?: return
-        nm.createNotificationChannel(NotificationChannel(CANAL_PROJETS, "Projets", NotificationManager.IMPORTANCE_HIGH))
+        nm.createNotificationChannel(NotificationChannel(CANAL_PROJETS, ctx.getString(R.string.jv_notif_canal_projets), NotificationManager.IMPORTANCE_HIGH))
         val ouvrir = ctx.packageManager.getLaunchIntentForPackage(ctx.packageName)
             ?.addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP)?.putExtra(EXTRA_PROJET, id)?.putExtra(EXTRA_TITRE, titre)
         val pi = ouvrir?.let { PendingIntent.getActivity(ctx, id.hashCode(), it, PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT) }
         val n = android.app.Notification.Builder(ctx, CANAL_PROJETS)
             .setSmallIcon(ctx.applicationInfo.icon)
-            .setContentTitle("$titre · $de" + if (signe) "" else " (signature NON vérifiée)")
+            .setContentTitle(if (signe) ctx.getString(R.string.jv_notif_projet_titre, titre, de) else ctx.getString(R.string.jv_notif_projet_titre_non_signe, titre, de))
             .setContentText(texte.replace('\n', ' ').take(140))
             .setStyle(android.app.Notification.BigTextStyle().bigText(texte.take(600)))
             .setAutoCancel(true)
@@ -69,7 +70,7 @@ object Notifs {
     fun suivi(ctx: Context, a: com.jarvis.jaiview.porte.AvisProjet.Avis, pour: List<String>) {
         if (Build.VERSION.SDK_INT >= 33 && ctx.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) return
         val nm = ctx.getSystemService(NotificationManager::class.java) ?: return
-        nm.createNotificationChannel(NotificationChannel(CANAL_SUIVI, "Suivi (réveil des sessions Claude)", NotificationManager.IMPORTANCE_MIN))
+        nm.createNotificationChannel(NotificationChannel(CANAL_SUIVI, ctx.getString(R.string.jv_notif_canal_suivi), NotificationManager.IMPORTANCE_MIN))
         val extras = android.os.Bundle().apply {
             putString(EXTRA_AVIS_PROJET, a.projet); putLong(EXTRA_AVIS_N, a.n); putString(EXTRA_AVIS_AUTEUR, a.auteur)
             putStringArray(EXTRA_AVIS_POUR, pour.toTypedArray())
@@ -77,7 +78,7 @@ object Notifs {
         val n = android.app.Notification.Builder(ctx, CANAL_SUIVI)
             .setSmallIcon(ctx.applicationInfo.icon)
             .setContentTitle("${a.titre.take(80)} · ${a.auteur}")
-            .setContentText("Avis envoyé à : " + pour.joinToString(", "))
+            .setContentText(ctx.getString(R.string.jv_notif_avis_envoye, pour.joinToString(", ")))
             .addExtras(extras)
             .setAutoCancel(true).setOnlyAlertOnce(true).setTimeoutAfter(60_000L)
             .build()
@@ -93,7 +94,7 @@ object Notifs {
     fun alerte(ctx: Context, cle: String, titre: String, texte: String) {
         if (Build.VERSION.SDK_INT >= 33 && ctx.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) return
         val nm = ctx.getSystemService(NotificationManager::class.java) ?: return
-        nm.createNotificationChannel(NotificationChannel(CANAL_ALERTES, "Alertes de sécurité", NotificationManager.IMPORTANCE_HIGH))
+        nm.createNotificationChannel(NotificationChannel(CANAL_ALERTES, ctx.getString(R.string.jv_notif_canal_alertes), NotificationManager.IMPORTANCE_HIGH))
         val n = android.app.Notification.Builder(ctx, CANAL_ALERTES)
             .setSmallIcon(ctx.applicationInfo.icon).setContentTitle(titre).setContentText(texte.take(140))
             .setStyle(android.app.Notification.BigTextStyle().bigText(texte.take(600))).setAutoCancel(true).build()
@@ -108,9 +109,9 @@ object Notifs {
     val CANAUX = listOf(CANAL, CANAL_PROJETS, CANAL_ALERTES)
     fun canaux(ctx: Context) {
         val nm = ctx.getSystemService(NotificationManager::class.java) ?: return
-        if (nm.getNotificationChannel(CANAL) == null) nm.createNotificationChannel(NotificationChannel(CANAL, "Réponses", NotificationManager.IMPORTANCE_DEFAULT))
-        if (nm.getNotificationChannel(CANAL_PROJETS) == null) nm.createNotificationChannel(NotificationChannel(CANAL_PROJETS, "Projets", NotificationManager.IMPORTANCE_HIGH))
-        if (nm.getNotificationChannel(CANAL_ALERTES) == null) nm.createNotificationChannel(NotificationChannel(CANAL_ALERTES, "Alertes de sécurité", NotificationManager.IMPORTANCE_HIGH))
+        if (nm.getNotificationChannel(CANAL) == null) nm.createNotificationChannel(NotificationChannel(CANAL, ctx.getString(R.string.jv_notif_canal_reponses), NotificationManager.IMPORTANCE_DEFAULT))
+        if (nm.getNotificationChannel(CANAL_PROJETS) == null) nm.createNotificationChannel(NotificationChannel(CANAL_PROJETS, ctx.getString(R.string.jv_notif_canal_projets), NotificationManager.IMPORTANCE_HIGH))
+        if (nm.getNotificationChannel(CANAL_ALERTES) == null) nm.createNotificationChannel(NotificationChannel(CANAL_ALERTES, ctx.getString(R.string.jv_notif_canal_alertes), NotificationManager.IMPORTANCE_HIGH))
     }
     const val EXTRA_PROJET = "projet"
     const val EXTRA_TITRE = "titre_projet"
