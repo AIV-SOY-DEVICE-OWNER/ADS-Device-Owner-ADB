@@ -230,11 +230,11 @@ android {
 
 dependencies {
     implementation(project(":jaivu-design")) // design JAIVU, généré
-    implementation("org.jetbrains.kotlin:kotlin-stdlib:2.0.21") // Apache-2.0
-    implementation("androidx.appcompat:appcompat:1.7.1") // Apache-2.0 (styles du design JAIVU)
+    implementation("org.jetbrains.kotlin:kotlin-stdlib:2.5.0") // Apache-2.0
+    implementation("androidx.appcompat:appcompat:1.8.0") // Apache-2.0 (styles du design JAIVU)
     implementation("androidx.drawerlayout:drawerlayout:1.2.0") // Apache-2.0 (panneau latéral, gabarit ADS)
     // MIT. Décision d'Erick (29 nov. 2026, 22 h 33) : permise pour Argon2id (phrase de 12 mots de la chaîne).
-    implementation("org.bouncycastle:bcprov-jdk18on:1.78.1")
+    implementation("org.bouncycastle:bcprov-jdk18on:1.87")
     // AV9 : accord Google (Identity AuthorizationClient, portée drive.file) pour la sauvegarde sur Google One.
     implementation("com.google.android.gms:play-services-auth:21.2.0")
 }

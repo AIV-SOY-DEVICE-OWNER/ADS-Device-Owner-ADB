@@ -1,6 +1,6 @@
 import java.util.Properties
 plugins {
-    kotlin("jvm") version "2.2.20"
+    kotlin("jvm") version "2.5.0"
     application
 }
 
