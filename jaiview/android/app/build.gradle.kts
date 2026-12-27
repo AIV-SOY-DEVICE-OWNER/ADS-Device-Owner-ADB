@@ -166,11 +166,11 @@ dependencies {
     // AG03 : WebSocket de la ligne vers apigateway.aiv.soy, série jarvis seulement (même version qu'ADS).
     "jarvisImplementation"("com.squareup.okhttp3:okhttp:4.12.0")
     // AndroidX — Apache-2.0 uniquement.
-    implementation("androidx.core:core-ktx:1.17.0")
-    implementation("androidx.appcompat:appcompat:1.7.1")
+    implementation("androidx.core:core-ktx:1.20.0")
+    implementation("androidx.appcompat:appcompat:1.8.0")
     implementation("androidx.activity:activity-ktx:1.11.0")
-    implementation("androidx.fragment:fragment-ktx:1.8.5")
-    implementation("androidx.constraintlayout:constraintlayout:2.2.1")
+    implementation("androidx.fragment:fragment-ktx:1.9.2")
+    implementation("androidx.constraintlayout:constraintlayout:2.2.2")
     implementation("androidx.drawerlayout:drawerlayout:1.2.0")
 
     // Aucune dependance de test : JUnit est sous EPL, hors plan.

@@ -163,31 +163,31 @@ dependencies {
     implementation(project(":core"))
 
     // ---- AndroidX : Apache-2.0 ------------------------------------------------
-    implementation("androidx.core:core-ktx:1.17.0")
-    implementation("androidx.appcompat:appcompat:1.7.1")
+    implementation("androidx.core:core-ktx:1.20.0")
+    implementation("androidx.appcompat:appcompat:1.8.0")
     implementation("androidx.activity:activity-ktx:1.11.0")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.9.4")
     implementation("androidx.lifecycle:lifecycle-service:2.9.4")
-    implementation("androidx.constraintlayout:constraintlayout:2.2.1")
+    implementation("androidx.constraintlayout:constraintlayout:2.2.2")
 
     // WorkManager — Apache-2.0. Réveils fiables, reprogrammés au redémarrage.
-    implementation("androidx.work:work-runtime-ktx:2.10.5")
+    implementation("androidx.work:work-runtime-ktx:2.12.0")
 
     // Coroutines — Apache-2.0.
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
 
     // OkHttp — Apache-2.0. Client HTTP, mTLS, épinglage.
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
 
     // ZXing core — Apache-2.0. Génération du QR de provisioning (aucun scanner, aucune caméra).
-    implementation("com.google.zxing:core:3.5.4")
+    implementation("com.google.zxing:core:3.6.0")
 
     // Processus shell : client ADB local. libadb-android — Apache-2.0 (double licence GPL-3.0+).
     implementation("com.github.MuntashirAkon:libadb-android:3.1.1")
     // Création du certificat ADB auto-signé (classes sun.security portées sur Android).
     implementation("com.github.MuntashirAkon:sun-security-android:1.1")
     // TLS 1.3 pour le lien ADB sans contourner les API cachées — Apache-2.0.
-    implementation("org.conscrypt:conscrypt-android:2.5.3")
+    implementation("org.conscrypt:conscrypt-android:2.10.0")
 
     // Aucune dépendance de test : JUnit est sous EPL-1.0, hors plan commercial.
     // Les vérifications s'exécutent via `:core` → `./gradlew :core:run`.
